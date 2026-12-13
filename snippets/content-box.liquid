@@ -54,9 +54,6 @@
   {% endif %}
 </div>
 <style>
-  @media (min-width: 1200px) {
-    .product-info-benefits__top { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  }
   .product-info-benefits {
     width: 100%;
     font-family: 'DM Sans', var(--font-body--family, sans-serif);
@@ -136,7 +133,7 @@
       gap: 12px;
     }
     .product-info-benefits__item {
-      width: calc(50% - 6px);
+      width: auto;
       font-size: 13px;
       line-height: 1.35;
       white-space: normal;
@@ -150,5 +147,8 @@
       font-size: 14px;
       line-height: 1.5;
     }
+  }
+  @media (min-width: 1200px) {
+    .product-info-benefits__top { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   }
 </style>
