@@ -1,69 +1,162 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
-    "banner": {
-      "type": "page-banner",
-      "settings": {
-        "heading": "Customer Help",
-        "subtext": "<p>If talking to a real-life human is more your thing, you can reach our Customer Happiness Team via email (<a href=\"mailto:info@funkysimplicity.com\">info@funkysimplicity.com</a>) or WhatsApp (<a href=\"https://wa.me/31626258727\">+31 6 26258727</a>).</p>",
-        "text_alignment": "center",
-        "show_breadcrumb": false,
-        "background_color": "",
-        "min_height": 0,
-        "padding_block_start": 56,
-        "padding_block_end": 32
-      }
-    },
-    "ordering_faq": {
+    "faq_intro": {
       "type": "section",
       "blocks": {
-        "heading_1": {
+        "text_001": {
           "type": "text",
           "settings": {
-            "text": "<h2>Ordering</h2>",
             "width": "100%",
             "max_width": "normal",
-            "alignment": "left",
+            "alignment": "center",
             "type_preset": "h2",
-            "font": "var(--font-heading--family)",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
             "line_height": "normal",
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
+            "text_color": "",
             "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 8,
+            "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-inline-end": 0,
+            "text": "<h1>Customer Help</h1>"
           },
           "blocks": {}
         },
-        "acc_1": {
+        "text_002": {
+          "type": "text",
+          "settings": {
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<p>If talking to a real-life human is more your thing, you can reach our Customer Happiness Team via email (below).</p>"
+          },
+          "blocks": {}
+        }
+      },
+      "block_order": [
+        "text_001",
+        "text_002"
+      ],
+      "settings": {
+        "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
+        "horizontal_alignment_flex_direction_column": "center",
+        "vertical_alignment_flex_direction_column": "center",
+        "gap": 24,
+        "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 64,
+        "padding-block-end": 16
+      }
+    },
+    "faq_content_1": {
+      "type": "section",
+      "blocks": {
+        "text_007": {
+          "type": "text",
+          "settings": {
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<h2>Ordering</h2>"
+          },
+          "blocks": {}
+        },
+        "accordion_008": {
           "type": "accordion",
           "settings": {
-            "icon": "plus",
+            "icon": "caret",
             "dividers": true,
-            "type_preset": "h5",
+            "divider_color": "#000000",
+            "type_preset": "h4",
+            "background_color": "",
+            "text_color": "",
             "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
           "blocks": {
-            "row_1": {
+            "row_003": {
               "type": "_accordion-row",
               "settings": {
                 "heading": "What size should I buy?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
-                "text_1": {
+                "text_004": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>If you’re not quite sure which size is right for you, refer to our size guides located on each product page, or visit our <a href=\"/pages/custom-made-leggings\">Custom Made Leggings</a> page. Tip: add your height and weight in your cart comments and we’ll verify your fit before shipping!</p>",
                     "width": "100%",
-                    "max_width": "none",
+                    "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "rte",
                     "font": "var(--font-body--family)",
@@ -72,33 +165,37 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
+                    "text_color": "",
                     "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
                     "padding-block-start": 0,
-                    "padding-block-end": 8,
+                    "padding-block-end": 0,
                     "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-inline-end": 0,
+                    "text": "<p>If you’re not quite sure which size is right for you, refer to our size guides. They’re located underneath the available sizes for each of our products.</p>"
                   },
                   "blocks": {}
                 }
               },
               "block_order": [
-                "text_1"
+                "text_004"
               ]
             },
-            "row_2": {
+            "row_005": {
               "type": "_accordion-row",
               "settings": {
                 "heading": "Can I cancel my order?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
-                "text_2": {
+                "text_006": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>We completely get it, we change our minds too! While we wish we could, once an order is placed and fulfilled we are unable to alter or cancel it. Should the item(s) not work out, you can return or exchange unworn items within 14 days.</p>",
                     "width": "100%",
-                    "max_width": "none",
+                    "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "rte",
                     "font": "var(--font-body--family)",
@@ -107,29 +204,33 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
+                    "text_color": "",
                     "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
                     "padding-block-start": 0,
-                    "padding-block-end": 8,
+                    "padding-block-end": 0,
                     "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-inline-end": 0,
+                    "text": "<p>We completely get it, we change our minds too! While we wish could, once an order is placed, we are unable to alter or cancel it at this time. We hope to have a cancellation window one day in the future.</p><p>Should the item(s) not work out, make sure to exchange for a preferred style or return for a refund. As a reminder, domestic return shipping is free.</p>"
                   },
                   "blocks": {}
                 }
               },
               "block_order": [
-                "text_2"
+                "text_006"
               ]
             }
           },
           "block_order": [
-            "row_1",
-            "row_2"
+            "row_003",
+            "row_005"
           ]
         }
       },
       "block_order": [
-        "heading_1",
-        "acc_1"
+        "text_007",
+        "accordion_008"
       ],
       "settings": {
         "content_direction": "column",
@@ -139,101 +240,113 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
+        "gap": 24,
         "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
         "background_media": "none",
-        "background_color": "{{ settings.color_palette.background }}",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
         "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
         "padding-block-start": 24,
         "padding-block-end": 24
       }
     },
-    "shipping_faq": {
+    "faq_content_2": {
       "type": "section",
       "blocks": {
-        "heading_1": {
+        "text_013": {
           "type": "text",
           "settings": {
-            "text": "<h2>Shipping, Returns & Exchanges</h2>",
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
-            "type_preset": "h2",
-            "font": "var(--font-heading--family)",
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
             "line_height": "normal",
             "letter_spacing": "normal",
             "case": "none",
             "wrap": "pretty",
+            "text_color": "",
             "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
             "padding-block-start": 0,
-            "padding-block-end": 8,
+            "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-inline-end": 0,
+            "text": "<h2>Shipping, Returns & Exchanges</h2>"
           },
           "blocks": {}
         },
-        "acc_1": {
+        "text_014": {
+          "type": "text",
+          "settings": {
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "left",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<p>We use all major carriers, and local courier partners. You’ll be asked to select a delivery method during checkout.</p>"
+          },
+          "blocks": {}
+        },
+        "accordion_015": {
           "type": "accordion",
           "settings": {
-            "icon": "plus",
+            "icon": "caret",
             "dividers": true,
-            "type_preset": "h5",
+            "divider_color": "#000000",
+            "type_preset": "h4",
+            "background_color": "",
+            "text_color": "",
             "border": "none",
+            "border_width": 1,
+            "border_opacity": 100,
+            "border_color": "",
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
             "padding-inline-end": 0
           },
           "blocks": {
-            "row_1": {
-              "type": "_accordion-row",
-              "settings": {
-                "heading": "Which carriers do you use?",
-                "open_by_default": false,
-                "icon": "none"
-              },
-              "blocks": {
-                "text_1": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>We use all major carriers and local courier partners with tracked delivery daily from our fulfillment center in the Netherlands.</p>",
-                    "width": "100%",
-                    "max_width": "none",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "background": false,
-                    "padding-block-start": 0,
-                    "padding-block-end": 8,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_1"
-              ]
-            },
-            "row_2": {
+            "row_009": {
               "type": "_accordion-row",
               "settings": {
                 "heading": "What is the shipping policy?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
-                "text_2": {
+                "text_010": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Once your order is placed, you will receive a confirmation email letting you know that our fulfillment team has received your order. Once fulfilled, you will receive tracking information. Shipping is free for orders above €150.</p>",
                     "width": "100%",
-                    "max_width": "none",
+                    "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "rte",
                     "font": "var(--font-body--family)",
@@ -242,33 +355,37 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
+                    "text_color": "",
                     "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
                     "padding-block-start": 0,
-                    "padding-block-end": 8,
+                    "padding-block-end": 0,
                     "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-inline-end": 0,
+                    "text": "<p>Once your order is placed, you will receive a confirmation email letting you know that our fulfillment team has received your order. Once your order is fulfilled, you will receive an email notification with your tracking information. Shipping fees are non-refundable in the case of returns.</p>"
                   },
                   "blocks": {}
                 }
               },
               "block_order": [
-                "text_2"
+                "text_010"
               ]
             },
-            "row_3": {
+            "row_011": {
               "type": "_accordion-row",
               "settings": {
                 "heading": "Do you ship overseas?",
                 "open_by_default": false,
-                "icon": "none"
+                "icon": "none",
+                "width": 20
               },
               "blocks": {
-                "text_3": {
+                "text_012": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Yes, we ship all over the world. Shipping rates are calculated automatically at checkout.</p>",
                     "width": "100%",
-                    "max_width": "none",
+                    "max_width": "normal",
                     "alignment": "left",
                     "type_preset": "rte",
                     "font": "var(--font-body--family)",
@@ -277,66 +394,34 @@
                     "letter_spacing": "normal",
                     "case": "none",
                     "wrap": "pretty",
+                    "text_color": "",
                     "background": false,
+                    "background_color": "#00000026",
+                    "corner_radius": 0,
                     "padding-block-start": 0,
-                    "padding-block-end": 8,
+                    "padding-block-end": 0,
                     "padding-inline-start": 0,
-                    "padding-inline-end": 0
+                    "padding-inline-end": 0,
+                    "text": "<p>Yes, we ship all over the world. Shipping costs will apply, and will be added at checkout.</p>"
                   },
                   "blocks": {}
                 }
               },
               "block_order": [
-                "text_3"
-              ]
-            },
-            "row_4": {
-              "type": "_accordion-row",
-              "settings": {
-                "heading": "What is your returns policy?",
-                "open_by_default": false,
-                "icon": "none"
-              },
-              "blocks": {
-                "text_4": {
-                  "type": "text",
-                  "settings": {
-                    "text": "<p>You can return unworn, undamaged items in their original packaging with tags attached within 14 days. Unfortunately, we cannot accept returns on underwear, sale items, or custom-made orders.</p>",
-                    "width": "100%",
-                    "max_width": "none",
-                    "alignment": "left",
-                    "type_preset": "rte",
-                    "font": "var(--font-body--family)",
-                    "font_size": "1rem",
-                    "line_height": "normal",
-                    "letter_spacing": "normal",
-                    "case": "none",
-                    "wrap": "pretty",
-                    "background": false,
-                    "padding-block-start": 0,
-                    "padding-block-end": 8,
-                    "padding-inline-start": 0,
-                    "padding-inline-end": 0
-                  },
-                  "blocks": {}
-                }
-              },
-              "block_order": [
-                "text_4"
+                "text_012"
               ]
             }
           },
           "block_order": [
-            "row_1",
-            "row_2",
-            "row_3",
-            "row_4"
+            "row_009",
+            "row_011"
           ]
         }
       },
       "block_order": [
-        "heading_1",
-        "acc_1"
+        "text_013",
+        "text_014",
+        "accordion_015"
       ],
       "settings": {
         "content_direction": "column",
@@ -346,121 +431,143 @@
         "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "flex-start",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
+        "gap": 24,
         "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
         "background_media": "none",
-        "background_color": "#f6f6f6",
+        "background_color": "",
+        "video_position": "cover",
+        "background_image_position": "cover",
         "border": "none",
-        "padding-block-start": 16,
-        "padding-block-end": 48
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
+        "padding-block-start": 24,
+        "padding-block-end": 24
       }
     },
-    "cta": {
+    "faq_contact": {
       "type": "section",
       "blocks": {
-        "cta_text": {
+        "text_016": {
           "type": "text",
           "settings": {
-            "text": "<h2>Get in touch</h2><p>Have questions about your order, sizing, or a general enquiry?</p>",
+            "width": "100%",
+            "max_width": "normal",
             "alignment": "center",
-            "type_preset": "rte"
+            "type_preset": "h3",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<h3>Get in touch</h3>"
           },
           "blocks": {}
         },
-        "cta_btn": {
-          "type": "button",
+        "text_017": {
+          "type": "text",
           "settings": {
-            "label": "Contact us",
-            "link": "shopify://pages/contact",
-            "style_class": "button",
-            "width": "fit-content"
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<p>Have questions about your order, or a general enquiry?</p>"
+          },
+          "blocks": {}
+        },
+        "text_018": {
+          "type": "text",
+          "settings": {
+            "width": "100%",
+            "max_width": "normal",
+            "alignment": "center",
+            "type_preset": "rte",
+            "font": "var(--font-body--family)",
+            "font_size": "1rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty",
+            "text_color": "",
+            "background": false,
+            "background_color": "#00000026",
+            "corner_radius": 0,
+            "padding-block-start": 0,
+            "padding-block-end": 0,
+            "padding-inline-start": 0,
+            "padding-inline-end": 0,
+            "text": "<p><a href=\"/pages/contact\">Contact us</a></p>"
           },
           "blocks": {}
         }
       },
       "block_order": [
-        "cta_text",
-        "cta_btn"
+        "text_016",
+        "text_017",
+        "text_018"
       ],
       "settings": {
         "content_direction": "column",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "flex-start",
+        "vertical_alignment": "center",
+        "align_baseline": false,
         "horizontal_alignment_flex_direction_column": "center",
         "vertical_alignment_flex_direction_column": "center",
-        "gap": 16,
+        "gap": 24,
         "section_width": "page-width",
+        "section_height": "",
+        "section_height_custom": 50,
+        "background_media": "none",
+        "background_color": "#f6f6f6",
+        "video_position": "cover",
+        "background_image_position": "cover",
+        "border": "none",
+        "border_width": 1,
+        "border_opacity": 100,
+        "border_radius": 0,
+        "toggle_overlay": false,
+        "overlay_color": "#00000026",
+        "overlay_style": "solid",
+        "gradient_direction": "to top",
         "padding-block-start": 48,
         "padding-block-end": 56
-      }
-    },
-    "features": {
-      "type": "icon-features-bar",
-      "blocks": {
-        "feature_1": {
-          "type": "feature",
-          "settings": {
-            "icon": "feather_fabric",
-            "custom_svg": "",
-            "title": "High Quality Fabrics",
-            "link": ""
-          }
-        },
-        "feature_2": {
-          "type": "feature",
-          "settings": {
-            "icon": "badge_star",
-            "custom_svg": "",
-            "title": "Handmade Fairly In Bali",
-            "link": ""
-          }
-        },
-        "feature_3": {
-          "type": "feature",
-          "settings": {
-            "icon": "stretch",
-            "custom_svg": "",
-            "title": "4 Way Stretch Cotton",
-            "link": ""
-          }
-        },
-        "feature_4": {
-          "type": "feature",
-          "settings": {
-            "icon": "hand_diamond",
-            "custom_svg": "",
-            "title": "Original Swiss Artwork",
-            "link": ""
-          }
-        }
-      },
-      "block_order": [
-        "feature_1",
-        "feature_2",
-        "feature_3",
-        "feature_4"
-      ],
-      "custom_css": [
-        ".ifb-grid {background: #f6f6f6; padding: 30px 0;}",
-        ".ifb-container {max-width: var(--fs-site-width, 1600px);}"
-      ],
-      "settings": {
-        "bg_color": "rgba(0,0,0,0)",
-        "text_color": "{{ settings.color_palette.foreground }}",
-        "icon_color": "{{ settings.color_palette.foreground }}",
-        "show_dividers": true,
-        "divider_color": "#c5c5c5",
-        "icon_size": 60,
-        "font_size": 18,
-        "section_width": "page-width",
-        "padding_top": 24,
-        "padding_bottom": 48
       }
     }
   },
   "order": [
-    "banner",
-    "ordering_faq",
-    "shipping_faq",
-    "cta",
-    "features"
+    "faq_intro",
+    "faq_content_1",
+    "faq_content_2",
+    "faq_contact"
   ]
 }
