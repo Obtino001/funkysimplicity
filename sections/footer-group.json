@@ -850,6 +850,7 @@
           "type": "footer-copyright",
           "settings": {
             "show_powered_by": false,
+            "show_agency_credit": true,
             "text_color": "",
             "font_size": "0.75rem",
             "case": "none"

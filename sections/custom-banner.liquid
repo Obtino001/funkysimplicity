@@ -123,6 +123,16 @@
     }
   }
 
+  .custom-banner__media::after {
+    content: '';
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 160px;
+    background: linear-gradient(to bottom, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0));
+    pointer-events: none;
+    z-index: 1;
+  }
+
   .custom-banner__placeholder {
     background: #2c9ed9;
   }

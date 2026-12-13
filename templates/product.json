@@ -324,12 +324,12 @@
               "type": "content-box",
               "name": "Content Box",
               "settings": {
-                "feature_1_text": "High Quality Fabrics",
-                "feature_2_text": "Handmade Fairly in Bali",
-                "feature_3_text": "4 Way Stretch Cotton",
-                "feature_4_text": "Original Swiss Artwork",
-                "tip_heading": "Tip For First-Time Customers:",
-                "tip_text": "To Help Us Find Your Perfect Fit, Please Share Your Height And Weight In The Comments Section Of Your Cart!"
+                "feature_1_text": "90% cotton, 10% elastane",
+                "feature_2_text": "Handmade by one family in Bali",
+                "feature_3_text": "Ships from the Netherlands",
+                "feature_4_text": "Original Swiss artwork",
+                "tip_heading": "Tip for first-time customers:",
+                "tip_text": "To help us find your perfect fit, please share your height and weight in the comments section of your cart!"
               },
               "blocks": {}
             },
@@ -1870,7 +1870,7 @@
                 "text_YqgQ7p": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Original swiss artwork</p>",
+                    "text": "<p>Original Swiss artwork</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",

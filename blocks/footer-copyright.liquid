@@ -18,6 +18,9 @@
     {%- if block_settings.show_powered_by -%}
       , {{ powered_by_link }}
     {%- endif -%}
+    {%- if block_settings.show_agency_credit -%}
+      <span class="footer-utilities__credit"> · Website by <a href="https://obtino.com" target="_blank" rel="noopener">Obtino</a></span>
+    {%- endif -%}
   </span>
 </div>
 
@@ -37,6 +40,12 @@
       "id": "show_powered_by",
       "label": "t:settings.show_powered_by_shopify",
       "default": true
+    },
+    {
+      "type": "checkbox",
+      "id": "show_agency_credit",
+      "label": "Show agency credit",
+      "default": false
     },
     {
       "type": "paragraph",
