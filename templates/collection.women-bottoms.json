@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "section": {
@@ -7,7 +16,7 @@
           "type": "text",
           "name": "t:names.title",
           "settings": {
-            "text": "<h1>Women Bottoms</h1>",
+            "text": "<h1>{{ closest.collection.title }}</h1>",
             "width": "fit-content",
             "max_width": "normal",
             "alignment": "left",
@@ -126,7 +135,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -141,7 +150,7 @@
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -231,7 +240,7 @@
             "author": "Susann Schramm",
             "avatar_color": "#e06d53",
             "rating": 5,
-            "text": "I'm a big fan of Funky Simplicity. The leggings are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
+            "text": "I'm a big fan of Funky Simplicity. The leggings, are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -242,7 +251,7 @@
             "author": "Monali Reddy",
             "avatar_color": "#b93815",
             "rating": 5,
-            "text": "The consistency in the quality of Funky Simplicity's clothing is why I had to come back and purchase myself another pair of high-waist flared leggings. They're of excellent quality and breathable material.",
+            "text": "The consistency in the quality of FunkySimplicity's clothing is why I had to come back and purchase myself another pair of high waist flared leggings. They're of excellent quality and breathable material.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -253,7 +262,7 @@
             "author": "Nicoletta Lenchi",
             "avatar_color": "#4d7c0f",
             "rating": 5,
-            "text": "This is a wonderful shop with excellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
+            "text": "This is a wonderful shop with eccellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -275,7 +284,7 @@
             "author": "Liila Fontana",
             "avatar_color": "#558b2f",
             "rating": 5,
-            "text": "Love all the amazing, beautiful and so comfy Funky pieces — some I've had for years now and they still look like new. Such good quality. Big thank you, Funky Simplicity!",
+            "text": "Looooove all the amazing beautiful and so comfy funky wearings some I have for years now still like new. Sooo good quality. Big thank youuu Funky Simplicity!",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -290,50 +299,6 @@
             "date": "4 months ago",
             "show_google_badge": true
           }
-        },
-        "review_RmeGc3": {
-          "type": "review",
-          "settings": {
-            "author": "Susann Schramm",
-            "avatar_color": "#e06d53",
-            "rating": 5,
-            "text": "I'm a big fan of Funky Simplicity. The leggings are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_6mDRYd": {
-          "type": "review",
-          "settings": {
-            "author": "Monali Reddy",
-            "avatar_color": "#b93815",
-            "rating": 5,
-            "text": "The consistency in the quality of Funky Simplicity's clothing is why I had to come back and purchase myself another pair of high-waist flared leggings. They're of excellent quality and breathable material.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_DqWL4k": {
-          "type": "review",
-          "settings": {
-            "author": "Nicoletta Lenchi",
-            "avatar_color": "#4d7c0f",
-            "rating": 5,
-            "text": "This is a wonderful shop with excellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_f9P9QN": {
-          "type": "review",
-          "settings": {
-            "author": "Brenda Sanchez",
-            "avatar_color": "#c2410c",
-            "rating": 5,
-            "text": "I'm a big fan of flare pants, but since I'm quite tall, most of the ones I've found are too short. Then I discovered these, and I absolutely love them! I already have five pairs.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
         }
       },
       "block_order": [
@@ -342,11 +307,7 @@
         "review_EPQWwE",
         "review_JqQBVy",
         "review_TVM4Ee",
-        "review_TqMJtf",
-        "review_RmeGc3",
-        "review_6mDRYd",
-        "review_DqWL4k",
-        "review_f9P9QN"
+        "review_TqMJtf"
       ],
       "name": "Customer Reviews Grid",
       "settings": {
@@ -361,7 +322,7 @@
         "star_color": "#f59e0b",
         "show_view_all": true,
         "view_all_text": "VIEW ALL REVIEWS",
-        "view_all_link": "",
+        "view_all_link": "shopify://pages/reviews",
         "padding_top": 100,
         "padding_bottom": 64
       }
@@ -414,7 +375,7 @@
         "heading_size": "h2",
         "section_width": "page-width",
         "background_color": "",
-        "columns_desktop": 3,
+        "columns_desktop": "3",
         "columns_mobile": "2",
         "products_to_show": 8,
         "gap": 8,
@@ -429,139 +390,12 @@
         "padding_top": 48,
         "padding_bottom": 48
       }
-    },
-    "bottoms_hub": {
-      "type": "collection-list",
-      "blocks": {
-        "static-collection-card": {
-          "type": "_collection-card",
-          "name": "t:names.collection_card",
-          "static": true,
-          "settings": {
-            "placement": "below_image",
-            "horizontal_alignment": "center",
-            "vertical_alignment": "center",
-            "collection_card_gap": 8,
-            "background_color": "",
-            "border": "none",
-            "border_width": 1,
-            "border_opacity": 100,
-            "border_color": "",
-            "border_radius": 10
-          },
-          "blocks": {
-            "collection_title_UMCHxi": {
-              "type": "collection-title",
-              "name": "t:names.collection_title",
-              "settings": {
-                "width": "fit-content",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "custom",
-                "font": "var(--font-heading--family)",
-                "font_size": "1.25rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "background": false,
-                "background_color": "{{ settings.color_palette.background }}",
-                "text_color": "{{ settings.color_palette.foreground }}",
-                "corner_radius": 0,
-                "padding-block-start": 0,
-                "padding-block-end": 0,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
-            },
-            "collection-card-image": {
-              "type": "_collection-card-image",
-              "name": "t:names.collection_card_image",
-              "static": true,
-              "settings": {
-                "image_ratio": "portrait",
-                "toggle_overlay": false,
-                "overlay_color": "#00000026",
-                "overlay_style": "solid",
-                "gradient_direction": "to top",
-                "border": "none",
-                "border_width": 1,
-                "border_opacity": 100,
-                "border_color": "",
-                "border_radius": 10
-              },
-              "blocks": {}
-            }
-          },
-          "block_order": [
-            "collection_title_UMCHxi"
-          ]
-        }
-      },
-      "block_order": [],
-      "settings": {
-        "collection_list": [
-          "flare-pants",
-          "leggings",
-          "capri-leggings",
-          "leggings-with-pockets",
-          "jeans-jeggings",
-          "shorts-hot-pants",
-          "underwear",
-          "catsuits"
-        ],
-        "layout_type": "grid",
-        "carousel_on_mobile": false,
-        "columns": 4,
-        "mobile_columns": "2",
-        "mobile_card_size": "44cqw",
-        "columns_gap": 16,
-        "rows_gap": 28,
-        "max_collections": 8,
-        "section_width": "page-width",
-        "gap": 14,
-        "padding-block-start": 0,
-        "padding-block-end": 48
-      }
-    },
-    "shop_the_look_wb": {
-      "type": "product-hotspots",
-      "blocks": {
-        "h_wb_1": {
-          "type": "_hotspot-product",
-          "settings": {
-            "product": "jaguar-leggings-cream-olive-black",
-            "x-position": 46,
-            "y-position": 62
-          }
-        },
-        "h_wb_2": {
-          "type": "_hotspot-product",
-          "settings": {
-            "product": "jaguar-cross-back-bra-cream-olive-black",
-            "x-position": 50,
-            "y-position": 32
-          }
-        }
-      },
-      "block_order": [
-        "h_wb_1",
-        "h_wb_2"
-      ],
-      "settings": {
-        "image": "shopify://shop_images/IMG_1614.jpg",
-        "toggle_overlay": false,
-        "section_width": "page-width",
-        "hotspot_color": "#596f53",
-        "bullseye_color": "#ffffff"
-      }
     }
   },
   "order": [
     "section",
-    "bottoms_hub",
-    "shop_the_look_wb",
-    "main"
+    "main",
+    "google_reviews_grid_aghNbW",
+    "tabbed_collection_carousel_tJ4V3Q"
   ]
 }
