@@ -399,45 +399,6 @@
                     "text_6h7kPM"
                   ]
                 },
-                "accordion_row_cGJXCC": {
-                  "type": "_accordion-row",
-                  "settings": {
-                    "heading": "SIZING",
-                    "open_by_default": false,
-                    "icon": "none",
-                    "width": 20
-                  },
-                  "blocks": {
-                    "text_QgHLTg": {
-                      "type": "text",
-                      "settings": {
-                        "text": "<p>Our leggings have a generous USA-based fit. If you're between sizes, we recommend going one size down for a perfect fit.</p><p><strong>Normal leg:</strong> Perfect for customers up to 1.72 m, landing at the ankle.<br/><strong>Long leg:</strong> Ideal for those from 1.73 m to 1.82 m.</p><p><strong>In between 'Normal' and 'Long' leg?</strong> Choose based on whether you like your leggings to fall just above the ankle or extend over it.</p><p><strong>Custom made:</strong> If you're shorter than 1.60 m or taller than 1.80 m, we can create custom leggings just for you! <a href=\"/pages/contact\">Contact us</a> for details. Note: custom orders incur an additional fee of €10.</p><p><strong>Tip:</strong> share your height and weight in the comments of your cart or send us a <a href=\"/pages/contact\">message</a>, that way we can make sure you'll receive the perfect fit!</p>",
-                        "width": "100%",
-                        "max_width": "normal",
-                        "alignment": "left",
-                        "type_preset": "rte",
-                        "font": "var(--font-body--family)",
-                        "font_size": "1rem",
-                        "line_height": "normal",
-                        "letter_spacing": "normal",
-                        "case": "none",
-                        "wrap": "pretty",
-                        "text_color": "",
-                        "background": false,
-                        "background_color": "#00000026",
-                        "corner_radius": 0,
-                        "padding-block-start": 0,
-                        "padding-block-end": 0,
-                        "padding-inline-start": 0,
-                        "padding-inline-end": 0
-                      },
-                      "blocks": {}
-                    }
-                  },
-                  "block_order": [
-                    "text_QgHLTg"
-                  ]
-                },
                 "accordion_row_3CaeTq": {
                   "type": "_accordion-row",
                   "settings": {
@@ -450,7 +411,7 @@
                     "text_BDnAeG": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Made from 100% soft, breathable cotton.</p>",
+                        "text": "<p>All our men's pants are made from 100% cotton.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -489,7 +450,7 @@
                     "text_txDqKw": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Keep your Funky Leggings looking fresh and fabulous:</p><p><strong>Machine wash</strong> gently at 40°C (105°F). Wash inside out.<br/><strong>Air dry</strong> in shade — skip the tumble dryer unless you'd like to shrink them a bit!</p>",
+                        "text": "<p>Keep your Funky men pants looking fresh:</p><ul><li><strong>Machine wash</strong> gently at 40°C (105°F). Wash inside out.</li><li><strong>Air dry</strong> <strong>in shade</strong>—skip the tumble dryer unless you’d like to shrink them a bit!</li></ul>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -528,7 +489,7 @@
                     "text_zfFG7U": {
                       "type": "text",
                       "settings": {
-                        "text": "<p>Made with love by Balinese artisans in the comfort of their own studio next to their home, which Funky Simplicity built for them in 2020.</p><p><a href=\"/pages/meet-the-makers\">Meet the people</a> behind your soon-to-be favorite leggings.</p>",
+                        "text": "<p>Made with love by Balinese artisans in the comfort of their own studio next to their home, which both Funky Simplicity built for them in 2020.<br/><br/>Get to know <a href=\"https://funkysimplicity.com/pages/meet-the-makers\" target=\"_blank\" title=\"https://funkysimplicity.com/pages/meet-the-makers\">the team</a> behind these effortlessly comfortable men's pants.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -597,7 +558,6 @@
               },
               "block_order": [
                 "accordion_row_pwJnTM",
-                "accordion_row_cGJXCC",
                 "accordion_row_3CaeTq",
                 "accordion_row_cbNXBB",
                 "accordion_row_Y9UVaP",

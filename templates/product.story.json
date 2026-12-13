@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "main": {
@@ -149,13 +158,13 @@
                   "settings": {
                     "savings_label": "Save",
                     "desktop_width_percent": 100,
-                    "sale_color": "#171717",
+                    "sale_color": "#e0ad40",
                     "sale_size": 22,
-                    "compare_color": "#777777",
-                    "compare_size": 18,
-                    "badge_background": "#596f53",
+                    "compare_color": "#a8a8a8",
+                    "compare_size": 22,
+                    "badge_background": "#000000",
                     "badge_text_color": "#ffffff",
-                    "badge_size": 13
+                    "badge_size": 14
                   },
                   "blocks": {}
                 }
@@ -233,10 +242,10 @@
                   "type": "add-to-cart",
                   "static": true,
                   "settings": {
-                    "style_class": "button",
-                    "custom_button_background": "#596f53",
-                    "custom_button_text": "#ffffff",
-                    "custom_button_border": "#596f53",
+                    "style_class": "button-secondary",
+                    "custom_button_background": "{{ settings.color_palette.foreground }}",
+                    "custom_button_text": "{{ settings.color_palette.background }}",
+                    "custom_button_border": "{{ settings.color_palette.background }}",
                     "button-class": "add_to_cart_button_class"
                   },
                   "blocks": {}
@@ -315,12 +324,12 @@
               "type": "content-box",
               "name": "Content Box",
               "settings": {
-                "feature_1_text": "High Quality Fabrics",
-                "feature_2_text": "Handmade Fairly in Bali",
-                "feature_3_text": "4 Way Stretch Cotton",
-                "feature_4_text": "Original Swiss Artwork",
-                "tip_heading": "Tip For First-Time Customers:",
-                "tip_text": "To Help Us Find Your Perfect Fit, Please Share Your Height And Weight In The Comments Section Of Your Cart!"
+                "feature_1_text": "90% cotton, 10% elastane",
+                "feature_2_text": "Handmade by one family in Bali",
+                "feature_3_text": "Ships from the Netherlands",
+                "feature_4_text": "Original Swiss artwork",
+                "tip_heading": "Tip for first-time customers:",
+                "tip_text": "To help us find your perfect fit, please share your height and weight in the comments section of your cart!"
               },
               "blocks": {}
             },
@@ -336,7 +345,7 @@
               "settings": {
                 "icon": "caret",
                 "dividers": true,
-                "divider_color": "#dfdfdf",
+                "divider_color": "#000000",
                 "type_preset": "h4",
                 "background_color": "",
                 "text_color": "",
@@ -558,7 +567,7 @@
                     "text_iMtbdi": {
                       "type": "text",
                       "settings": {
-                        "text": "<p><strong>Shipping</strong><br/>Free shipping in the Netherlands & free worldwide shipping for orders above €150.</p><p><strong>Returns</strong><br/>We want you to love your purchase! If you're not completely satisfied, you can return your order within 14 days. Just make sure the items are unworn, undamaged, and in their original packaging with tags attached. Unfortunately, we cannot accept returns on underwear, sale, or custom-made items.</p>",
+                        "text": "<p><strong>Shipping</strong><br/>Free shipping for orders above €150.</p><p><strong>Returns</strong><br/>We want you to love your purchase! If you're not completely satisfied, you can return your order within 14 days. Just make sure the items are unworn, undamaged, and in their original packaging with tags attached. Unfortunately, we cannot accept returns on underwear, sale or custom-made items.</p>",
                         "width": "100%",
                         "max_width": "normal",
                         "alignment": "left",
@@ -621,51 +630,11 @@
                 "padding-inline-end": 0
               },
               "blocks": {}
-            },
-            "text_callout_special": {
-              "type": "text",
-              "settings": {
-                "text": "<p><strong>From Bali With Soul</strong> — Every garment tells the story of fair wages, small-batch craftsmanship, and our Dutch-Balinese family partnership.</p>",
-                "width": "100%",
-                "max_width": "normal",
-                "alignment": "left",
-                "type_preset": "custom",
-                "font": "var(--font-body--family)",
-                "font_size": "0.875rem",
-                "line_height": "normal",
-                "letter_spacing": "normal",
-                "case": "none",
-                "wrap": "pretty",
-                "text_color": "#171717",
-                "background": true,
-                "background_color": "#eef1ea",
-                "corner_radius": 10,
-                "padding-block-start": 12,
-                "padding-block-end": 12,
-                "padding-inline-start": 16,
-                "padding-inline-end": 16
-              },
-              "blocks": {}
-            },
-            "inventory_level_live": {
-              "type": "product-inventory",
-              "settings": {
-                "inventory_threshold": 10,
-                "show_inventory_quantity": true,
-                "text_color": "",
-                "padding-block-start": 4,
-                "padding-block-end": 4,
-                "padding-inline-start": 0,
-                "padding-inline-end": 0
-              },
-              "blocks": {}
             }
           },
           "block_order": [
             "group_icgrde",
-            "text_callout_special",
             "variant_picker_R3rGDr",
-            "inventory_level_live",
             "buy_buttons_eYQEYi",
             "group_FhPqML",
             "content_box_XezpMz",
@@ -741,7 +710,7 @@
         "heading_size": "h2",
         "section_width": "page-width",
         "background_color": "",
-        "columns_desktop": 3,
+        "columns_desktop": "3",
         "columns_mobile": "2",
         "products_to_show": 8,
         "gap": 8,
@@ -806,17 +775,18 @@
         "text_color": "#ffffff",
         "heading": "<p>Cotton-Rich Fabric</p>",
         "heading_size": "small",
-        "description": "<p>All shirts and blouses are made from a 90% cotton, 10% elastane blend, combining the softness and breathability of cotton with comfortable stretch. The material feels soft on the skin and drapes beautifully along the body, creating a comfortable and elegant look that can be worn all day.</p>",
+        "description": "<p>Our leggings are made from a 90% cotton, 10% elastane blend: the softness and breathability of cotton with just enough stretch to move with you. Soft on the skin and comfortable all day, from the yoga mat to everyday life.</p>",
         "content_max_width": 720,
         "subtext": "Made with 90% cotton for a soft, breathable feel.",
         "button_label": "SHOP NOW",
-        "button_link": "",
+        "button_link": "shopify://collections/leggings",
         "button_style": "outline",
         "section_width": "full",
         "columns_desktop": 3,
         "section_min_height": "auto",
         "padding_top": 80,
-        "padding_bottom": 80
+        "padding_bottom": 80,
+        "description_men": "<p>Our men's training and yoga pants are made from 100% cotton: soft, breathable and comfortable all day, from the yoga mat to everyday life.</p>"
       }
     },
     "google_reviews_grid_LHeq7C": {
@@ -828,7 +798,7 @@
             "author": "Susann Schramm",
             "avatar_color": "#e06d53",
             "rating": 5,
-            "text": "I'm A Big Fan Of Funky Simplicity. The Leggings, Are Part Of My Everyday Outfits. Great Style And Quality For Yoga And Beyond. Thank You For Creating Such Cozy Fashion.",
+            "text": "I'm a big fan of Funky Simplicity. The leggings, are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -839,7 +809,7 @@
             "author": "Monali Reddy",
             "avatar_color": "#b93815",
             "rating": 5,
-            "text": "The Consistency In The Quality Of FunkySimplicity's Clothing Is Why I Had To Come Back And Purchase Myself Another Pair Of High Waist Flared Leggings. They're Of Excellent Quality And Breathable Material.",
+            "text": "The consistency in the quality of FunkySimplicity's clothing is why I had to come back and purchase myself another pair of high waist flared leggings. They're of excellent quality and breathable material.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -850,7 +820,7 @@
             "author": "Nicoletta Lenchi",
             "avatar_color": "#4d7c0f",
             "rating": 5,
-            "text": "This Is A Wonderful Shop With Eccellent Items. I Bought Amazing Pants Years Ago, I Wear Them So Much And They Still Look Beautiful. Very Friendly And Super Professional.",
+            "text": "This is a wonderful shop with eccellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -861,7 +831,7 @@
             "author": "Brenda Sanchez",
             "avatar_color": "#c2410c",
             "rating": 5,
-            "text": "I'm A Big Fan Of Flare Pants, But Since I'm Quite Tall, Most Of The Ones I've Found Are Too Short. Then I Discovered These, And I Absolutely Love Them! I Already Have Five Pairs.",
+            "text": "I'm a big fan of flare pants, but since I'm quite tall, most of the ones I've found are too short. Then I discovered these, and I absolutely love them! I already have five pairs.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -872,7 +842,7 @@
             "author": "Liila Fontana",
             "avatar_color": "#558b2f",
             "rating": 5,
-            "text": "Looooove All The Amazing Beautiful And So Comfy Funky Wearings Some I Have For Years Now Still Like New. Sooo Good Quality. Big Thank Youuu Funky Simplicity!",
+            "text": "Looooove all the amazing beautiful and so comfy funky wearings some I have for years now still like new. Sooo good quality. Big thank youuu Funky Simplicity!",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -883,51 +853,7 @@
             "author": "Marc Margherita",
             "avatar_color": "#2e7d32",
             "rating": 5,
-            "text": "I Love My Yoga Pants. I Have Two Pairs And After Wearing Them For Several Years They Look And Feel Like New. They Are My Go-To Comfy House Pants As Well As Stylish Leisure-Wear In The City.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_QJzy4R": {
-          "type": "review",
-          "settings": {
-            "author": "Susann Schramm",
-            "avatar_color": "#e06d53",
-            "rating": 5,
-            "text": "I'm A Big Fan Of Funky Simplicity. The Leggings, Are Part Of My Everyday Outfits. Great Style And Quality For Yoga And Beyond. Thank You For Creating Such Cozy Fashion.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_in3zwi": {
-          "type": "review",
-          "settings": {
-            "author": "Monali Reddy",
-            "avatar_color": "#b93815",
-            "rating": 5,
-            "text": "The Consistency In The Quality Of FunkySimplicity's Clothing Is Why I Had To Come Back And Purchase Myself Another Pair Of High Waist Flared Leggings. They're Of Excellent Quality And Breathable Material.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_9ddcjt": {
-          "type": "review",
-          "settings": {
-            "author": "Nicoletta Lenchi",
-            "avatar_color": "#4d7c0f",
-            "rating": 5,
-            "text": "This Is A Wonderful Shop With Eccellent Items. I Bought Amazing Pants Years Ago, I Wear Them So Much And They Still Look Beautiful. Very Friendly And Super Professional.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_QHkrFy": {
-          "type": "review",
-          "settings": {
-            "author": "Brenda Sanchez",
-            "avatar_color": "#c2410c",
-            "rating": 5,
-            "text": "I'm A Big Fan Of Flare Pants, But Since I'm Quite Tall, Most Of The Ones I've Found Are Too Short. Then I Discovered These, And I Absolutely Love Them! I Already Have Five Pairs.",
+            "text": "I love my yoga pants. I have two pairs and after wearing them for several years they look and feel like new. They are my go-to comfy house pants as well as stylish leisure-wear in the city.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -939,11 +865,7 @@
         "review_DFPGHa",
         "review_q8Bwag",
         "review_tnVjKC",
-        "review_jm6feN",
-        "review_QJzy4R",
-        "review_in3zwi",
-        "review_9ddcjt",
-        "review_QHkrFy"
+        "review_jm6feN"
       ],
       "name": "Customer Reviews Grid",
       "settings": {
@@ -1051,7 +973,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10
+            "border_radius": 0
           },
           "blocks": {
             "collection_title_z8Qepm": {
@@ -1093,7 +1015,7 @@
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10
+                "border_radius": 0
               },
               "blocks": {}
             }
@@ -1199,7 +1121,7 @@
         "overlay_color": "#000000",
         "overlay_opacity": 40,
         "heading": "The Perfect Leggings\nFrom Our Bali Family",
-        "heading_size": 36,
+        "heading_size": 56,
         "heading_max_width": 560,
         "text_color": "#ffffff",
         "box_border_color": "#ffffff",
@@ -1307,7 +1229,7 @@
       "name": "Community Mosaic Grid",
       "settings": {
         "heading": "Our Funky Community",
-        "heading_size": 36,
+        "heading_size": 28,
         "heading_alignment": "left",
         "section_width": "page-width",
         "gap": 10,
@@ -1315,9 +1237,9 @@
         "overlay_cta_label": "Lookbook →",
         "show_button": true,
         "button_label": "JOIN OUR COMMUNITY",
-        "button_link": "",
-        "button_bg": "#596f53",
-        "button_color": "#ffffff"
+        "button_link": "https://www.instagram.com/funkysimplicity/",
+        "button_bg": "#ffffff",
+        "button_color": "#000000"
       }
     },
     "featured_blog_posts_UGbMPW": {
@@ -1364,7 +1286,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -1380,7 +1302,7 @@
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10
+                "border_radius": 0
               },
               "blocks": {}
             },
@@ -1452,7 +1374,7 @@
         }
       },
       "custom_css": [
-        ".text-block--AcjJGOExJN0JYbVQ3V__static-blog-title p {font-size: 36px;}"
+        ".text-block--AcjJGOExJN0JYbVQ3V__static-blog-title p {font-size: 28px;}"
       ],
       "name": "t:names.blog_posts_grid",
       "settings": {
@@ -1948,7 +1870,7 @@
                 "text_YqgQ7p": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Original swiss artwork</p>",
+                    "text": "<p>Original Swiss artwork</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
