@@ -19,14 +19,15 @@
         "mobile_height": 735,
         "content_x": 50,
         "content_y": 52,
-        "overlay_opacity": 22,
+        "overlay_opacity": 0,
         "text_color": "#ffffff",
         "eyebrow": "HANDMADE IN BALI SINCE 1994",
         "heading": "Timeless Cotton Active Wear Made With Soul",
-        "primary_label": "SHOP NOW",
-        "primary_link": "shopify://collections/shop-by-style",
+        "primary_label": "SHOP LEGGINGS",
+        "primary_link": "shopify://collections/leggings",
         "secondary_label": "SHOP BY PRINTS",
-        "secondary_link": "shopify://collections/shop-by-print"
+        "secondary_link": "shopify://collections/shop-by-print",
+        "image_position_x": 70
       }
     },
     "hero_jVaWmY": {
@@ -181,8 +182,8 @@
         ".h1 {max-width: 623px; font-size: 46px; line-height: normal;}",
         ".button-custom {font-size: 14px; font-weight: 600;}",
         ".button-custom--AQW1neXVVZ2gzTTdEd__button_6B7rxm {border: 1px solid #fff;}",
-        ".button-custom--AcnVXVVpsSS8wdW5kd__button_iVzj3T:hover {background: #596f53; color: #fff;}",
-        ".button-custom--AQW1neXVVZ2gzTTdEd__button_6B7rxm:hover {background: #fff; color: #596f53;}"
+        ".button-custom--AcnVXVVpsSS8wdW5kd__button_iVzj3T:hover {background: #000; color: #fff;}",
+        ".button-custom--AQW1neXVVZ2gzTTdEd__button_6B7rxm:hover {background: #fff; color: #000;}"
       ],
       "name": "t:names.hero",
       "settings": {
@@ -566,7 +567,7 @@
                 "text_8qJJe6": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>4 Way Stretch Cotton</p>",
+                    "text": "<p>4 way stretch cotton</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -692,7 +693,7 @@
                 "text_w6m4AE": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>Original Swiss Artwork</p>",
+                    "text": "<p>Original swiss artwork</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
@@ -1108,7 +1109,7 @@
       "name": "Shop by Style Row",
       "settings": {
         "heading": "Shop by Style",
-        "columns_desktop": "4.5",
+        "columns_desktop": "7",
         "gap": 10,
         "background_color": "",
         "padding_top": 48,
@@ -1126,9 +1127,9 @@
             "link": "shopify://collections/shop-by-style",
             "open_in_new_tab": false,
             "style_class": "button",
-            "custom_button_background": "rgba(0,0,0,0)",
-            "custom_button_text": "{{ settings.color_palette.foreground }}",
-            "custom_button_border": "{{ settings.color_palette.foreground }}",
+            "custom_button_background": "{{ settings.color_palette.foreground }}",
+            "custom_button_text": "{{ settings.color_palette.background }}",
+            "custom_button_border": "{{ settings.color_palette.background }}",
             "link_text_color": "",
             "width": "fit-content",
             "custom_width": 100,
@@ -1143,8 +1144,8 @@
         "button_QVwkNk"
       ],
       "custom_css": [
-        ".button {background: #596f53; border: 1px solid #596f53; color: #fff; font-size: 14px;}",
-        ".button:hover {background: #fff; border: 1px solid #596f53; color: #596f53;}"
+        ".button:hover {background: #000; color: #fff;}",
+        ".button {font-size: 14px;}"
       ],
       "name": "t:names.rich_text_section",
       "settings": {
@@ -1248,7 +1249,7 @@
       "name": "Shop by Prints Row",
       "settings": {
         "heading": "Shop by Prints",
-        "columns_desktop": "4.5",
+        "columns_desktop": "7",
         "gap": 10,
         "background_color": "",
         "padding_top": 48,
@@ -1266,9 +1267,9 @@
             "link": "shopify://collections/shop-by-print",
             "open_in_new_tab": false,
             "style_class": "button",
-            "custom_button_background": "rgba(0,0,0,0)",
-            "custom_button_text": "{{ settings.color_palette.foreground }}",
-            "custom_button_border": "{{ settings.color_palette.foreground }}",
+            "custom_button_background": "{{ settings.color_palette.foreground }}",
+            "custom_button_text": "{{ settings.color_palette.background }}",
+            "custom_button_border": "{{ settings.color_palette.background }}",
             "link_text_color": "",
             "width": "fit-content",
             "custom_width": 100,
@@ -1283,8 +1284,8 @@
         "button_XVBiJK"
       ],
       "custom_css": [
-        ".button {background: #596f53; border: 1px solid #596f53; color: #fff; font-size: 14px;}",
-        ".button:hover {background: #fff; border: 1px solid #596f53; color: #596f53;}"
+        ".button:hover {background: #000; color: #fff;}",
+        ".button {font-size: 14px;}"
       ],
       "name": "t:names.rich_text_section",
       "settings": {
@@ -1415,7 +1416,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -1431,7 +1432,7 @@
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -1600,6 +1601,7 @@
           "type": "feature",
           "settings": {
             "icon": "flask",
+            "custom_image": "shopify://shop_images/ChatGPT_Image_Aug_20_2026_01_34_13_PM_1_9318d2d1-3b10-44cc-a9b1-7d94659585ff.png",
             "custom_svg": "",
             "title": "Cotton-Rich Fabric",
             "text": "Made with 90% cotton for a soft, breathable feel."
@@ -1618,6 +1620,7 @@
           "type": "feature",
           "settings": {
             "icon": "clock_recycle",
+            "custom_image": "shopify://shop_images/ChatGPT_Image_Aug_20_2026_01_34_13_PM_1_2_46dda474-24fe-4607-860c-51687bc1ab6b.png",
             "custom_svg": "",
             "title": "Made for Everyday Wear",
             "text": "Designed for comfort through regular wear."
@@ -1639,7 +1642,7 @@
         "text_color": "#ffffff",
         "heading": "<p>90% Cotton.<br/>10% Stretch.</p>",
         "heading_size": "small",
-        "description": "<p>Every piece is crafted from our signature 90% breathable cotton and 10% elastane blend, combining the natural softness of cotton with supportive 4-way stretch. The material feels like a second skin and drapes beautifully along the body for all-day movement and comfort.</p>",
+        "description": "<p>Our leggings are made from a 90% cotton, 10% elastane blend: the softness and breathability of cotton with just enough stretch to move with you. Soft on the skin and comfortable all day, from the yoga mat to everyday life.</p>",
         "content_max_width": 720,
         "subtext": "Ready to experience something different",
         "button_label": "SHOP NOW",
@@ -1649,7 +1652,8 @@
         "columns_desktop": 3,
         "section_min_height": "auto",
         "padding_top": 80,
-        "padding_bottom": 80
+        "padding_bottom": 80,
+        "description_men": "<p>Our men's training and yoga pants are made from 100% cotton: soft, breathable and comfortable all day, from the yoga mat to everyday life.</p>"
       }
     },
     "google_reviews_grid_FMnrpF": {
@@ -1661,7 +1665,7 @@
             "author": "Susann Schramm",
             "avatar_color": "#e06d53",
             "rating": 5,
-            "text": "I'm a big fan of Funky Simplicity. The leggings are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
+            "text": "I'm a big fan of Funky Simplicity. The leggings, are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -1672,7 +1676,7 @@
             "author": "Monali Reddy",
             "avatar_color": "#b93815",
             "rating": 5,
-            "text": "The consistency in the quality of Funky Simplicity's clothing is why I had to come back and purchase myself another pair of high-waist flared leggings. They're of excellent quality and breathable material.",
+            "text": "The consistency in the quality of FunkySimplicity's clothing is why I had to come back and purchase myself another pair of high waist flared leggings. They're of excellent quality and breathable material.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -1683,7 +1687,7 @@
             "author": "Nicoletta Lenchi",
             "avatar_color": "#4d7c0f",
             "rating": 5,
-            "text": "This is a wonderful shop with excellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
+            "text": "This is a wonderful shop with eccellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -1705,7 +1709,7 @@
             "author": "Liila Fontana",
             "avatar_color": "#558b2f",
             "rating": 5,
-            "text": "Love all the amazing, beautiful and so comfy Funky pieces — some I've had for years now and they still look like new. Such good quality. Big thank you, Funky Simplicity!",
+            "text": "Looooove all the amazing beautiful and so comfy funky wearings some I have for years now still like new. Sooo good quality. Big thank youuu Funky Simplicity!",
             "date": "4 months ago",
             "show_google_badge": true
           }
@@ -1720,50 +1724,6 @@
             "date": "4 months ago",
             "show_google_badge": true
           }
-        },
-        "review_URVYRd": {
-          "type": "review",
-          "settings": {
-            "author": "Susann Schramm",
-            "avatar_color": "#e06d53",
-            "rating": 5,
-            "text": "I'm a big fan of Funky Simplicity. The leggings are part of my everyday outfits. Great style and quality for yoga and beyond. Thank you for creating such cozy fashion.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_tzFYQ9": {
-          "type": "review",
-          "settings": {
-            "author": "Monali Reddy",
-            "avatar_color": "#b93815",
-            "rating": 5,
-            "text": "The consistency in the quality of Funky Simplicity's clothing is why I had to come back and purchase myself another pair of high-waist flared leggings. They're of excellent quality and breathable material.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_iMUYDf": {
-          "type": "review",
-          "settings": {
-            "author": "Nicoletta Lenchi",
-            "avatar_color": "#4d7c0f",
-            "rating": 5,
-            "text": "This is a wonderful shop with excellent items. I bought amazing pants years ago, I wear them so much and they still look beautiful. Very friendly and super professional.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
-        },
-        "review_8XpwTa": {
-          "type": "review",
-          "settings": {
-            "author": "Brenda Sanchez",
-            "avatar_color": "#c2410c",
-            "rating": 5,
-            "text": "I'm a big fan of flare pants, but since I'm quite tall, most of the ones I've found are too short. Then I discovered these, and I absolutely love them! I already have five pairs.",
-            "date": "4 months ago",
-            "show_google_badge": true
-          }
         }
       },
       "block_order": [
@@ -1772,11 +1732,7 @@
         "review_n4cRgA",
         "review_dQjmEF",
         "review_DaAXkp",
-        "review_nQ7kxz",
-        "review_URVYRd",
-        "review_tzFYQ9",
-        "review_iMUYDf",
-        "review_8XpwTa"
+        "review_nQ7kxz"
       ],
       "name": "Customer Reviews Grid",
       "settings": {
@@ -1875,7 +1831,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -1886,12 +1842,12 @@
               "type": "_product-card-gallery",
               "name": "t:names.product_card_media",
               "settings": {
-                "image_ratio": "portrait",
+                "image_ratio": "adapt",
                 "border": "none",
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10,
+                "border_radius": 0,
                 "padding-block-start": 0,
                 "padding-block-end": 0,
                 "padding-inline-start": 0,
@@ -1964,7 +1920,7 @@
         "gap": 16,
         "banner_image": "shopify://shop_images/22a3180f992737d14ae04e435e89b3c03242fca0.webp",
         "banner_heading": "For Him",
-        "banner_heading_size": "h2",
+        "banner_heading_size": "h1",
         "banner_subheading": "",
         "banner_link": "",
         "banner_text_color": "#ffffff",
@@ -2033,7 +1989,7 @@
         "overlay_color": "#000000",
         "overlay_opacity": 40,
         "heading": "The Perfect Leggings\nFrom Our Bali Family",
-        "heading_size": 36,
+        "heading_size": 56,
         "heading_max_width": 560,
         "text_color": "#ffffff",
         "box_border_color": "#ffffff",
@@ -2054,7 +2010,7 @@
             "link": "",
             "image_ratio": "adapt",
             "width": "custom",
-            "custom_width": 52,
+            "custom_width": 60,
             "width_mobile": "fill",
             "custom_width_mobile": 100,
             "height": "fit",
@@ -2062,7 +2018,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -2082,7 +2038,7 @@
             "vertical_alignment_flex_direction_column": "center",
             "gap": 12,
             "width": "custom",
-            "custom_width": 48,
+            "custom_width": 50,
             "width_mobile": "fill",
             "custom_width_mobile": 100,
             "height": "fit",
@@ -2188,10 +2144,10 @@
             "button_fQCbRa": {
               "type": "button",
               "settings": {
-                "label": "MEET THE MAKERS",
+                "label": "meet the makers",
                 "link": "shopify://pages/meet-the-makers",
                 "open_in_new_tab": false,
-                "style_class": "button",
+                "style_class": "button-secondary",
                 "custom_button_background": "{{ settings.color_palette.foreground }}",
                 "custom_button_text": "{{ settings.color_palette.background }}",
                 "custom_button_border": "{{ settings.color_palette.background }}",
@@ -2218,10 +2174,9 @@
         "group_4E9YAz"
       ],
       "custom_css": [
-        ".custom-section-content {background: #f6f6f6; padding: 30px; margin: 60px 0; border-radius: 12px;}",
+        ".custom-section-content {background: #f6f6f6; padding: 30px; margin: 60px 0;}",
         ".text-block--AY1NWV1VjRUZuYTZJd__text_CrQ7PA p {font-size: 36px; font-weight: 300 !important;}",
-        ".button, .button-secondary {background: #596f53; border: 1px solid #596f53; color: #fff;}",
-        ".button:hover, .button-secondary:hover {background: #fff; border: 1px solid #596f53; color: #596f53;}",
+        ".button-secondary:hover {background: none; border: 1px solid #000; color: #000;}",
         "@media (max-width: 767px) {.custom-section-content {margin: 30px 0; }}"
       ],
       "name": "t:names.image_with_text",
@@ -2351,7 +2306,7 @@
       "name": "Community Mosaic Grid",
       "settings": {
         "heading": "Our Funky Community",
-        "heading_size": 36,
+        "heading_size": 28,
         "heading_alignment": "left",
         "section_width": "page-width",
         "gap": 10,
@@ -2360,8 +2315,8 @@
         "show_button": true,
         "button_label": "JOIN OUR COMMUNITY",
         "button_link": "https://www.instagram.com/funkysimplicity/",
-        "button_bg": "#596f53",
-        "button_color": "#ffffff"
+        "button_bg": "#ffffff",
+        "button_color": "#000000"
       }
     },
     "featured_blog_posts_NaHffm": {
@@ -2408,7 +2363,7 @@
             "border_width": 1,
             "border_opacity": 100,
             "border_color": "",
-            "border_radius": 10,
+            "border_radius": 0,
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
@@ -2424,7 +2379,7 @@
                 "border_width": 1,
                 "border_opacity": 100,
                 "border_color": "",
-                "border_radius": 10
+                "border_radius": 0
               },
               "blocks": {}
             },
@@ -2496,7 +2451,7 @@
         }
       },
       "custom_css": [
-        ".text-block--AcjJGOExJN0JYbVQ3V__static-blog-title p {font-size: 36px;}"
+        ".text-block--AcjJGOExJN0JYbVQ3V__static-blog-title p {font-size: 28px;}"
       ],
       "name": "t:names.blog_posts_grid",
       "settings": {
@@ -2609,7 +2564,7 @@
       ],
       "custom_css": [
         ".ifb-grid {background: #f6f6f6; padding: 30px 0;}",
-        ".ifb-container {max-width: var(--fs-site-width, 1600px);}"
+        ".ifb-container {max-width: 1440px;}"
       ],
       "name": "Icon Features Bar",
       "settings": {
@@ -2636,11 +2591,11 @@
     "section_yeaQgP",
     "product_list_JKdyaE",
     "tabbed_collection_carousel_MFGEYK",
+    "hero_feature_boxes_KndTVh",
     "fabric_features_banner_Qikw9m",
     "google_reviews_grid_FMnrpF",
     "tabbed_collection_carousel_AUhyJ9",
     "featured_collection_split_EcGpnQ",
-    "hero_feature_boxes_KndTVh",
     "section_ctkgYh",
     "community_mosaic_grid_DVKKwQ",
     "featured_blog_posts_NaHffm",

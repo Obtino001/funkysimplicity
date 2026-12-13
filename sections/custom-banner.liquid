@@ -14,6 +14,7 @@
     --banner-content-y: {{ section.settings.content_y }}%;
     --banner-overlay-opacity: {{ section.settings.overlay_opacity | divided_by: 100.0 }};
     --banner-text-color: {{ section.settings.text_color }};
+    --banner-image-x: {{ section.settings.image_position_x | default: 50 }}%;
   "
 >
   <div class="custom-banner__media">
@@ -113,7 +114,13 @@
 
   .custom-banner__image {
     object-fit: cover;
-    object-position: center;
+    object-position: var(--banner-image-x, 50%) center;
+  }
+
+  @media (max-width: 749px) {
+    .custom-banner__image {
+      object-position: center;
+    }
   }
 
   .custom-banner__placeholder {
@@ -282,6 +289,17 @@
       "step": 5,
       "unit": "px",
       "default": 735
+    },
+    {
+      "type": "range",
+      "id": "image_position_x",
+      "label": "Desktop image horizontal focus",
+      "info": "Move right to keep the right side of the image in view.",
+      "min": 0,
+      "max": 100,
+      "step": 5,
+      "unit": "%",
+      "default": 50
     },
     {
       "type": "range",

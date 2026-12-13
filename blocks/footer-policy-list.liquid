@@ -1,5 +1,20 @@
 
-{% if shop.policies.size > 0 %}
+{% if shop.policies.size > 0 and block.settings.display == 'inline' %}
+  <ul
+    class="policy-list-inline list-unstyled custom-typography{% if block.settings.font_size != "" %} custom-font-size{% endif %}"
+    style="
+      {% render 'typography-style', preset: 'custom', settings: block.settings %}
+      {% if block.settings.text_color != blank %}--color-utilities: {{ block.settings.text_color }};{% endif %}
+    "
+    {{ block.shopify_attributes }}
+  >
+    {%- for policy in shop.policies -%}
+      {%- if policy != blank -%}
+        <li><a href="{{ policy.url }}" class="footer-utilities__text">{{- policy.title | escape -}}</a></li>
+      {%- endif -%}
+    {%- endfor -%}
+  </ul>
+{% elsif shop.policies.size > 0 %}
   <anchored-popover-component
     data-hover-triggered="true"
   >
@@ -47,6 +62,24 @@
 {% endif %}
 
 {% stylesheet %}
+  .policy-list-inline {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin: 0;
+    font-size: var(--font-size, 0.75rem);
+    text-transform: var(--text-transform, none);
+  }
+
+  .policy-list-inline a {
+    color: var(--color-utilities, inherit);
+    text-decoration: none;
+  }
+
+  .policy-list-inline a:hover {
+    text-decoration: underline;
+  }
+
   .policy-list-trigger {
     anchor-name: --terms-policies-trigger;
     cursor: pointer;
@@ -152,6 +185,16 @@
     {
       "type": "paragraph",
       "content": "t:content.manage_policies"
+    },
+    {
+      "type": "select",
+      "id": "display",
+      "label": "Display",
+      "options": [
+        { "value": "popover", "label": "Popover" },
+        { "value": "inline", "label": "Inline links" }
+      ],
+      "default": "popover"
     },
     {
       "type": "header",

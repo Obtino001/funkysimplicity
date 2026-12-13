@@ -12,6 +12,18 @@
   assign heading = section.settings.heading
   assign heading_size = section.settings.heading_size | default: 'large'
   assign description = section.settings.description
+  if product and section.settings.description_men != blank
+    assign ffb_is_men = false
+    for c in product.collections
+      if c.handle == section.settings.men_collection_handle
+        assign ffb_is_men = true
+        break
+      endif
+    endfor
+    if ffb_is_men
+      assign description = section.settings.description_men
+    endif
+  endif
   assign content_max_width = section.settings.content_max_width | default: 720
   assign text_color = section.settings.text_color | default: '#ffffff'
   assign subtext = section.settings.subtext
@@ -546,7 +558,19 @@
       "type": "richtext",
       "id": "description",
       "label": "Description",
-      "default": "<p>All shirts and blouses are made from a 90% cotton, 10% elastane blend, combining the softness and breathability of cotton with comfortable stretch. The material feels soft on the skin and drapes beautifully along the body, creating a comfortable and elegant look that can be worn all day.</p>"
+      "default": "<p>Our leggings are made from a 90% cotton, 10% elastane blend: the softness and breathability of cotton with just enough stretch to move with you. Soft on the skin and comfortable all day, from the yoga mat to everyday life.</p>"
+    },
+    {
+      "type": "richtext",
+      "id": "description_men",
+      "label": "Description for men's products",
+      "info": "Shown on product pages for products in the men's collection below."
+    },
+    {
+      "type": "text",
+      "id": "men_collection_handle",
+      "label": "Men's collection handle",
+      "default": "men-collection"
     },
     {
       "type": "range",
@@ -701,7 +725,7 @@
       "settings": {
         "heading": "<p>Cotton-Rich Fabric</p>",
         "heading_size": "large",
-        "description": "<p>All shirts and blouses are made from a 90% cotton, 10% elastane blend, combining the softness and breathability of cotton with comfortable stretch. The material feels soft on the skin and drapes beautifully along the body, creating a comfortable and elegant look that can be worn all day.</p>",
+        "description": "<p>Our leggings are made from a 90% cotton, 10% elastane blend: the softness and breathability of cotton with just enough stretch to move with you. Soft on the skin and comfortable all day, from the yoga mat to everyday life.</p>",
         "subtext": "Made with 90% cotton for a soft, breathable feel.",
         "button_label": "SHOP NOW",
         "columns_desktop": 3,
