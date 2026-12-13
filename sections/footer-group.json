@@ -851,7 +851,7 @@
           "settings": {
             "show_powered_by": false,
             "show_agency_credit": true,
-            "text_color": "",
+            "text_color": "#ffffff",
             "font_size": "0.75rem",
             "case": "none"
           },
@@ -861,7 +861,7 @@
           "type": "footer-policy-list",
           "settings": {
             "display": "inline",
-            "text_color": "",
+            "text_color": "#ffffff",
             "font_size": "0.75rem",
             "case": "none"
           },
@@ -876,9 +876,9 @@
       "settings": {
         "section_width": "page-width",
         "gap": 24,
-        "background_color": "{{ settings.color_palette.background }}",
+        "background_color": "#596f53",
         "divider_thickness": 1,
-        "divider_color": "{{ settings.color_palette.color2 }}",
+        "divider_color": "rgba(255,255,255,0.25)",
         "padding-block-start": 20,
         "padding-block-end": 48
       }

@@ -327,7 +327,7 @@
                 "feature_1_text": "100% cotton",
                 "feature_2_text": "Handmade by one family in Bali",
                 "feature_3_text": "Ships from the Netherlands",
-                "feature_4_text": "Original Swiss artwork",
+                "feature_4_text": "",
                 "tip_heading": "Tip for first-time customers:",
                 "tip_text": "To help us find your perfect fit, please share your height and weight in the comments section of your cart!"
               },
@@ -1120,7 +1120,7 @@
         "image": "shopify://shop_images/9c1878b625f414decf9e9f5e18c2390e3b8af640.webp",
         "overlay_color": "#000000",
         "overlay_opacity": 40,
-        "heading": "The Perfect Leggings\nFrom Our Bali Family",
+        "heading": "Made With Soul\nBy Our Bali Family",
         "heading_size": 56,
         "heading_max_width": 560,
         "text_color": "#ffffff",
