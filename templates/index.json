@@ -1235,6 +1235,90 @@
             "image": "shopify://shop_images/Flares_Cream_Olive_Feather_2025_front_web.jpg",
             "title": "Feather"
           }
+        },
+        "print_argus": {
+          "type": "style",
+          "settings": {
+            "collection": "argus",
+            "title": "Argus"
+          }
+        },
+        "print_nagomi": {
+          "type": "style",
+          "settings": {
+            "collection": "nagomi",
+            "title": "Nagomi"
+          }
+        },
+        "print_dragon_print": {
+          "type": "style",
+          "settings": {
+            "collection": "dragon-print",
+            "title": "Dragon"
+          }
+        },
+        "print_crocodile_print": {
+          "type": "style",
+          "settings": {
+            "collection": "crocodile-print",
+            "title": "Crocodile"
+          }
+        },
+        "print_leopard_print": {
+          "type": "style",
+          "settings": {
+            "collection": "leopard-print",
+            "title": "Leopard"
+          }
+        },
+        "print_lightning": {
+          "type": "style",
+          "settings": {
+            "collection": "lightning",
+            "title": "Lightning"
+          }
+        },
+        "print_smokey_prints": {
+          "type": "style",
+          "settings": {
+            "collection": "smokey-prints",
+            "title": "Smokey"
+          }
+        },
+        "print_wild": {
+          "type": "style",
+          "settings": {
+            "collection": "wild",
+            "title": "Wild"
+          }
+        },
+        "print_lionfish": {
+          "type": "style",
+          "settings": {
+            "collection": "lionfish",
+            "title": "Lionfish"
+          }
+        },
+        "print_coral": {
+          "type": "style",
+          "settings": {
+            "collection": "coral",
+            "title": "Coral"
+          }
+        },
+        "print_jaguar": {
+          "type": "style",
+          "settings": {
+            "collection": "jaguar",
+            "title": "Jaguar"
+          }
+        },
+        "print_cow": {
+          "type": "style",
+          "settings": {
+            "collection": "cow",
+            "title": "Cow"
+          }
         }
       },
       "block_order": [
@@ -1244,7 +1328,19 @@
         "style_4",
         "style_5",
         "style_6",
-        "style_7"
+        "style_7",
+        "print_argus",
+        "print_nagomi",
+        "print_dragon_print",
+        "print_crocodile_print",
+        "print_leopard_print",
+        "print_lightning",
+        "print_smokey_prints",
+        "print_wild",
+        "print_lionfish",
+        "print_coral",
+        "print_jaguar",
+        "print_cow"
       ],
       "name": "Shop by Prints Row",
       "settings": {
