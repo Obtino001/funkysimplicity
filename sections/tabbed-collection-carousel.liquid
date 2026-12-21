@@ -585,7 +585,7 @@
           const titleEl = card.querySelector('.tcc-card__title');
           const priceEl = card.querySelector('.tcc-card__price-row');
           root.querySelector('.tcc-quick-shop-sheet__title').textContent = titleEl ? titleEl.textContent.trim() : '';
-          root.querySelector('.tcc-quick-shop-sheet__price').textContent = priceEl ? priceEl.textContent.trim() : '';
+          root.querySelector('.tcc-quick-shop-sheet__price').innerHTML = priceEl ? priceEl.innerHTML : '';
           activeCard = card;
           card.classList.add('is-quick-shop-open');
           document.documentElement.classList.add('tcc-quick-shop-sheet-lock');
