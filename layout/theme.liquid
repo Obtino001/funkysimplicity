@@ -238,10 +238,10 @@
     </script>
     <script src="{{ 'fs-size-default.js' | asset_url }}" defer></script>
     <style>
-      [transparent="not-sticky"]:not([data-sticky-state="active"]) :is(a, summary, button, span) {
+      [transparent="not-sticky"]:not([data-sticky-state="active"]) .header__row--top :is(.menu-list__link, .header-menu summary, .dropdown-localization__button, .currency-code) {
         text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
       }
-      [transparent="not-sticky"]:not([data-sticky-state="active"]) svg {
+      [transparent="not-sticky"]:not([data-sticky-state="active"]) .header__row--top :is(.header-actions__action, .header-actions__cart-icon, .header__icon--menu, .search-action) svg {
         filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6));
       }
       .tcc-quick-shop-sheet__price .tcc-price--compare,
