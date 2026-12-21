@@ -21,10 +21,20 @@
     echo 'none'
   else
     assign fs_found = ''
+    assign fs_base = product.selected_or_first_available_variant
     assign fs_targets = 'S,M' | split: ','
     for fs_t in fs_targets
+      for fs_pass in (1..2)
       for fs_variant in product.variants
-        if fs_variant.available
+        assign fs_same_rest = true
+        if fs_pass == 1
+          for fs_o in fs_variant.options
+            if forloop.index != fs_pos and fs_o != fs_base.options[forloop.index0]
+              assign fs_same_rest = false
+            endif
+          endfor
+        endif
+        if fs_variant.available and fs_same_rest
           case fs_pos
             when 1
               assign fs_val = fs_variant.option1
@@ -39,6 +49,10 @@
             break
           endif
         endif
+      endfor
+      if fs_found != ''
+        break
+      endif
       endfor
       if fs_found != ''
         break

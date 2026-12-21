@@ -149,9 +149,18 @@
               <div class="tcc-option-label">{{ option.name }}</div>
               <div class="tcc-option-values">
                 {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
+                  {%- liquid
+                    assign fs_value_in_stock = false
+                    for fs_v in product.variants
+                      if fs_v.available and fs_v.options[fs_opt_i] == value
+                        assign fs_value_in_stock = true
+                        break
+                      endif
+                    endfor
+                  -%}
                   <button
                     type="button"
-                    class="tcc-opt-pill{% unless fs_prompt and fs_is_size %}{% if fs_current_value == value %} is-selected{% endif %}{% endunless %}"
+                    class="tcc-opt-pill{% unless fs_prompt and fs_is_size %}{% if fs_current_value == value %} is-selected{% endif %}{% endunless %}{% unless fs_value_in_stock %} is-soldout{% endunless %}"
                     data-value="{{ value | escape }}"
                   >
                     {{ value }}

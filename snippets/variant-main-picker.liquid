@@ -28,7 +28,7 @@
   if size_chart_page != blank
     for option in product_resource.options_with_values
       assign normalized_option_name = option.name | downcase | strip
-      if normalized_option_name == 'size'
+      if normalized_option_name == 'size' or normalized_option_name == 'maat' or normalized_option_name == 'størrelse' or normalized_option_name == 'grootte'
         assign has_size_option = true
         break
       endif
@@ -111,7 +111,8 @@
 
           assign normalized_option_name = product_option.name | downcase | strip
           assign show_size_chart = false
-          if size_chart_page != blank and normalized_option_name == 'size'
+          assign fs_size_names = 'size,maat,størrelse,grootte' | split: ','
+          if size_chart_page != blank and fs_size_names contains normalized_option_name
             assign show_size_chart = true
           endif
         -%}
