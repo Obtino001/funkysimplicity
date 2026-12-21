@@ -238,6 +238,16 @@
     </script>
     <script src="{{ 'fs-size-default.js' | asset_url }}" defer></script>
     <style>
+      [transparent="not-sticky"]:not([data-sticky-state="active"]) :is(a, summary, button, span) {
+        text-shadow: 0 1px 6px rgba(0, 0, 0, 0.55);
+      }
+      [transparent="not-sticky"]:not([data-sticky-state="active"]) svg {
+        filter: drop-shadow(0 1px 3px rgba(0, 0, 0, 0.6));
+      }
+      .tcc-quick-shop-sheet__price .tcc-price--compare,
+      .tcc-quick-shop-sheet__price .tcc-save-badge {
+        margin-left: 6px;
+      }
       .tcc-save-badge {
         margin-left: 6px;
       }
