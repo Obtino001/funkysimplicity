@@ -27,7 +27,9 @@
         "primary_link": "shopify://collections/leggings",
         "secondary_label": "SHOP BY PRINTS",
         "secondary_link": "shopify://collections/shop-by-print",
-        "image_position_x": 70
+        "image_position_x": 70,
+        "desktop_layout": "left",
+        "mobile_text_bottom": true
       }
     },
     "hero_jVaWmY": {

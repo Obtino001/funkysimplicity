@@ -6,7 +6,7 @@
 
 <section
   id="CustomBanner-{{ section.id }}"
-  class="custom-banner"
+  class="custom-banner custom-banner--desktop-{{ section.settings.desktop_layout | default: 'center' }}{% if section.settings.mobile_text_bottom %} custom-banner--mobile-bottom{% endif %}"
   style="
     --banner-height: {{ section.settings.desktop_height }}px;
     --banner-height-mobile: {{ section.settings.mobile_height }}px;
@@ -262,6 +262,50 @@
       width: 100%;
     }
   }
+
+  .custom-banner__content {
+    text-shadow: 0 1px 14px rgba(0, 0, 0, 0.28);
+  }
+
+  .custom-banner__button {
+    text-shadow: none;
+  }
+
+  @media screen and (min-width: 750px) {
+    .custom-banner--desktop-left .custom-banner__overlay {
+      opacity: 1;
+      background: linear-gradient(90deg, rgba(0, 0, 0, 0.3) 0%, rgba(0, 0, 0, 0.12) 38%, rgba(0, 0, 0, 0) 60%);
+    }
+
+    .custom-banner--desktop-left .custom-banner__content {
+      left: max(40px, calc((100vw - 1224px) / 2 + 24px));
+      width: min(560px, 48vw);
+      transform: translate(0, -50%);
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .custom-banner--desktop-left .custom-banner__heading {
+      max-width: 560px;
+    }
+
+    .custom-banner--desktop-left .custom-banner__actions {
+      justify-content: flex-start;
+    }
+  }
+
+  @media screen and (max-width: 749px) {
+    .custom-banner--mobile-bottom .custom-banner__overlay {
+      opacity: 1;
+      background: linear-gradient(to top, rgba(0, 0, 0, 0.62) 0%, rgba(0, 0, 0, 0.35) 32%, rgba(0, 0, 0, 0) 58%);
+    }
+
+    .custom-banner--mobile-bottom .custom-banner__content {
+      top: auto;
+      bottom: 32px;
+      transform: translate(-50%, 0);
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -310,6 +354,22 @@
       "step": 5,
       "unit": "%",
       "default": 50
+    },
+    {
+      "type": "select",
+      "id": "desktop_layout",
+      "label": "Desktop text position",
+      "options": [
+        { "value": "center", "label": "Use position sliders" },
+        { "value": "left", "label": "Left, with soft shade" }
+      ],
+      "default": "center"
+    },
+    {
+      "type": "checkbox",
+      "id": "mobile_text_bottom",
+      "label": "Mobile: text at bottom with shade",
+      "default": false
     },
     {
       "type": "range",
