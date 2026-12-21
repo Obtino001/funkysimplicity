@@ -236,5 +236,13 @@
         }
       })();
     </script>
+    <script src="{{ 'fs-size-default.js' | asset_url }}" defer></script>
+    <style>
+      .fs-size-required .shopify-payment-button,
+      .fs-size-required shopify-accelerated-checkout {
+        pointer-events: none;
+        opacity: 0.5;
+      }
+    </style>
   </body>
 </html>

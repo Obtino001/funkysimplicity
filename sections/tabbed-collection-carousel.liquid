@@ -837,7 +837,7 @@
       // Initialize selected non-color options from active pills
       card.querySelectorAll('.tcc-option-group').forEach(group => {
         const optIndex = group.dataset.optionIndex;
-        const activePill = group.querySelector('.tcc-opt-pill.is-selected') || group.querySelector('.tcc-opt-pill');
+        const activePill = group.querySelector('.tcc-opt-pill.is-selected') || (group.dataset.fsRequired ? null : group.querySelector('.tcc-opt-pill'));
         if (activePill) {
           selectedOptions[optIndex] = activePill.dataset.value;
         }
@@ -845,6 +845,9 @@
 
       function resolveVariant() {
         if (!productData || !productData.variants) return null;
+        const missingRequired = Array.from(card.querySelectorAll('.tcc-option-group[data-fs-required]'))
+          .some(group => !selectedOptions[group.dataset.optionIndex]);
+        if (missingRequired) return 'select-size';
         let found = productData.variants.find(v => {
           return Object.keys(selectedOptions).every(idx => {
             const optKey = 'option' + idx;
@@ -861,6 +864,14 @@
 
       function updateCardState() {
         const variant = resolveVariant();
+
+        if (variant === 'select-size') {
+          if (addBtn) {
+            addBtn.disabled = true;
+            addBtn.textContent = 'SELECT SIZE';
+          }
+          return;
+        }
 
         if (variant) {
           // Update Price using active store currency
