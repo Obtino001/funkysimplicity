@@ -25,13 +25,17 @@
     });
     const fieldset = inputs[0].closest('fieldset');
     const legendValue = fieldset && fieldset.querySelector('[data-selected-value]');
-    if (legendValue) legendValue.textContent = '';
+    if (legendValue) legendValue.textContent = 'Select a size';
 
     const scope = scopeOf(picker);
     scope.classList.add('fs-size-required');
     scope.querySelectorAll('button[name="add"]').forEach((button) => {
       button.disabled = true;
       button.dataset.fsSelectSize = 'true';
+      const label = Array.from(button.childNodes).find(
+        (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()
+      );
+      if (label) label.textContent = 'Select a size';
     });
 
     picker.addEventListener(
