@@ -86,7 +86,7 @@
         endfor
       endif
     -%}
-    <script type="application/json" data-fs-default>
+    <script type="application/fs-default+json" data-fs-default>
       {"mode": {{ fs_mode | json }}, "variantId": {{ fs_default_variant.id | default: 0 | json }}, "names": {{ product_resource.options | json }}, "values": {{ fs_default_variant.options | default: '' | json }}}
     </script>
     <form class="variant-picker__form">
