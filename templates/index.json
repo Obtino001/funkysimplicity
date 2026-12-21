@@ -1324,6 +1324,7 @@
         }
       },
       "block_order": [
+        "print_jaguar",
         "style_1",
         "style_2",
         "style_3",
@@ -1336,13 +1337,12 @@
         "print_dragon_print",
         "print_crocodile_print",
         "print_leopard_print",
-        "print_lightning",
         "print_smokey_prints",
         "print_wild",
         "print_lionfish",
-        "print_coral",
-        "print_jaguar",
-        "print_cow"
+        "print_cow",
+        "print_lightning",
+        "print_coral"
       ],
       "name": "Shop by Prints Row",
       "settings": {
