@@ -1,0 +1,53 @@
+{%- doc -%}
+  Picks the size that is selected when a product first loads.
+  Outputs a variant id (first available S, otherwise first available M),
+  'prompt' when neither S nor M is available, or 'none' when the product has no size choice.
+
+  @param {object} product - The product.
+{%- enddoc -%}
+{%- liquid
+  assign fs_pos = 0
+  for fs_option in product.options_with_values
+    assign fs_name = fs_option.name | downcase
+    if fs_name contains 'size' or fs_name contains 'maat' or fs_name contains 'størrelse' or fs_name contains 'grootte' or fs_name contains 'größe'
+      if fs_option.values.size > 1
+        assign fs_pos = fs_option.position
+      endif
+      break
+    endif
+  endfor
+
+  if fs_pos == 0 or product.available == false
+    echo 'none'
+  else
+    assign fs_found = ''
+    assign fs_targets = 'S,M' | split: ','
+    for fs_t in fs_targets
+      for fs_variant in product.variants
+        if fs_variant.available
+          case fs_pos
+            when 1
+              assign fs_val = fs_variant.option1
+            when 2
+              assign fs_val = fs_variant.option2
+            else
+              assign fs_val = fs_variant.option3
+          endcase
+          assign fs_val = fs_val | upcase | strip
+          if fs_val == fs_t
+            assign fs_found = fs_variant.id
+            break
+          endif
+        endif
+      endfor
+      if fs_found != ''
+        break
+      endif
+    endfor
+    if fs_found == ''
+      echo 'prompt'
+    else
+      echo fs_found
+    endif
+  endif
+-%}

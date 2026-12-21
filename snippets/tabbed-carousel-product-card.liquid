@@ -14,6 +14,22 @@
 
 {% liquid
   assign current_variant = product.selected_or_first_available_variant
+  capture fs_default
+    render 'fs-default-variant', product: product
+  endcapture
+  assign fs_default = fs_default | strip
+  assign fs_prompt = false
+  if fs_default == 'prompt'
+    assign fs_prompt = true
+  elsif fs_default != 'none'
+    assign fs_default_id = fs_default | plus: 0
+    for fs_v in product.variants
+      if fs_v.id == fs_default_id
+        assign current_variant = fs_v
+        break
+      endif
+    endfor
+  endif
   assign featured_image = current_variant.featured_image | default: product.featured_image
   assign secondary_image = product.images[1]
   assign aspect_ratio_class = 'tcc-card__media-wrapper--portrait'
@@ -116,17 +132,26 @@
         {%- for option in product.options_with_values -%}
           {%- assign opt_name_down = option.name | downcase -%}
           {%- unless opt_name_down contains 'color' or opt_name_down contains 'colour' -%}
+            {%- liquid
+              assign fs_is_size = false
+              if opt_name_down contains 'size' or opt_name_down contains 'maat' or opt_name_down contains 'størrelse'
+                assign fs_is_size = true
+              endif
+              assign fs_opt_i = option.position | minus: 1
+              assign fs_current_value = current_variant.options[fs_opt_i]
+            -%}
             <div
               class="tcc-option-group"
               data-option-name="{{ option.name | escape }}"
               data-option-index="{{ option.position }}"
+              {% if fs_prompt and fs_is_size %}data-fs-required="true"{% endif %}
             >
               <div class="tcc-option-label">{{ option.name }}</div>
               <div class="tcc-option-values">
-                {%- for value in option.values -%}
+                {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
                   <button
                     type="button"
-                    class="tcc-opt-pill{% if option.selected_value == value or forloop.first %} is-selected{% endif %}"
+                    class="tcc-opt-pill{% unless fs_prompt and fs_is_size %}{% if fs_current_value == value %} is-selected{% endif %}{% endunless %}"
                     data-value="{{ value | escape }}"
                   >
                     {{ value }}
@@ -142,9 +167,11 @@
         type="button"
         class="tcc-add-btn"
         data-variant-id="{{ current_variant.id }}"
-        {% unless current_variant.available %}disabled{% endunless %}
+        {% if fs_prompt or current_variant.available == false %}disabled{% endif %}
       >
-        {%- if current_variant.available -%}
+        {%- if fs_prompt -%}
+          SELECT SIZE
+        {%- elsif current_variant.available -%}
           ADD TO CART
         {%- else -%}
           SOLD OUT

@@ -1,0 +1,36 @@
+{%- doc -%}
+  Outputs a comma-separated list of value indexes for one product option.
+  Size options come out in ascending size order (XXS to 8XL); other options keep their admin order.
+
+  @param {object} option - A product option from product.options_with_values.
+{%- enddoc -%}
+{%- liquid
+  assign fs_name = option.name | downcase
+  assign fs_is_size = false
+  if fs_name contains 'size' or fs_name contains 'maat' or fs_name contains 'størrelse' or fs_name contains 'grootte' or fs_name contains 'größe'
+    assign fs_is_size = true
+  endif
+  assign fs_out = ''
+  if fs_is_size
+    assign fs_order = 'XXXS,XXS,XS,S,M,L,XL,XXL,2XL,XXXL,3XL,4XL,5XL,6XL,7XL,8XL' | split: ','
+    for fs_s in fs_order
+      for fs_v in option.values
+        assign fs_vu = fs_v | upcase | strip
+        if fs_vu == fs_s
+          assign fs_out = fs_out | append: forloop.index0 | append: ','
+        endif
+      endfor
+    endfor
+    for fs_v in option.values
+      assign fs_vu = fs_v | upcase | strip
+      unless fs_order contains fs_vu
+        assign fs_out = fs_out | append: forloop.index0 | append: ','
+      endunless
+    endfor
+  else
+    for fs_v in option.values
+      assign fs_out = fs_out | append: forloop.index0 | append: ','
+    endfor
+  endif
+  echo fs_out
+-%}

@@ -90,7 +90,7 @@
               aria-label="{{ option.name | escape }}"
               data-option-position="{{ option.position }}"
             >
-              {%- for value in option.values -%}
+              {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
                 <button
                   type="button"
                   class="cart-recommendation__swatch{% if forloop.first %} is-selected{% endif %}"
@@ -115,7 +115,7 @@
               aria-label="{{ option.name | escape }}"
               data-option-position="{{ option.position }}"
             >
-              {%- for value in option.values -%}
+              {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
                 <button
                   type="button"
                   class="cart-complementary-card__option{% if forloop.first %} is-selected{% endif %}"
@@ -207,7 +207,7 @@
             aria-label="{{ option.name | escape }}"
             data-option-position="{{ option.position }}"
           >
-            {%- for value in option.values -%}
+            {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
               <button
                 type="button"
                 class="cart-recommendation__swatch{% if forloop.first %} is-selected{% endif %}"
@@ -232,7 +232,7 @@
             aria-label="{{ option.name | escape }}"
             data-option-position="{{ option.position }}"
           >
-            {%- for value in option.values -%}
+            {%- capture fs_idx -%}{% render 'fs-option-order', option: option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign value = option.values[fs_n] -%}
               <button
                 type="button"
                 class="cart-complementary-card__option{% if forloop.first %} is-selected{% endif %}"

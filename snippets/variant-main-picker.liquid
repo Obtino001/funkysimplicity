@@ -68,6 +68,27 @@
       data-shopify-visual-preview
     {% endif %}
   >
+    {%- capture fs_default -%}{% render 'fs-default-variant', product: product_resource %}{%- endcapture -%}
+    {%- liquid
+      assign fs_default = fs_default | strip
+      assign fs_mode = 'default'
+      if fs_default == 'none' or fs_default == 'prompt'
+        assign fs_mode = fs_default
+      endif
+      assign fs_default_variant = null
+      if fs_mode == 'default'
+        assign fs_default_id = fs_default | plus: 0
+        for fs_v in product_resource.variants
+          if fs_v.id == fs_default_id
+            assign fs_default_variant = fs_v
+            break
+          endif
+        endfor
+      endif
+    -%}
+    <script type="application/json" data-fs-default>
+      {"mode": {{ fs_mode | json }}, "variantId": {{ fs_default_variant.id | default: 0 | json }}, "names": {{ product_resource.options | json }}, "values": {{ fs_default_variant.options | default: '' | json }}}
+    </script>
     <form class="variant-picker__form">
       {%- for product_option in product_resource.options_with_values -%}
         {%- liquid
@@ -145,7 +166,7 @@
               </span>
             </legend>
 
-            {%- for product_option_value in product_option.values -%}
+            {%- capture fs_idx -%}{% render 'fs-option-order', option: product_option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign product_option_value = product_option.values[fs_n] -%}
               {% if product_option_value.size > longest_value and option_id_attribute %}
                 {% assign longest_value = product_option_value.size %}
               {% endif %}
@@ -258,7 +279,7 @@
                 name="options[{{ product_option.name | escape }}]"
                 class="variant-option__select"
               >
-                {%- for product_option_value in product_option.values -%}
+                {%- capture fs_idx -%}{% render 'fs-option-order', option: product_option %}{%- endcapture -%}{%- assign fs_idx = fs_idx | strip | split: ',' -%}{%- for fs_i in fs_idx -%}{%- assign fs_n = fs_i | plus: 0 -%}{%- assign product_option_value = product_option.values[fs_n] -%}
                   <option
                     value="{{ product_option_value | escape }}"
                     data-input-id="{{ product_option.position }}-{{ forloop.index0 }}"
