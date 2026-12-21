@@ -150,7 +150,7 @@
       },
       "9094328589753815681": {
         "type": "shopify://apps/hextom-shipping-bar/blocks/fsb-embeded-block/7ef5d9af-75a2-45c7-9b1b-f9240ee488e9",
-        "disabled": false,
+        "disabled": true,
         "settings": {}
       },
       "13768625480086291342": {
