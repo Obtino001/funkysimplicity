@@ -2040,9 +2040,10 @@
       }
 
       #header-component[transparent]:not([data-sticky-state='active']) .header-logo__image {
-        height: 45px !important;
+        height: auto !important;
         width: auto !important;
-        max-width: 170px;
+        max-height: 45px;
+        max-width: min(170px, 40vw);
       }
 
       header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]),
@@ -2072,9 +2073,10 @@
 
       header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header-logo__image,
       #header-component[transparent][data-sticky-state='active'] .header-logo__image {
-        height: 44px !important;
+        height: auto !important;
         width: auto !important;
-        max-width: 132px;
+        max-height: 44px;
+        max-width: min(132px, 36vw);
       }
 
       #header-component .header__row--top .menu-drawer-container .header__icon--summary,
