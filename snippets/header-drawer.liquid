@@ -2104,7 +2104,8 @@
     }
   }
 
-  @media screen and (min-width: 990px) {
+  /* Drawer is the menu below 1280px (see setHeaderMenuStyle), so keep its utilities until then */
+  @media screen and (min-width: 1280px) {
     .menu-drawer__search,
     .menu-drawer__view-all,
     .menu-drawer__localization-group {
