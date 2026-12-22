@@ -32,7 +32,14 @@
         "mobile_text_bottom": true,
         "mobile_content_below": true,
         "mobile_hide_eyebrow": true,
-        "mobile_heading_size": 28
+        "mobile_heading_size": 28,
+        "mobile_image_offset": 48,
+        "mobile_image_offset_color": "#0c91dc",
+        "mobile_image_text": "Wear\nHuman\nHappiness.",
+        "mobile_image_text_x": 62,
+        "mobile_image_text_y": 20,
+        "mobile_image_text_size": 26,
+        "mobile_image_text_color": "#ffffff"
       }
     },
     "hero_jVaWmY": {

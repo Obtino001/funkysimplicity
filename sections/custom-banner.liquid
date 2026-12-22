@@ -10,6 +10,12 @@
   style="
     --banner-height: {{ section.settings.desktop_height }}px;
     --banner-height-mobile: {{ section.settings.mobile_height }}px;
+    --banner-mobile-offset: {{ section.settings.mobile_image_offset | default: 0 }}px;
+    --banner-mobile-offset-color: {{ section.settings.mobile_image_offset_color | default: '#0c91dc' }};
+    --banner-image-text-x: {{ section.settings.mobile_image_text_x | default: 62 }}%;
+    --banner-image-text-y-num: {{ section.settings.mobile_image_text_y | default: 22 | divided_by: 100.0 }};
+    --banner-image-text-size: {{ section.settings.mobile_image_text_size | default: 26 }}px;
+    --banner-image-text-color: {{ section.settings.mobile_image_text_color | default: '#ffffff' }};
     --banner-heading-mobile: {{ section.settings.mobile_heading_size | default: 30 }}px;
     --banner-mobile-ratio: {{ mobile_image.aspect_ratio | default: 0.52 }};
     --banner-content-x: {{ section.settings.content_x }}%;
@@ -49,6 +55,9 @@
       {{ 'hero-apparel-1' | placeholder_svg_tag: 'custom-banner__image custom-banner__placeholder' }}
     {%- endif -%}
     <span class="custom-banner__overlay" aria-hidden="true"></span>
+    {%- if section.settings.mobile_image_text != blank -%}
+      <p class="custom-banner__image-text">{{ section.settings.mobile_image_text | escape | newline_to_br }}</p>
+    {%- endif -%}
   </div>
 
   <div class="custom-banner__content">
@@ -380,6 +389,60 @@
       text-shadow: none;
     }
   }
+
+  .custom-banner__image-text {
+    display: none;
+  }
+
+  @media screen and (max-width: 749px) {
+    .custom-banner--mobile-below .custom-banner__media {
+      aspect-ratio: auto;
+      padding-top: var(--banner-mobile-offset, 0px);
+      background-color: var(--banner-mobile-offset-color, transparent);
+    }
+
+    .custom-banner--mobile-below .custom-banner__media picture {
+      position: relative;
+      inset: auto;
+      display: block;
+      height: auto;
+      aspect-ratio: var(--banner-mobile-ratio);
+    }
+
+    .custom-banner--mobile-below .custom-banner__media picture .custom-banner__image {
+      position: absolute;
+      inset: 0;
+      -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 48px);
+      mask-image: linear-gradient(to bottom, transparent 0, #000 48px);
+    }
+
+    .custom-banner__image-text {
+      display: block;
+      position: absolute;
+      z-index: 2;
+      left: var(--banner-image-text-x);
+      top: calc(var(--banner-mobile-offset, 0px) + (100% - var(--banner-mobile-offset, 0px)) * var(--banner-image-text-y-num, 0.22));
+      margin: 0;
+      max-width: calc(100% - var(--banner-image-text-x) - 10px);
+      color: var(--banner-image-text-color, #ffffff);
+      font-family: var(--font-heading--family, serif);
+      font-size: var(--banner-image-text-size, 26px);
+      font-weight: 400;
+      line-height: 1.12;
+      text-align: left;
+      text-shadow: 0 1px 12px rgba(0, 0, 0, 0.25);
+      animation: fs-image-text-in 0.8s ease 0.2s both;
+    }
+
+    @keyframes fs-image-text-in {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: none; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .custom-banner__image-text { animation: none; }
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -417,6 +480,65 @@
       "step": 5,
       "unit": "px",
       "default": 735
+    },
+    {
+      "type": "range",
+      "id": "mobile_image_offset",
+      "label": "Mobile: push image down",
+      "info": "Keeps the logo clear of the product. The space is filled with the colour below.",
+      "min": 0,
+      "max": 120,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "color",
+      "id": "mobile_image_offset_color",
+      "label": "Mobile: fill colour above image",
+      "default": "#0c91dc"
+    },
+    {
+      "type": "textarea",
+      "id": "mobile_image_text",
+      "label": "Mobile: text on the image",
+      "info": "Optional. One word per line works best."
+    },
+    {
+      "type": "range",
+      "id": "mobile_image_text_x",
+      "label": "Mobile image text: from left",
+      "min": 0,
+      "max": 90,
+      "step": 1,
+      "unit": "%",
+      "default": 62
+    },
+    {
+      "type": "range",
+      "id": "mobile_image_text_y",
+      "label": "Mobile image text: from top",
+      "min": 0,
+      "max": 90,
+      "step": 1,
+      "unit": "%",
+      "default": 22
+    },
+    {
+      "type": "range",
+      "id": "mobile_image_text_size",
+      "label": "Mobile image text size",
+      "min": 16,
+      "max": 44,
+      "step": 1,
+      "unit": "px",
+      "default": 26
+    },
+    {
+      "type": "color",
+      "id": "mobile_image_text_color",
+      "label": "Mobile image text colour",
+      "default": "#ffffff"
     },
     {
       "type": "checkbox",
