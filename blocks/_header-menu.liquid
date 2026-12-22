@@ -246,11 +246,13 @@
           style="{% render 'menu-font-styles', settings: block_settings, menu_type: 'mega_menu' %}"
         >
           {% assign class = 'overflow-menu' | append: background_color_classes %}
+          {%- comment -%} Switch to the drawer as soon as any item would go into "More" (the More panel does not suit this header). {%- endcomment -%}
+          {% assign fs_min_items = block_settings.menu.links.size | minus: 1 | at_least: 2 %}
           {% render 'overflow-list',
             class: class,
             ref: 'overflowMenu',
             children: children,
-            minimum-items: 2,
+            minimum-items: fs_min_items,
             data-testid: 'header-menu-overflow-list',
             attributes: 'data-skip-node-update'
           %}
