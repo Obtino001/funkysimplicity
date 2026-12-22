@@ -2252,3 +2252,25 @@ body {
   margin-inline: auto;
 }
 
+
+/* Wear Human Happiness (merged into the team section) — tighter card, clear hierarchy */
+div[id*="section_ctkgYh"] .section-content-wrapper,
+div[id*="section_ctkgYh"] .custom-section-content {
+  min-height: 0 !important;
+}
+
+@media screen and (min-width: 768px) {
+  div[id*="section_ctkgYh"] .custom-section-content {
+    padding: 40px !important;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  div[id*="section_ctkgYh"] .custom-section-content {
+    margin: 0 !important;
+  }
+
+  div[id*="section_ctkgYh"] [class*="text_CrQ7PA"] p {
+    font-size: 22px !important;
+  }
+}
