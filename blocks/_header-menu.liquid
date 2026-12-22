@@ -160,9 +160,15 @@
               if fs_visible > 12
                 assign fs_visible = 12
               endif
-              assign fs_cols = fs_visible | divided_by: 2.0 | ceil | at_most: 6 | at_least: 1
-              if fs_visible <= 3
+              assign fs_cols = fs_visible | plus: 1 | divided_by: 2
+              if fs_visible <= 6
                 assign fs_cols = fs_visible
+              endif
+              if fs_cols > 6
+                assign fs_cols = 6
+              endif
+              if fs_cols < 1
+                assign fs_cols = 1
               endif
               assign fs_col_w = 200
               if fs_cols >= 6

@@ -2280,7 +2280,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
 /* -------------------------------------------------------------------------- */
 @media screen and (min-width: 750px) {
   #header-component .menu-list__submenu--images .mega-menu__grid:has(.mega-menu__link-image) {
-    grid-template-columns: repeat(var(--mm-cols, 6), var(--mm-col-w, 170px)) !important;
+    grid-template-columns: repeat(var(--mm-cols, 6), min(var(--mm-col-w, 170px), calc((100vh - 340px) / 3))) !important;
     justify-content: center !important;
     column-gap: 24px !important;
     row-gap: 22px !important;
