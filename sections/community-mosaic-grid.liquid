@@ -15,7 +15,7 @@
   assign button_label = section.settings.button_label | default: 'JOIN OUR COMMUNITY'
   assign button_link = section.settings.button_link | default: '#'
   assign show_button = section.settings.show_button
-  assign button_bg = section.settings.button_bg | default: '#596f53'
+  assign button_bg = section.settings.button_bg | default: '#000000'
   assign button_color = section.settings.button_color | default: '#ffffff'
   assign gap = section.settings.gap | default: 12
   assign section_width = section.settings.section_width | default: 'page-width' 
@@ -406,8 +406,8 @@
       border-radius: 9999px;
 
       color: var(--cm-btn-color, #ffffff);
-      background-color: var(--cm-btn-bg, #596f53);
-      border: 1px solid var(--cm-btn-bg, #596f53);
+      background-color: var(--cm-btn-bg, #000000);
+      border: 1px solid var(--cm-btn-bg, #000000);
       font-size: 14px;
       font-weight: 500;
       line-height: 1;
@@ -420,8 +420,8 @@
 
     .cm-btn:hover {
       background-color: #ffffff;
-      border-color: var(--cm-btn-bg, #596f53);
-      color: var(--cm-btn-bg, #596f53);
+      border-color: var(--cm-btn-bg, #000000);
+      color: var(--cm-btn-bg, #000000);
     }
 
     /* =========================================================================
@@ -975,7 +975,7 @@
       "type": "color",
       "id": "button_bg",
       "label": "Button Background Color",
-      "default": "#596f53"
+      "default": "#000000"
     },
     {
       "type": "color",

@@ -72,7 +72,7 @@
         {% for address in customer.addresses %}
           <div class="fs-customer-panel">
             {% if address == customer.default_address %}
-              <span style="display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 9999px; background: #596f53; color: #fff; margin-bottom: 12px;">Default</span>
+              <span style="display: inline-block; font-size: 11px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.06em; padding: 4px 10px; border-radius: 9999px; background: #000000; color: #fff; margin-bottom: 12px;">Default</span>
             {% endif %}
             <div style="font-size: 14px; line-height: 1.6; margin-bottom: 16px;">
               {{ address | format_address }}
