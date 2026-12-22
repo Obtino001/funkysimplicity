@@ -73,6 +73,12 @@
     max-height: none !important;
   }
 
+  @media screen and (max-width: 989px) {
+    #header-component[data-sticky-state='active'] .header__columns .header-logo .header-logo__image-container .header-logo__image {
+      width: min(176px, 40vw) !important;
+    }
+  }
+
   @media screen and (min-width: 990px) {
     #header-component .header__columns .header-logo .header-logo__image-container .header-logo__image {
       width: clamp(220px, 17vw, 290px) !important;
