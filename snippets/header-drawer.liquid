@@ -185,6 +185,18 @@
                         tabindex="-1"
                       >
                         {%- for childlink in link.links -%}
+                          {%- liquid
+                            assign fs_ct = childlink.title | downcase | strip
+                            assign fs_skip = false
+                            assign fs_hidden = block.settings.mm_hidden_items | downcase | split: ','
+                            for fs_h in fs_hidden
+                              assign fs_hs = fs_h | strip
+                              if fs_hs != blank and fs_hs == fs_ct
+                                assign fs_skip = true
+                              endif
+                            endfor
+                          -%}
+                          {%- if fs_skip -%}{%- continue -%}{%- endif -%}
                           <li
                             class="menu-drawer__list-item"
                             style="--menu-drawer-animation-index: {{ forloop.index }};"
@@ -246,6 +258,18 @@
                     tabindex="-1"
                   >
                     {%- for childlink in link.links -%}
+                      {%- liquid
+                        assign fs_ct = childlink.title | downcase | strip
+                        assign fs_skip = false
+                        assign fs_hidden = block.settings.mm_hidden_items | downcase | split: ','
+                        for fs_h in fs_hidden
+                          assign fs_hs = fs_h | strip
+                          if fs_hs != blank and fs_hs == fs_ct
+                            assign fs_skip = true
+                          endif
+                        endfor
+                      -%}
+                      {%- if fs_skip -%}{%- continue -%}{%- endif -%}
                       <li
                         class="menu-drawer__list-item"
                         style="--menu-drawer-animation-index: {{ animation_index }};"
@@ -370,6 +394,18 @@
                         >
                           {% assign first_accordion_open = false -%}
                           {%- for childlink in link.links -%}
+                            {%- liquid
+                              assign fs_ct = childlink.title | downcase | strip
+                              assign fs_skip = false
+                              assign fs_hidden = block.settings.mm_hidden_items | downcase | split: ','
+                              for fs_h in fs_hidden
+                                assign fs_hs = fs_h | strip
+                                if fs_hs != blank and fs_hs == fs_ct
+                                  assign fs_skip = true
+                                endif
+                              endfor
+                            -%}
+                            {%- if fs_skip -%}{%- continue -%}{%- endif -%}
                             <li
                               class="
                                 menu-drawer__list-item

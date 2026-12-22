@@ -2279,7 +2279,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
 /* Mega menu: image dropdowns size to their items, compact text dropdowns     */
 /* -------------------------------------------------------------------------- */
 @media screen and (min-width: 750px) {
-  #header-component .menu-list__submenu--images .mega-menu__grid:has(.mega-menu__link-image) {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--images .mega-menu__grid:has(.mega-menu__link-image) {
     --menu-columns-desktop: var(--mm-cols, 6) !important;
     --menu-columns-tablet: var(--mm-cols, 6) !important;
     grid-template-columns: repeat(var(--mm-cols, 6), min(var(--mm-col-w, 170px), max(130px, calc((100vh - 380px) / 3)))) !important;
@@ -2289,7 +2289,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
     width: auto !important;
   }
 
-  #header-component .menu-list__submenu--images .menu-list__submenu-inner {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--images .menu-list__submenu-inner {
     width: fit-content !important;
     max-width: calc(100% - 60px) !important;
     margin-inline: auto !important;
@@ -2300,7 +2300,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
     object-position: var(--mm-img-pos, center top) !important;
   }
 
-  #header-component .menu-list__submenu--compact .menu-list__submenu-inner {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .menu-list__submenu-inner {
     width: 260px !important;
     max-width: 260px !important;
     margin-inline: 0 !important;
@@ -2310,47 +2310,47 @@ div[id*="section_ctkgYh"] .custom-section-content {
     justify-content: flex-start !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu,
-  #header-component .menu-list__submenu--compact .mega-menu__grid {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu,
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__grid {
     display: block !important;
     width: 100% !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__view-all {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__view-all {
     display: none !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__list {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__list {
     display: flex !important;
     flex-direction: column !important;
     gap: 2px !important;
     width: 100% !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__column {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__column {
     width: 100% !important;
     grid-column: auto !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__link {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__link {
     display: block !important;
     padding: 9px 12px !important;
     border-radius: 8px;
     transition: background-color 0.2s ease;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__link:hover {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__link:hover {
     background-color: rgba(255, 255, 255, 0.08) !important;
   }
 
-  #header-component .menu-list__submenu--compact .mega-menu__link span {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--compact .mega-menu__link span {
     text-align: left !important;
     font-size: 15px !important;
   }
 }
 
 @media screen and (min-width: 750px) {
-  #header-component .menu-list__submenu--images .mega-menu__list {
+  #header-component .menu-list__list-item:not([slot='overflow']) > .menu-list__submenu--images .mega-menu__list {
     grid-column: 1 / -1 !important;
   }
 }
