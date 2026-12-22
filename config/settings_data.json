@@ -51,7 +51,7 @@
     "card_hover_effect": "none",
     "badge_position": "top-right",
     "badge_corner_radius": 4,
-    "badge_sale_background_color": "#596f53",
+    "badge_sale_background_color": "#000000",
     "badge_sale_text_color": "#ffffff",
     "badge_sold_out_background_color": "#eef1ea",
     "badge_sold_out_text_color": "#171717",

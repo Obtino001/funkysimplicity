@@ -409,7 +409,7 @@
   style="
     --header-pill-bg: {{ section.settings.pill_background_color | default: '#000000' }};
     --header-pill-text: {{ section.settings.pill_text_color | default: '#ffffff' }};
-    --header-pill-dot: {{ section.settings.pill_currency_dot_color | default: '#596f53' }};
+    --header-pill-dot: {{ section.settings.pill_currency_dot_color | default: '#ffffff' }};
     --color-background-top-row: rgba({{ section.settings.background_color_top.rgba | default: settings.page_background_color.rgba }});
     --color-background-bottom-row: rgba({{ section.settings.background_color_bottom.rgba | default: settings.page_background_color.rgba }});
     {% if transparent and text_color_transparent != blank %}
@@ -1401,8 +1401,8 @@
         --cart-bubble-size: 20px;
         --cart-bubble-top: 12px;
         --cart-bubble-right: -10px;
-        --cart-bubble-background: #596f53;
-        --cart-bubble-text: #ffffff;
+        --cart-bubble-background: #ffffff;
+        --cart-bubble-text: #000000;
 
         position: relative;
         display: flex;
@@ -1538,7 +1538,7 @@
       width: 8px;
       height: 8px;
       border-radius: 50%;
-      background-color: var(--header-pill-dot, #596f53);
+      background-color: var(--header-pill-dot, #ffffff);
       margin-right: 6px;
       flex-shrink: 0;
     }
@@ -1702,8 +1702,8 @@
     #header-component .header-localization-group .localization-wrapper .icon-checkmark,
     #header-component .header-localization-group .localization-wrapper .icon-checkmark svg,
     #header-component .header-localization-group .localization-wrapper .icon-checkmark svg path {
-      color: #88a87f !important;
-      stroke: #88a87f !important;
+      color: #ffffff !important;
+      stroke: #ffffff !important;
     }
 
     #header-component .header-localization-group .localization-wrapper .country-filter .field {

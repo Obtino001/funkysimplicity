@@ -58,7 +58,18 @@
     <div class="fcs-layout fcs-layout--banner-{{ banner_position }}">
       {%- comment -%} 2x2 PRODUCT GRID RENDERING _product-card BLOCK {%- endcomment -%}
       <div class="fcs-products-grid">
-        {%- if collection != blank and collection.products.size > 0 -%}
+        {%- if section.settings.products != blank -%}
+          {%- for product in section.settings.products limit: products_to_show -%}
+            <div class="fcs-grid-item">
+              {% content_for 'block',
+                type: '_product-card',
+                id: 'static-product-card',
+                closest.product: product,
+                product_view_context: 'collection'
+              %}
+            </div>
+          {%- endfor -%}
+        {%- elsif collection != blank and collection.products.size > 0 -%}
           {%- for product in collection.products limit: products_to_show -%}
             <div class="fcs-grid-item">
               {% content_for 'block',
@@ -387,6 +398,13 @@
       "type": "collection",
       "id": "collection",
       "label": "Collection"
+    },
+    {
+      "type": "product_list",
+      "id": "products",
+      "label": "Pick products (optional)",
+      "info": "When products are picked here, they are shown instead of the collection.",
+      "limit": 6
     },
     {
       "type": "range",

@@ -1689,7 +1689,7 @@
         "show_view_all": true,
         "view_all_text": "VIEW ALL",
         "padding_top": 80,
-        "padding_bottom": 80
+        "padding_bottom": 48
       }
     },
     "fabric_features_banner_Qikw9m": {
@@ -2028,7 +2028,13 @@
         "view_all_text": "VIEW ALL",
         "view_all_link": "shopify://collections/men-collection",
         "padding_top": 32,
-        "padding_bottom": 64
+        "padding_bottom": 64,
+        "products": [
+          "men-training-yoga-pants-for-men-black",
+          "men-3-4-pants-yoga-men-capris-navy",
+          "men-cargo-training-black-2",
+          "men-3-4-pants-yoga-men-shorts"
+        ]
       }
     },
     "hero_feature_boxes_KndTVh": {
@@ -2304,7 +2310,7 @@
         "border_color": "",
         "border_radius": 0,
         "padding-block-start": 0,
-        "padding-block-end": 0
+        "padding-block-end": 48
       }
     },
     "community_mosaic_grid_DVKKwQ": {
@@ -2705,8 +2711,8 @@
         "overlay_color": "#00000026",
         "overlay_style": "solid",
         "gradient_direction": "to top",
-        "padding-block-start": 64,
-        "padding-block-end": 16
+        "padding-block-start": 56,
+        "padding-block-end": 20
       },
       "blocks": {
         "whh_heading": {
@@ -2715,7 +2721,7 @@
             "width": "100%",
             "max_width": "normal",
             "alignment": "left",
-            "type_preset": "h2",
+            "type_preset": "h1",
             "font": "var(--font-body--family)",
             "font_size": "1rem",
             "line_height": "normal",
@@ -2770,14 +2776,14 @@
     "custom_banner_M7gQKd",
     "hero_jVaWmY",
     "section_6zhiU4",
+    "brand_statement_whh",
+    "section_ctkgYh",
     "style_collection_row_shop",
     "section_Uk9bUB",
     "print_collection_row_shop",
     "section_yeaQgP",
     "product_list_JKdyaE",
     "tabbed_collection_carousel_MFGEYK",
-    "brand_statement_whh",
-    "section_ctkgYh",
     "fabric_features_banner_Qikw9m",
     "google_reviews_grid_FMnrpF",
     "tabbed_collection_carousel_AUhyJ9",

@@ -650,7 +650,7 @@
                     "input_type_preset": "paragraph",
                     "style_class": "button-custom",
                     "custom_button_background": "{{ settings.color_palette.background }}",
-                    "custom_button_text": "#596f53",
+                    "custom_button_text": "#000000",
                     "custom_button_border": "{{ settings.color_palette.background }}",
                     "link_text_color": "",
                     "display_type": "text",
@@ -838,7 +838,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 60,
-        "background_color": "#596f53",
+        "background_color": "#000000",
         "padding-block-start": 50,
         "padding-block-end": 50
       }
@@ -876,7 +876,7 @@
       "settings": {
         "section_width": "page-width",
         "gap": 24,
-        "background_color": "#596f53",
+        "background_color": "#000000",
         "divider_thickness": 1,
         "divider_color": "rgba(255,255,255,0.25)",
         "padding-block-start": 20,
