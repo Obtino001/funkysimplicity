@@ -2348,3 +2348,9 @@ div[id*="section_ctkgYh"] .custom-section-content {
     font-size: 15px !important;
   }
 }
+
+@media screen and (min-width: 750px) {
+  #header-component .menu-list__submenu--images .mega-menu__list {
+    grid-column: 1 / -1 !important;
+  }
+}
