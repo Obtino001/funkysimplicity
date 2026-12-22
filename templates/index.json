@@ -29,7 +29,10 @@
         "secondary_link": "shopify://collections/shop-by-print",
         "image_position_x": 70,
         "desktop_layout": "left",
-        "mobile_text_bottom": true
+        "mobile_text_bottom": true,
+        "mobile_content_below": true,
+        "mobile_hide_eyebrow": true,
+        "mobile_heading_size": 28
       }
     },
     "hero_jVaWmY": {
@@ -1834,7 +1837,7 @@
       ],
       "name": "Customer Reviews Grid",
       "settings": {
-        "heading": "Exceptional Clothes. Exceptional Ratings.",
+        "heading": "Loved by Our Community",
         "heading_size": "h2",
         "rating_prefix": "Rated 5/5 On",
         "google_logo": "shopify://shop_images/image_10_cd412fdf-7e3d-48bd-b377-ea396ed6ee83.png",
@@ -2179,7 +2182,7 @@
                 "alignment": "left",
                 "type_preset": "custom",
                 "font": "var(--font-heading--family)",
-                "font_size": "2rem",
+                "font_size": "1.5rem",
                 "line_height": "normal",
                 "letter_spacing": "normal",
                 "case": "none",
@@ -2263,9 +2266,61 @@
                 "button-custom-class": ""
               },
               "blocks": {}
+            },
+            "whh_title": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Wear Human Happiness</p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "custom",
+                "font": "var(--font-heading--family)",
+                "font_size": "2.25rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
+            },
+            "whh_intro": {
+              "type": "text",
+              "settings": {
+                "text": "<p><em>For the people who make our clothes and those who wear them.</em></p>",
+                "width": "fit-content",
+                "max_width": "normal",
+                "alignment": "left",
+                "type_preset": "rte",
+                "font": "var(--font-body--family)",
+                "font_size": "1rem",
+                "line_height": "normal",
+                "letter_spacing": "normal",
+                "case": "none",
+                "wrap": "pretty",
+                "text_color": "{{ settings.color_palette.foreground }}",
+                "background": false,
+                "background_color": "#00000026",
+                "corner_radius": 0,
+                "padding-block-start": 0,
+                "padding-block-end": 0,
+                "padding-inline-start": 0,
+                "padding-inline-end": 0
+              },
+              "blocks": {}
             }
           },
           "block_order": [
+            "whh_title",
+            "whh_intro",
             "text_CrQ7PA",
             "text_r9r7Bj",
             "text_zzrHXj",
@@ -2283,7 +2338,7 @@
         ".button-secondary:hover {background: none; border: 1px solid #000; color: #000;}",
         "@media (max-width: 767px) {.custom-section-content {margin: 30px 0; }}"
       ],
-      "name": "t:names.image_with_text",
+      "name": "Wear Human Happiness",
       "settings": {
         "content_direction": "row",
         "vertical_on_mobile": true,
@@ -2309,8 +2364,8 @@
         "border_opacity": 100,
         "border_color": "",
         "border_radius": 0,
-        "padding-block-start": 0,
-        "padding-block-end": 48
+        "padding-block-start": 56,
+        "padding-block-end": 56
       }
     },
     "community_mosaic_grid_DVKKwQ": {
@@ -2769,7 +2824,8 @@
       "block_order": [
         "whh_heading",
         "whh_line"
-      ]
+      ],
+      "disabled": true
     }
   },
   "order": [
