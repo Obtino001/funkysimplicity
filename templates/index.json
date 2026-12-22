@@ -2364,8 +2364,8 @@
         "border_opacity": 100,
         "border_color": "",
         "border_radius": 0,
-        "padding-block-start": 56,
-        "padding-block-end": 56
+        "padding-block-start": 0,
+        "padding-block-end": 0
       }
     },
     "community_mosaic_grid_DVKKwQ": {
