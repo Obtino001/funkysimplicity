@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "sections": {
     "hero_banner": {
@@ -10,14 +19,14 @@
         "heading_size": 52,
         "heading_size_mobile": 34,
         "heading_weight": "400",
-        "subtext": "<p>EXPLORE — See the unique additions we have to offer in our new collection.</p>",
+        "subtext": "<p>EXPLORE — See the unique additions we have to offer in our new collection.<\/p>",
         "subtext_size": 18,
         "subtext_size_mobile": 15,
         "subtext_weight": "400",
         "text_alignment": "center",
         "show_breadcrumb": false,
-        "background_image": "shopify://shop_images/Frame_230.png",
-        "background_image_mobile": "shopify://shop_images/Frame_230_1.png",
+        "background_image": "shopify:\/\/shop_images\/Frame_230.png",
+        "background_image_mobile": "shopify:\/\/shop_images\/Frame_230_1.png",
         "overlay_opacity": 35,
         "background_color": "",
         "min_height": 440,
@@ -31,73 +40,73 @@
         "m_1": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_2_9.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_2_9.png",
             "hover_title": "Shop Leggings",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/leggings"
+            "link": "shopify:\/\/collections\/leggings"
           }
         },
         "m_2": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_3_388bdfab-4302-4898-b5f1-6b94ad94eda6.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_3_388bdfab-4302-4898-b5f1-6b94ad94eda6.png",
             "hover_title": "Shop Flares",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/flare-pants"
+            "link": "shopify:\/\/collections\/flare-pants"
           }
         },
         "m_3": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_5.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_5.png",
             "hover_title": "Shop Catsuits",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/catsuits"
+            "link": "shopify:\/\/collections\/catsuits"
           }
         },
         "m_4": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_4_2fd5a6c0-8322-46d7-9f8b-e7c09f08f32f.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_4_2fd5a6c0-8322-46d7-9f8b-e7c09f08f32f.png",
             "hover_title": "Shop Prints",
             "hover_cta": "Shop Print →",
-            "link": "shopify://collections/shop-by-print"
+            "link": "shopify:\/\/collections\/shop-by-print"
           }
         },
         "m_5": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_6_47badc9d-98b3-402c-86b2-284dc796b3e3.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_6_47badc9d-98b3-402c-86b2-284dc796b3e3.png",
             "hover_title": "Shop Sport Bras",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/sport-bras"
+            "link": "shopify:\/\/collections\/sport-bras"
           }
         },
         "m_6": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_2_10.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_2_10.png",
             "hover_title": "Shop Capris",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/capri-leggings"
+            "link": "shopify:\/\/collections\/capri-leggings"
           }
         },
         "m_7": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_3_1_7779fab5-962d-446a-ba42-5f15da46dad8.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_3_1_7779fab5-962d-446a-ba42-5f15da46dad8.png",
             "hover_title": "Shop Shorts",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/shorts-hot-pants"
+            "link": "shopify:\/\/collections\/shorts-hot-pants"
           }
         },
         "m_8": {
           "type": "media",
           "settings": {
-            "image": "shopify://shop_images/Rectangle_5_1_36e2322a-a217-4f9d-b65a-17e7049fdba5.png",
+            "image": "shopify:\/\/shop_images\/Rectangle_5_1_36e2322a-a217-4f9d-b65a-17e7049fdba5.png",
             "hover_title": "Shop Pocketed",
             "hover_cta": "Shop Style →",
-            "link": "shopify://collections/leggings-with-pockets"
+            "link": "shopify:\/\/collections\/leggings-with-pockets"
           }
         }
       },
@@ -121,8 +130,8 @@
         "overlay_cta_label": "Shop Look →",
         "show_button": true,
         "button_label": "SHOP ALL STYLES",
-        "button_link": "shopify://collections/shop-by-style",
-        "button_bg": "#596f53",
+        "button_link": "shopify:\/\/collections\/shop-by-style",
+        "button_bg": "#000000",
         "button_color": "#ffffff"
       }
     },
@@ -160,7 +169,7 @@
         "h_3"
       ],
       "settings": {
-        "image": "shopify://shop_images/hero-image-homepage-funkysimplicity-leggings_2_868c1733-04db-4483-a4b8-b05b0dd8bfe0.png",
+        "image": "shopify:\/\/shop_images\/hero-image-homepage-funkysimplicity-leggings_2_868c1733-04db-4483-a4b8-b05b0dd8bfe0.png",
         "toggle_overlay": false,
         "section_width": "page-width",
         "hotspot_color": "#596f53",

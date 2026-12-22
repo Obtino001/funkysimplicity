@@ -1425,7 +1425,7 @@ input[type='radio'] {
 }
 
 :where(input[type='radio']):checked {
-  border-color: var(--color-brand-green, #596f53);
+  border-color: var(--color-brand-green, #000000);
   background: var(--color-background);
 }
 
@@ -1437,7 +1437,7 @@ input[type='radio'] {
   transform: translate(-50%, -50%);
   width: calc(var(--checkbox-size) / 2);
   height: calc(var(--checkbox-size) / 2);
-  background: var(--color-brand-green, #596f53);
+  background: var(--color-brand-green, #000000);
   border-radius: var(--style-border-radius-50);
   transition: background 0.2s ease;
 }
@@ -1453,17 +1453,17 @@ input[type='radio'] {
 }
 
 :where(input[type='radio']):not(:disabled):hover {
-  border-color: var(--color-brand-green, #596f53);
+  border-color: var(--color-brand-green, #000000);
   background-color: var(--color-brand-green-tint, #eef1ea);
 }
 
 :where(input[type='radio']):not(:disabled):hover:checked {
-  border-color: var(--color-brand-green-hover, #475942);
+  border-color: var(--color-brand-green-hover, #2b2b2b);
   background-color: var(--color-background);
 }
 
 :where(input[type='radio']):not(:disabled):hover:checked::after {
-  background: var(--color-brand-green-hover, #475942);
+  background: var(--color-brand-green-hover, #2b2b2b);
 }
 
 /* Checkboxes */
@@ -1474,8 +1474,8 @@ input[type='radio'] {
 }
 
 :where(input[type='checkbox']):checked {
-  background-color: var(--color-brand-green, #596f53);
-  border-color: var(--color-brand-green, #596f53);
+  background-color: var(--color-brand-green, #000000);
+  border-color: var(--color-brand-green, #000000);
 }
 
 :where(input[type='checkbox']):checked::after {
@@ -1494,13 +1494,13 @@ input[type='radio'] {
 }
 
 :where(input[type='checkbox']):not(:disabled):hover {
-  border-color: var(--color-brand-green, #596f53);
+  border-color: var(--color-brand-green, #000000);
   background-color: var(--color-brand-green-tint, #eef1ea);
 }
 
 :where(input[type='checkbox']):not(:disabled):hover:checked {
-  border-color: var(--color-brand-green-hover, #475942);
-  background-color: var(--color-brand-green-hover, #475942);
+  border-color: var(--color-brand-green-hover, #2b2b2b);
+  background-color: var(--color-brand-green-hover, #2b2b2b);
 }
 
 :where(input[type='checkbox']):disabled {
