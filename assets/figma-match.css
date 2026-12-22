@@ -2375,3 +2375,45 @@ div[id*="section_ctkgYh"] .custom-section-content {
     font-size: 15px !important;
   }
 }
+
+/* Tablet (768–1023): trust bar 2×2 instead of clipping, WHH stacked like mobile */
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  div[id*="section_6zhiU4"]
+    .spacing-style.layout-panel-flex.layout-panel-flex--row.section-content-wrapper,
+  [id*="section_6zhiU4"] .section-content-wrapper {
+    display: grid !important;
+    grid-template-columns: repeat(2, max-content) !important;
+    justify-content: center !important;
+    gap: 12px 56px !important;
+    padding-block: 18px !important;
+  }
+
+  [id*="section_6zhiU4"] .group-block {
+    min-width: 0 !important;
+  }
+
+  div[id*="section_ctkgYh"] .section-content-wrapper {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 28px !important;
+  }
+
+  div[id*="section_ctkgYh"] .image-block,
+  div[id*="section_ctkgYh"] .group-block {
+    width: 100% !important;
+    max-width: 100% !important;
+    flex: 0 0 auto !important;
+  }
+
+  div[id*="section_ctkgYh"] .image-block__image {
+    width: 100% !important;
+    height: auto !important;
+    border-radius: 10px;
+  }
+}
+
+/* Keep the WhatsApp bubble off the footer's payment icons and legal links */
+[id*="footer_utilities"] {
+  padding-bottom: 72px;
+}

@@ -769,6 +769,7 @@
             "footer_copyright_KjFGKd": {
               "type": "footer-copyright",
               "name": "t:names.copyright",
+              "disabled": true,
               "settings": {
                 "show_powered_by": false,
                 "text_color": "",
