@@ -2366,7 +2366,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
   }
 }
 
-@media screen and (min-width: 990px) and (max-width: 1279px) {
+@media screen and (min-width: 990px) and (max-width: 1365px) {
   #header-component .menu-list__list-item:not([slot='more']) .menu-list__link-title {
     padding-inline: 6px !important;
   }
