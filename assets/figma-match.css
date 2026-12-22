@@ -2282,7 +2282,7 @@ div[id*="section_ctkgYh"] .custom-section-content {
   #header-component .menu-list__submenu--images .mega-menu__grid:has(.mega-menu__link-image) {
     --menu-columns-desktop: var(--mm-cols, 6) !important;
     --menu-columns-tablet: var(--mm-cols, 6) !important;
-    grid-template-columns: repeat(var(--mm-cols, 6), min(var(--mm-col-w, 170px), calc((100vh - 340px) / 3))) !important;
+    grid-template-columns: repeat(var(--mm-cols, 6), min(var(--mm-col-w, 170px), max(130px, calc((100vh - 380px) / 3)))) !important;
     justify-content: center !important;
     column-gap: 24px !important;
     row-gap: 22px !important;
