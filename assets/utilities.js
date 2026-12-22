@@ -790,7 +790,8 @@ export function setHeaderMenuStyle() {
     window.requestAnimationFrame(() => {
       const overflowList = headerComponent?.querySelector('overflow-list');
       const hasReachedMinimum = overflowList && overflowList.hasAttribute('minimum-reached');
-      const isCompactViewport = window.matchMedia('(max-width: 989px)').matches;
+      // Drawer menu below 1280px so nav items never fall into the "More" panel.
+      const isCompactViewport = window.matchMedia('(max-width: 1279px)').matches;
       headerComponent.dataset.menuStyle =
         isCompactViewport || isTouchDevice() || hasReachedMinimum ? 'drawer' : 'menu';
     });
