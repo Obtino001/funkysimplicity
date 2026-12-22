@@ -2354,3 +2354,24 @@ div[id*="section_ctkgYh"] .custom-section-content {
     grid-column: 1 / -1 !important;
   }
 }
+
+/* Fit all seven nav items (incl. About) on laptop widths instead of pushing them into "More" */
+@media screen and (min-width: 990px) and (max-width: 1599px) {
+  #header-component .menu-list__list-item:not([slot='more']) .menu-list__link-title {
+    padding-inline: 9px !important;
+  }
+
+  #header-component .menu-list__link {
+    font-size: 16px !important;
+  }
+}
+
+@media screen and (min-width: 990px) and (max-width: 1279px) {
+  #header-component .menu-list__list-item:not([slot='more']) .menu-list__link-title {
+    padding-inline: 6px !important;
+  }
+
+  #header-component .menu-list__link {
+    font-size: 15px !important;
+  }
+}
