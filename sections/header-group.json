@@ -86,7 +86,11 @@
             "text_color_navigation_bar": "",
             "drawer_accordion": false,
             "drawer_accordion_expand_first": false,
-            "drawer_dividers": false
+            "drawer_dividers": false,
+            "mm_hidden_items": "Pocketed",
+            "mm_title_1": "Long",
+            "mm_product_1": "men-training-yoga-pants-for-men-black",
+            "mm_position_1": "top"
           },
           "blocks": {}
         }

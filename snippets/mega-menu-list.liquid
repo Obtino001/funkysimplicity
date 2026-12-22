@@ -10,6 +10,7 @@
   @param {number} [content_aspect_ratio] - Aspect ratio for content images.
   @param {number} [image_border_radius] - Border radius for content images.
   @param {object} [section] - The section object.
+  @param {object} [menu_settings] - Header menu block settings (hidden items, image overrides).
 
   @example
   {% render 'mega-menu-list', parent_link: link, id: 'MegaMenuList-1', grid_columns_count: 6, menu_content_type: 'featured_products' %}
@@ -83,7 +84,21 @@
   class="mega-menu__list list-unstyled"
   style="--menu-image-border-radius: {{ image_border_radius }}px;"
 >
+  {%- assign fs_hidden_titles = menu_settings.mm_hidden_items | downcase | split: ',' -%}
   {% for link in parent_link.links limit: max_links %}
+    {%- liquid
+      assign fs_link_title = link.title | downcase | strip
+      assign fs_is_hidden = false
+      if menu_content_type == 'collection_images'
+        for fs_h in fs_hidden_titles
+          assign fs_hs = fs_h | strip
+          if fs_hs != blank and fs_hs == fs_link_title
+            assign fs_is_hidden = true
+          endif
+        endfor
+      endif
+    -%}
+    {%- if fs_is_hidden -%}{%- continue -%}{%- endif -%}
     {% liquid
       # Decide whether to open a column span, and how many columns of the grid to span
       if forloop.first or open_column_span == false
@@ -129,8 +144,30 @@
           {%- endcapture -%}
 
           {%- comment -%} Frame clips the hover zoom so the photo never grows over its neighbours. {%- endcomment -%}
-          <span class="mega-menu__image-frame">
-            {%- render 'link-featured-image', link: link, class: 'mega-menu__link-image', sizes: collection_image_sizes -%}
+          {%- liquid
+            assign fs_override_image = nil
+            assign fs_override_pos = ''
+            for fs_i in (1..6)
+              assign fs_key = 'mm_title_' | append: fs_i
+              assign fs_t = menu_settings[fs_key] | downcase | strip
+              if fs_t != blank and fs_t == fs_link_title
+                assign fs_ikey = 'mm_image_' | append: fs_i
+                assign fs_pkey = 'mm_product_' | append: fs_i
+                assign fs_poskey = 'mm_position_' | append: fs_i
+                assign fs_override_image = menu_settings[fs_ikey]
+                if fs_override_image == blank and menu_settings[fs_pkey] != blank
+                  assign fs_override_image = menu_settings[fs_pkey].featured_image
+                endif
+                assign fs_override_pos = menu_settings[fs_poskey]
+              endif
+            endfor
+          -%}
+          <span class="mega-menu__image-frame"{% if fs_override_pos != blank %} style="--mm-img-pos: center {{ fs_override_pos }};"{% endif %}>
+            {%- if fs_override_image != blank -%}
+              {{ fs_override_image | image_url: width: 800 | image_tag: loading: 'lazy', class: 'mega-menu__link-image', sizes: collection_image_sizes, alt: link.title }}
+            {%- else -%}
+              {%- render 'link-featured-image', link: link, class: 'mega-menu__link-image', sizes: collection_image_sizes -%}
+            {%- endif -%}
           </span>
         {% endif %}
         <span class="wrap-text">

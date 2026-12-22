@@ -137,7 +137,43 @@
               Collapsed by default via `inert`: keeps the submenu out of the tab order
               and the accessibility tree until it is opened. Toggled in header-menu.js.
             {%- endcomment -%}
-            <div class="menu-list__submenu{{ background_color_classes }}" ref="submenu[]" inert>
+            {%- liquid
+              assign fs_hidden = block_settings.mm_hidden_items | downcase | split: ','
+              assign fs_visible = 0
+              assign fs_has_images = false
+              for fs_child in link.links
+                assign fs_title = fs_child.title | downcase | strip
+                assign fs_skip = false
+                for fs_h in fs_hidden
+                  assign fs_hs = fs_h | strip
+                  if fs_hs != blank and fs_hs == fs_title
+                    assign fs_skip = true
+                  endif
+                endfor
+                unless fs_skip
+                  assign fs_visible = fs_visible | plus: 1
+                endunless
+                if fs_child.type == 'collection_link' or fs_child.type == 'collections_link' or fs_child.type == 'catalog_link'
+                  assign fs_has_images = true
+                endif
+              endfor
+              if fs_visible > 12
+                assign fs_visible = 12
+              endif
+              assign fs_cols = fs_visible | divided_by: 2.0 | ceil | at_most: 6 | at_least: 1
+              if fs_visible <= 3
+                assign fs_cols = fs_visible
+              endif
+              assign fs_col_w = 200
+              if fs_cols >= 6
+                assign fs_col_w = 170
+              endif
+              assign fs_compact = false
+              if block_settings.menu_style == 'collection_images' and fs_has_images == false
+                assign fs_compact = true
+              endif
+            -%}
+            <div class="menu-list__submenu{{ background_color_classes }}{% if fs_compact %} menu-list__submenu--compact{% elsif fs_has_images %} menu-list__submenu--images{% endif %}" ref="submenu[]" inert style="--mm-cols: {{ fs_cols }}; --mm-col-w: {{ fs_col_w }}px;">
               <div
                 id="submenu-{{ forloop.index }}"
                 class="menu-list__submenu-inner"
@@ -157,6 +193,7 @@
                       grid_columns_count_tablet: 4,
                       grid_columns_count_collection_images: 8,
                       menu_content_type: menu_content_type,
+                      menu_settings: block_settings,
                       content_aspect_ratio: ratio,
                       image_border_radius: image_border_radius
                     %}
@@ -1059,6 +1096,32 @@
       "default": 0,
       "visible_if": "{{ block.settings.menu_style != 'text' }}"
     },
+    {"type": "header", "content": "Dropdown images"},
+    {"type": "text", "id": "mm_hidden_items", "label": "Hide items from image dropdowns", "info": "Item titles separated by commas, e.g. Pocketed. The menu itself is not changed."},
+    {"type": "text", "id": "mm_title_1", "label": "Image override 1: item title"},
+    {"type": "image_picker", "id": "mm_image_1", "label": "Image override 1: image"},
+    {"type": "product", "id": "mm_product_1", "label": "Image override 1: or use a product photo"},
+    {"type": "select", "id": "mm_position_1", "label": "Image override 1: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
+    {"type": "text", "id": "mm_title_2", "label": "Image override 2: item title"},
+    {"type": "image_picker", "id": "mm_image_2", "label": "Image override 2: image"},
+    {"type": "product", "id": "mm_product_2", "label": "Image override 2: or use a product photo"},
+    {"type": "select", "id": "mm_position_2", "label": "Image override 2: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
+    {"type": "text", "id": "mm_title_3", "label": "Image override 3: item title"},
+    {"type": "image_picker", "id": "mm_image_3", "label": "Image override 3: image"},
+    {"type": "product", "id": "mm_product_3", "label": "Image override 3: or use a product photo"},
+    {"type": "select", "id": "mm_position_3", "label": "Image override 3: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
+    {"type": "text", "id": "mm_title_4", "label": "Image override 4: item title"},
+    {"type": "image_picker", "id": "mm_image_4", "label": "Image override 4: image"},
+    {"type": "product", "id": "mm_product_4", "label": "Image override 4: or use a product photo"},
+    {"type": "select", "id": "mm_position_4", "label": "Image override 4: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
+    {"type": "text", "id": "mm_title_5", "label": "Image override 5: item title"},
+    {"type": "image_picker", "id": "mm_image_5", "label": "Image override 5: image"},
+    {"type": "product", "id": "mm_product_5", "label": "Image override 5: or use a product photo"},
+    {"type": "select", "id": "mm_position_5", "label": "Image override 5: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
+    {"type": "text", "id": "mm_title_6", "label": "Image override 6: item title"},
+    {"type": "image_picker", "id": "mm_image_6", "label": "Image override 6: image"},
+    {"type": "product", "id": "mm_product_6", "label": "Image override 6: or use a product photo"},
+    {"type": "select", "id": "mm_position_6", "label": "Image override 6: focus", "options": [{"value": "top", "label": "Top"}, {"value": "center", "label": "Center"}, {"value": "bottom", "label": "Bottom"}], "default": "top"},
     {
       "type": "header",
       "content": "t:content.mobile_layout"
