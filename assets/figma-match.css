@@ -2532,3 +2532,16 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     background-color: var(--header-pill-bg, #000000) !important;
   }
 }
+
+/* Same 3-column grid and type size in every header state, so menu and icons never shift on scroll */
+@media screen and (min-width: 990px) {
+  html body #header-component#header-component .header__row--top .header__columns,
+  html body #header-component#header-component[transparent] .header__row--top .header__columns {
+    display: grid !important;
+    grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr) !important;
+    grid-template-areas: "left center right" !important;
+    column-gap: 20px !important;
+    align-items: center !important;
+    font-size: 16px !important;
+  }
+}
