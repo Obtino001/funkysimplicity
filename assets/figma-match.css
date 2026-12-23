@@ -2787,3 +2787,9 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 .tcc-header__arrows .tcc-arrow-btn { opacity: 0.55; transition: opacity .2s ease; }
 .scr-header__arrows .scr-arrow-btn:hover:not(:disabled),
 .tcc-header__arrows .tcc-arrow-btn:hover:not(:disabled) { opacity: 1; }
+.style-collection-row .scr-track a,
+.tabbed-collection-carousel .tcc-slider-track a { -webkit-user-drag: none; }
+/* iPad mini / small tablets: the two-line hero heading needs more room under the header */
+@media screen and (min-width: 750px) and (max-width: 989px) {
+  [id*="custom_banner"] .custom-banner--desktop-fit { min-height: 560px !important; }
+}

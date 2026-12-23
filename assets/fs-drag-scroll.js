@@ -43,6 +43,8 @@
       if (scroller.scrollWidth <= scroller.clientWidth + 2) return;
       if (e.target.closest('button, input, select, label, .tcc-quick-shop, .tcc-swatch-item')) return;
       cancelAnimationFrame(raf);
+      /* stop the browser's own image/link drag so the carousel gets the gesture */
+      if (e.target.closest('img, a, picture')) e.preventDefault();
       down = true; moved = false;
       startX = lastX = e.clientX; startLeft = scroller.scrollLeft; lastT = performance.now(); vel = 0;
     });
@@ -60,6 +62,7 @@
       scroller.scrollLeft = startLeft - dx;
       e.preventDefault();
     }, { passive: false });
+    window.addEventListener('pointercancel', function () { down = false; scroller.classList.remove('fs-dragging'); });
     window.addEventListener('pointerup', function () {
       if (!down) return;
       down = false;
