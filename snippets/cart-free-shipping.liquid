@@ -7,7 +7,8 @@
   {% render 'cart-free-shipping' %}
 {% enddoc %}
 
-{%- if settings.cart_free_shipping_bar -%}
+{%- comment -%} The threshold is in the shop's currency; only show the bar when the cart is in that currency so it never states a wrong amount. {%- endcomment -%}
+{%- if settings.cart_free_shipping_bar and cart.currency.iso_code == shop.currency -%}
   {%- liquid
     assign threshold = settings.cart_free_shipping_threshold | plus: 0 | times: 100 | round
     assign current = cart.total_price

@@ -2535,8 +2535,8 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 
 /* Same 3-column grid and type size in every header state, so menu and icons never shift on scroll */
 @media screen and (min-width: 990px) {
-  html body #header-component#header-component .header__row--top .header__columns,
-  html body #header-component#header-component[transparent] .header__row--top .header__columns {
+  html body #header-component#header-component[data-menu-style='menu'] .header__row--top .header__columns,
+  html body #header-component#header-component[data-menu-style='menu'][transparent] .header__row--top .header__columns {
     display: grid !important;
     grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr) !important;
     grid-template-areas: "left center right" !important;
@@ -2631,5 +2631,17 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 @media screen and (min-width: 990px) and (max-width: 1439px) {
   html body #header-component .header__columns .header-logo .header-logo__image-container .header-logo__image {
     width: clamp(190px, 15.5vw, 240px) !important;
+  }
+}
+
+
+/* Drawer-menu header on desktop widths (990–1365): hamburger, logo and icons on the content line, inside the hero frame */
+@media screen and (min-width: 990px) {
+  html body #header-component#header-component[data-menu-style='drawer'] .header__row--top .header__columns {
+    width: min(1600px, calc(100% - 2 * var(--fs-edge))) !important;
+    max-width: min(1600px, calc(100% - 2 * var(--fs-edge))) !important;
+    margin-inline: auto !important;
+    padding-inline: 16px !important;
+    box-sizing: border-box !important;
   }
 }

@@ -79,7 +79,7 @@
     "cart_drawer_title": "My Bag",
     "cart_drawer_width": 600,
     "cart_free_shipping_bar": true,
-    "cart_free_shipping_threshold": "100",
+    "cart_free_shipping_threshold": "150",
     "cart_free_shipping_progress_text": "Spend [amount] more and get free shipping",
     "cart_free_shipping_success_text": "Congratulations you've received free shipping on your order",
     "cart_drawer_recommendations": true,
