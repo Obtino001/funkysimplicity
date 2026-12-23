@@ -2522,8 +2522,8 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 @media screen and (min-width: 990px) {
   html body #header-component#header-component .header__row--top .header__columns,
   html body #header-component#header-component[transparent] .header__row--top .header__columns {
-    width: min(1600px, calc(100% - 60px)) !important;
-    max-width: min(1600px, calc(100% - 60px)) !important;
+    width: 100% !important;
+    max-width: 1600px !important;
     margin-inline: auto !important;
     padding-inline: 0 !important;
   }
