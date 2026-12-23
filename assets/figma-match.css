@@ -2692,3 +2692,41 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     display: none !important;
   }
 }
+
+/* ===== Video 10b: one spacing rule for every CTA under its content =====
+   --fs-cta-gap: content -> button (client: ~4-5mm), --fs-cta-after: button -> next section */
+:root { --fs-cta-gap: 24px; --fs-cta-after: 48px; }
+@media screen and (max-width: 749px) {
+  :root { --fs-cta-gap: 18px; --fs-cta-after: 36px; }
+}
+/* Shop by Style / Shop by Prints "View all" (own small sections under the rows) */
+[id$="__section_Uk9bUB"] .layout-panel-flex,
+[id$="__section_yeaQgP"] .layout-panel-flex {
+  padding-top: 0 !important;
+  padding-bottom: var(--fs-cta-after) !important;
+}
+[id$="__style_collection_row_shop"] .style-collection-row,
+[id$="__print_collection_row_shop"] .style-collection-row {
+  padding-block-end: var(--fs-cta-gap) !important;
+}
+/* Best sellers */
+.tabbed-collection-carousel .tcc-footer { margin-top: var(--fs-cta-gap) !important; }
+/* Reviews: the container's 48px flex gap would add to the footer margin */
+.google-reviews-section .gr-footer { margin-top: calc(var(--fs-cta-gap) - 48px) !important; }
+/* For Him */
+.featured-collection-split .fcs-footer { margin-top: var(--fs-cta-gap) !important; }
+@media screen and (max-width: 749px) {
+  .featured-collection-split.section { padding-bottom: var(--fs-cta-after) !important; }
+}
+/* Meet the makers: centred under the text, breathing room before the fabric section */
+[id$="__section_ctkgYh"] a.button[class*="button_fQCbRa"] {
+  align-self: center !important;
+  justify-self: center !important;
+  margin-top: 6px !important;
+}
+@media screen and (max-width: 749px) {
+  [id$="__section_ctkgYh"] .section > .custom-section-content > .layout-panel-flex,
+  [id$="__section_ctkgYh"] .custom-section-content {
+    padding-bottom: var(--fs-cta-after) !important;
+  }
+}
