@@ -617,49 +617,32 @@
         return activePanel ? activePanel.querySelector('[data-slider-track]') : null;
       }
 
-      let currentIndex = 0;
-
-      function updateSliderPosition(animate = true) {
-        const track = getActiveTrack();
-        if (!track) return;
-        const slides = track.querySelectorAll('.tcc-slide-item');
-        if (!slides.length) return;
-
-        const slide = slides[0];
-        const gap = parseFloat(getComputedStyle(track).gap) || 16;
-        const slideWidth = slide.getBoundingClientRect().width;
-        const step = slideWidth + gap;
-
-        const panelsContainer = track.closest('.tcc-panels-container') || track.closest('.tcc-container') || sectionEl;
-        const containerWidth = panelsContainer.getBoundingClientRect().width;
-        const totalWidth = (slides.length * slideWidth) + ((slides.length - 1) * gap);
-        const maxOffset = Math.max(0, totalWidth - containerWidth);
-        const maxIndex = Math.ceil(maxOffset / step);
-
-        if (currentIndex > maxIndex) currentIndex = maxIndex;
-        if (currentIndex < 0) currentIndex = 0;
-
-        let targetOffset = currentIndex * step;
-        if (targetOffset > maxOffset) targetOffset = maxOffset;
-
-        track.style.transition = animate ? 'transform 0.4s cubic-bezier(0.25, 1, 0.5, 1)' : 'none';
-        track.style.transform = `translateX(-${targetOffset}px)`;
-
-        const canMovePrev = targetOffset > 2;
-        const canMoveNext = targetOffset < maxOffset - 2;
-        if (arrowPrev) {
-          arrowPrev.disabled = !canMovePrev;
-        }
-        if (arrowNext) {
-          arrowNext.disabled = !canMoveNext;
-        }
-        const arrows = sectionEl.querySelector('.tcc-header__arrows');
-        if (arrows) arrows.hidden = !canMovePrev && !canMoveNext;
+      // Native scrolling per panel (video 11): swipe, trackpad, mouse drag; arrows scroll the active panel
+      const panelCtl = new Map();
+      function activePanel() { return sectionEl.querySelector('.tcc-tab-panel.is-active'); }
+      function updateSliderPosition() {
+        const ctl = panelCtl.get(activePanel());
+        if (ctl) ctl.update();
       }
-
-      function updateArrowStates() {
-        updateSliderPosition(false);
+      function updateArrowStates() { updateSliderPosition(); }
+      function attachPanels() {
+        if (!window.FSDragScroll) return;
+        tabPanels.forEach(panel => {
+          if (panelCtl.has(panel)) return;
+          const ctl = window.FSDragScroll.attach(panel, { item: '.tcc-slide-item', arrowsWrap: null });
+          if (ctl) panelCtl.set(panel, ctl);
+          panel.addEventListener('scroll', () => {
+            if (panel !== activePanel()) return;
+            const max = panel.scrollWidth - panel.clientWidth;
+            if (arrowPrev) arrowPrev.disabled = panel.scrollLeft <= 2;
+            if (arrowNext) arrowNext.disabled = panel.scrollLeft >= max - 2;
+            const arrows = sectionEl.querySelector('.tcc-header__arrows');
+            if (arrows) arrows.hidden = max <= 2;
+          }, { passive: true });
+        });
+        const p = activePanel(); if (p) p.dispatchEvent(new Event('scroll'));
       }
+      if (window.FSDragScroll) attachPanels(); else window.addEventListener('load', attachPanels);
 
       // Tab Switching
       tabButtons.forEach(btn => {
@@ -680,11 +663,7 @@
           tabPanels.forEach(p => p.classList.remove('is-active'));
           if (targetPanel) {
             targetPanel.classList.add('is-active');
-            currentIndex = 0;
-            const track = targetPanel.querySelector('[data-slider-track]');
-            if (track) {
-              track.style.transform = 'translateX(0px)';
-            }
+            targetPanel.scrollLeft = 0;
           }
 
           // Update View All URL
@@ -692,90 +671,19 @@
             viewAllBtn.setAttribute('href', collectionUrl);
           }
 
-          setTimeout(() => updateSliderPosition(false), 50);
+          setTimeout(updateSliderPosition, 50);
         });
       });
 
-      // Arrow Clicks
-      if (arrowPrev) {
-        arrowPrev.addEventListener('click', (e) => {
-          e.preventDefault();
-          if (currentIndex > 0) {
-            currentIndex--;
-            updateSliderPosition(true);
-          }
-        });
-      }
-
-      if (arrowNext) {
-        arrowNext.addEventListener('click', (e) => {
-          e.preventDefault();
-          currentIndex++;
-          updateSliderPosition(true);
-        });
-      }
-
-      // Touch & Mouse Drag Slider Handling
-      sectionEl.querySelectorAll('[data-slider-track]').forEach(track => {
-        let isDragging = false;
-        let startX = 0;
-        let currentX = 0;
-
-        // Touch events
-        track.addEventListener('touchstart', (e) => {
-          startX = e.touches[0].clientX;
-          currentX = e.touches[0].clientX;
-          isDragging = true;
-        }, { passive: true });
-
-        track.addEventListener('touchmove', (e) => {
-          if (!isDragging) return;
-          currentX = e.touches[0].clientX;
-        }, { passive: true });
-
-        track.addEventListener('touchend', () => {
-          if (!isDragging) return;
-          isDragging = false;
-          const diff = startX - currentX;
-          if (diff > 40) {
-            currentIndex++;
-            updateSliderPosition(true);
-          } else if (diff < -40) {
-            if (currentIndex > 0) currentIndex--;
-            updateSliderPosition(true);
-          }
-        });
-
-        // Mouse drag events
-        track.addEventListener('mousedown', (e) => {
-          if (e.target.closest('button') || e.target.closest('a') || e.target.closest('.tcc-quick-shop') || e.target.closest('.tcc-swatch-item')) return;
-          isDragging = true;
-          startX = e.clientX;
-          currentX = e.clientX;
-          track.style.cursor = 'grabbing';
-        });
-
-        window.addEventListener('mousemove', (e) => {
-          if (!isDragging) return;
-          currentX = e.clientX;
-        });
-
-        window.addEventListener('mouseup', () => {
-          if (!isDragging) return;
-          isDragging = false;
-          track.style.cursor = '';
-          const diff = startX - currentX;
-          if (diff > 40) {
-            currentIndex++;
-            updateSliderPosition(true);
-          } else if (diff < -40) {
-            if (currentIndex > 0) currentIndex--;
-            updateSliderPosition(true);
-          }
-        });
+      if (arrowPrev) arrowPrev.addEventListener('click', (e) => {
+        e.preventDefault(); const ctl = panelCtl.get(activePanel()); if (ctl) ctl.go(-1);
       });
-
-      window.addEventListener('resize', () => updateSliderPosition(false));
+      if (arrowNext) arrowNext.addEventListener('click', (e) => {
+        e.preventDefault(); const ctl = panelCtl.get(activePanel()); if (ctl) ctl.go(1);
+      });
+      sectionEl.querySelectorAll('.tcc-tab-btn').forEach(btn => btn.addEventListener('click', () => {
+        setTimeout(() => { const p = activePanel(); if (p) p.dispatchEvent(new Event('scroll')); }, 60);
+      }));
 
       // Initialize Product Cards
       sectionEl.querySelectorAll('.tcc-card').forEach(card => {

@@ -341,103 +341,18 @@
 
 <script>
   (function () {
-    const sectionEl = document.querySelector('#StyleCollectionRow-{{ section_id }}');
-    if (!sectionEl) return;
-    const track = sectionEl.querySelector('[data-scr-track]');
-    if (!track || track.dataset.scrReady) return;
-    track.dataset.scrReady = 'true';
-
-    const prevBtn = sectionEl.querySelector('.scr-arrow-prev');
-    const nextBtn = sectionEl.querySelector('.scr-arrow-next');
-    let currentOffset = 0;
-
-    function updateArrowStates() {
-      if (!prevBtn || !nextBtn) return;
-      if (window.innerWidth <= 749) {
-        track.style.transform = '';
-        return;
-      }
-      const maxOffset = Math.max(0, track.scrollWidth - track.clientWidth);
-      currentOffset = Math.max(0, Math.min(currentOffset, maxOffset));
-      track.style.transform = `translateX(-${currentOffset}px)`;
-      const canMovePrev = currentOffset > 2;
-      const canMoveNext = currentOffset < maxOffset - 2;
-      const arrows = sectionEl.querySelector('.scr-header__arrows');
-      if (arrows) arrows.hidden = !canMovePrev && !canMoveNext;
-      prevBtn.disabled = !canMovePrev;
-      nextBtn.disabled = !canMoveNext;
-    }
-
-    function moveTrack(direction) {
-      const maxOffset = Math.max(0, track.scrollWidth - track.clientWidth);
-      currentOffset = Math.max(0, Math.min(currentOffset + direction * getStep(), maxOffset));
-      track.style.transform = `translateX(-${currentOffset}px)`;
-      updateArrowStates();
-    }
-
-    function getStep() {
-      const firstCard = track.querySelector('.scr-card');
-      const gap = parseFloat(getComputedStyle(track).gap) || 10;
-      return (firstCard ? firstCard.getBoundingClientRect().width : 300) + gap;
-    }
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        moveTrack(-1);
+    function init() {
+      var sectionEl = document.querySelector('#StyleCollectionRow-{{ section_id }}');
+      if (!sectionEl || !window.FSDragScroll) return;
+      window.FSDragScroll.attach(sectionEl.querySelector('[data-scr-track]'), {
+        prev: sectionEl.querySelector('.scr-arrow-prev'),
+        next: sectionEl.querySelector('.scr-arrow-next'),
+        arrowsWrap: sectionEl.querySelector('.scr-header__arrows'),
+        item: '.scr-card'
       });
     }
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', (e) => {
-        e.preventDefault();
-        moveTrack(1);
-      });
-    }
-
-    let startX = 0;
-    let startScroll = 0;
-    let moved = false;
-
-    track.addEventListener('mousedown', (event) => {
-      if (event.button !== 0 || track.scrollWidth <= track.clientWidth) return;
-      startX = event.pageX;
-      startScroll = currentOffset;
-      moved = false;
-
-      const onMove = (moveEvent) => {
-        const delta = moveEvent.pageX - startX;
-        if (!moved && Math.abs(delta) > 5) {
-          moved = true;
-          track.classList.add('is-dragging');
-        }
-        if (moved) {
-          const maxOffset = Math.max(0, track.scrollWidth - track.clientWidth);
-          currentOffset = Math.max(0, Math.min(startScroll - delta, maxOffset));
-          track.style.transform = `translateX(-${currentOffset}px)`;
-        }
-      };
-
-      const onUp = () => {
-        document.removeEventListener('mousemove', onMove);
-        document.removeEventListener('mouseup', onUp);
-        track.classList.remove('is-dragging');
-        updateArrowStates();
-      };
-
-      document.addEventListener('mousemove', onMove);
-      document.addEventListener('mouseup', onUp);
-    });
-
-    track.addEventListener('click', (event) => {
-      if (moved) {
-        event.preventDefault();
-        moved = false;
-      }
-    }, true);
-
-    updateArrowStates();
-    window.addEventListener('resize', updateArrowStates);
+    if (window.FSDragScroll) init(); else window.addEventListener('load', init);
+    document.addEventListener('shopify:section:load', init);
   })();
 </script>
 

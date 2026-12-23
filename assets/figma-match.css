@@ -2745,3 +2745,45 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   .tabbed-collection-carousel .tcc-footer { margin-top: calc(var(--fs-cta-gap) - 12px) !important; }
   [id$="__section_ctkgYh"] .custom-section-content { padding-bottom: 32px !important; margin-bottom: 16px !important; }
 }
+
+/* ===== Video 11: carousels scroll natively everywhere (swipe on phone/iPad, trackpad, mouse drag) ===== */
+.style-collection-row .scr-track,
+.tabbed-collection-carousel .tcc-tab-panel.is-active {
+  overflow-x: auto !important;
+  overflow-y: hidden !important;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: auto !important;
+  overscroll-behavior-x: contain;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  cursor: grab;
+  touch-action: pan-x pan-y;
+}
+.style-collection-row .scr-track::-webkit-scrollbar,
+.tabbed-collection-carousel .tcc-tab-panel::-webkit-scrollbar { display: none; }
+.style-collection-row .scr-track {
+  transform: none !important;
+  transition: none !important;
+}
+.tabbed-collection-carousel .tcc-slider-track {
+  transform: none !important;
+  transition: none !important;
+  touch-action: auto !important;
+}
+.style-collection-row .scr-card,
+.tabbed-collection-carousel .tcc-slide-item { scroll-snap-align: start; }
+.fs-dragging {
+  scroll-snap-type: none !important;
+  cursor: grabbing !important;
+  user-select: none;
+}
+.style-collection-row .scr-track img,
+.tabbed-collection-carousel .tcc-slider-track img {
+  -webkit-user-drag: none;
+  user-select: none;
+}
+/* Arrows stay as a quiet extra, not the main way to browse */
+.scr-header__arrows .scr-arrow,
+.tcc-header__arrows .tcc-arrow-btn { opacity: 0.55; transition: opacity .2s ease; }
+.scr-header__arrows .scr-arrow:hover:not(:disabled),
+.tcc-header__arrows .tcc-arrow-btn:hover:not(:disabled) { opacity: 1; }
