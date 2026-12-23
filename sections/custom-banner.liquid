@@ -27,7 +27,23 @@
   "
 >
   <div class="custom-banner__media">
-    {%- if desktop_image != blank -%}
+    {%- if desktop_image != blank and section.settings.fs_asset_desktop != blank -%}
+      {%- comment -%} Colour-corrected copies stored as theme files (same size and crop as the picked images) {%- endcomment -%}
+      <picture>
+        {%- if section.settings.fs_asset_mobile != blank -%}
+          <source media="(max-width: 749px)" srcset="{{ section.settings.fs_asset_mobile | asset_url }}">
+        {%- endif -%}
+        <img
+          src="{{ section.settings.fs_asset_desktop | asset_url }}"
+          class="custom-banner__image"
+          width="{{ desktop_image.width }}"
+          height="{{ desktop_image.height }}"
+          loading="eager"
+          fetchpriority="high"
+          alt="{{ image_alt | escape }}"
+        >
+      </picture>
+    {%- elsif desktop_image != blank -%}
       <picture>
         {%- if section.settings.mobile_image != blank -%}
           <source
@@ -527,9 +543,9 @@
       gap: 10px !important;
     }
 
+    /* Video 11: the supporting line under the buttons repeated the selling points; hidden on phones */
     .custom-banner--mobile-copy-on-image .custom-banner__description {
-      order: 2;
-      font-size: 14px;
+      display: none !important;
     }
   }
 {% endstylesheet %}
@@ -549,6 +565,17 @@
       "type": "image_picker",
       "id": "mobile_image",
       "label": "Mobile image"
+    },
+    {
+      "type": "text",
+      "id": "fs_asset_desktop",
+      "label": "Desktop image from theme files (optional)",
+      "info": "Overrides the desktop image's file while keeping its size. Clear it to use the picked image."
+    },
+    {
+      "type": "text",
+      "id": "fs_asset_mobile",
+      "label": "Mobile image from theme files (optional)"
     },
     {
       "type": "range",

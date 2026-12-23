@@ -22,7 +22,7 @@
         "overlay_opacity": 0,
         "text_color": "#ffffff",
         "eyebrow": "",
-        "heading": "Cotton Activewear You'll Want to Live In",
+        "heading": "Cotton Activewear You'll want to Live in",
         "primary_label": "SHOP LEGGINGS",
         "primary_link": "shopify://collections/leggings",
         "secondary_label": "SHOP BY PRINTS",
@@ -43,7 +43,9 @@
         "desktop_fit_image": true,
         "statement": "FEEL the difference",
         "description": "Soft, breathable 4-way stretch cotton.",
-        "mobile_image_subtext": "Cotton Activewear\nYou'll Want\nto Live In"
+        "mobile_image_subtext": "Cotton Activewear\nYou'll want to\nLive in",
+        "fs_asset_desktop": "fs-hero-zebra-desktop.jpg",
+        "fs_asset_mobile": "fs-hero-zebra-mobile.jpg"
       }
     },
     "hero_jVaWmY": {
