@@ -39,7 +39,8 @@
         "mobile_image_text_x": 60,
         "mobile_image_text_y": 20,
         "mobile_image_text_size": 26,
-        "mobile_image_text_color": "#ffffff"
+        "mobile_image_text_color": "#ffffff",
+        "desktop_fit_image": true
       }
     },
     "hero_jVaWmY": {

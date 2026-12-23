@@ -6,9 +6,10 @@
 
 <section
   id="CustomBanner-{{ section.id }}"
-  class="custom-banner custom-banner--desktop-{{ section.settings.desktop_layout | default: 'center' }}{% if section.settings.mobile_text_bottom %} custom-banner--mobile-bottom{% endif %}{% if section.settings.mobile_content_below %} custom-banner--mobile-below{% endif %}{% if section.settings.mobile_hide_eyebrow %} custom-banner--mobile-no-eyebrow{% endif %}"
+  class="custom-banner custom-banner--desktop-{{ section.settings.desktop_layout | default: 'center' }}{% if section.settings.mobile_text_bottom %} custom-banner--mobile-bottom{% endif %}{% if section.settings.mobile_content_below %} custom-banner--mobile-below{% endif %}{% if section.settings.desktop_fit_image %} custom-banner--desktop-fit{% endif %}{% if section.settings.mobile_hide_eyebrow %} custom-banner--mobile-no-eyebrow{% endif %}"
   style="
     --banner-height: {{ section.settings.desktop_height }}px;
+    --banner-desktop-ratio: {{ desktop_image.aspect_ratio | default: 2.6 }};
     --banner-height-mobile: {{ section.settings.mobile_height }}px;
     --banner-mobile-offset: {{ section.settings.mobile_image_offset | default: 0 }}px;
     --banner-mobile-offset-color: {{ section.settings.mobile_image_offset_color | default: '#0c91dc' }};
@@ -444,6 +445,15 @@
       .custom-banner__image-text { animation: none; }
     }
   }
+
+  @media screen and (min-width: 750px) {
+    .custom-banner--desktop-fit {
+      height: auto;
+      min-height: 0;
+      aspect-ratio: var(--banner-desktop-ratio);
+      max-height: 92vh;
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -481,6 +491,13 @@
       "step": 5,
       "unit": "px",
       "default": 735
+    },
+    {
+      "type": "checkbox",
+      "id": "desktop_fit_image",
+      "label": "Desktop: size the banner to the photo",
+      "info": "Shows the whole photo without cropping. The height setting is ignored.",
+      "default": false
     },
     {
       "type": "range",
