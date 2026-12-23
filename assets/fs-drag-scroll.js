@@ -41,7 +41,7 @@
     scroller.addEventListener('pointerdown', function (e) {
       if (e.pointerType !== 'mouse' || e.button !== 0) return;
       if (scroller.scrollWidth <= scroller.clientWidth + 2) return;
-      if (e.target.closest('button, input, select, label, .tcc-quick-shop, .tcc-swatch-item')) return;
+      if (e.target.closest('input, select, textarea')) return;
       cancelAnimationFrame(raf);
       /* stop the browser's own image/link drag so the carousel gets the gesture */
       if (e.target.closest('img, a, picture')) e.preventDefault();
