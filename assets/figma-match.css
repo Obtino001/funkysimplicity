@@ -2783,7 +2783,7 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   user-select: none;
 }
 /* Arrows stay as a quiet extra, not the main way to browse */
-.scr-header__arrows .scr-arrow,
+.scr-header__arrows .scr-arrow-btn,
 .tcc-header__arrows .tcc-arrow-btn { opacity: 0.55; transition: opacity .2s ease; }
-.scr-header__arrows .scr-arrow:hover:not(:disabled),
+.scr-header__arrows .scr-arrow-btn:hover:not(:disabled),
 .tcc-header__arrows .tcc-arrow-btn:hover:not(:disabled) { opacity: 1; }
