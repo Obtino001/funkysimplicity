@@ -14,7 +14,8 @@
   assign banner_position = section.settings.banner_position | default: 'right'
   assign banner_image = section.settings.banner_image
   assign banner_image_mobile = section.settings.banner_image_mobile | default: banner_image
-  assign banner_heading = section.settings.banner_heading | default: 'For Him'
+  assign banner_heading = section.settings.banner_heading
+  assign banner_label = banner_heading | default: section.settings.section_heading | default: 'For Him'
   assign banner_heading_size = section.settings.banner_heading_size | default: 'h2'
   assign banner_subheading = section.settings.banner_subheading
   assign banner_link = section.settings.banner_link
@@ -101,7 +102,7 @@
         <a
           {% if banner_link != blank %}href="{{ banner_link }}"{% else %}role="link" aria-disabled="true"{% endif %}
           class="fcs-banner"
-          aria-label="{{ banner_heading | escape }}"
+          aria-label="{{ banner_label | escape }}"
         >
           <div class="fcs-banner__media">
             {%- if banner_image != blank -%}
@@ -111,7 +112,7 @@
                 {%- endif -%}
                 <img
                   src="{{ banner_image | image_url: width: 1400 }}"
-                  alt="{{ banner_image.alt | default: banner_heading | escape }}"
+                  alt="{{ banner_image.alt | default: banner_label | escape }}"
                   class="fcs-banner__image"
                   loading="lazy"
                   width="1400"
