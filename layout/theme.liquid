@@ -180,7 +180,7 @@
           const headerComponent = document.querySelector('#header-component');
           if (headerComponent) {
             const isTouchDevice = 'ontouchstart' in window && navigator.maxTouchPoints > 0;
-            const isCompactViewport = window.matchMedia('(max-width: 1279px)').matches;
+            const isCompactViewport = window.matchMedia('(max-width: 1365px)').matches;
             const overflowList = headerComponent.querySelector('overflow-list');
             const hasReachedMinimum = overflowList && overflowList.hasAttribute('minimum-reached');
             headerComponent.dataset.menuStyle =

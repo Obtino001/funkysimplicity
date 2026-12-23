@@ -1032,7 +1032,7 @@ img.icon-block__media {
 /* Mobile header — homepage transparent / inner + scroll pill                 */
 /* -------------------------------------------------------------------------- */
 
-@media screen and (max-width: 1279px) {
+@media screen and (max-width: 1365px) {
   #header-component .header-menu {
     display: none;
   }
@@ -2358,11 +2358,11 @@ div[id*="section_ctkgYh"] .custom-section-content {
 /* Fit all seven nav items (incl. About) on laptop widths instead of pushing them into "More" */
 @media screen and (min-width: 990px) and (max-width: 1599px) {
   #header-component .menu-list__list-item:not([slot='more']) .menu-list__link-title {
-    padding-inline: 9px !important;
+    padding-inline: 6px !important;
   }
 
   #header-component .menu-list__link {
-    font-size: 16px !important;
+    font-size: 15px !important;
   }
 }
 

@@ -791,7 +791,7 @@ export function setHeaderMenuStyle() {
       const overflowList = headerComponent?.querySelector('overflow-list');
       const hasReachedMinimum = overflowList && overflowList.hasAttribute('minimum-reached');
       // Drawer menu below 1280px so nav items never fall into the "More" panel.
-      const isCompactViewport = window.matchMedia('(max-width: 1279px)').matches;
+      const isCompactViewport = window.matchMedia('(max-width: 1365px)').matches;
       headerComponent.dataset.menuStyle =
         isCompactViewport || isTouchDevice() || hasReachedMinimum ? 'drawer' : 'menu';
     });
