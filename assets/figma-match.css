@@ -2584,3 +2584,13 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     border-radius: 10px;
   }
 }
+
+@media screen and (min-width: 990px) {
+  html body #header-component#header-component header-actions .header-actions__cart-icon,
+  html body #header-component#header-component header-actions .header-actions__cart-icon > .svg-wrapper {
+    display: flex !important;
+    width: 44px !important;
+    justify-content: center !important;
+    align-items: center !important;
+  }
+}
