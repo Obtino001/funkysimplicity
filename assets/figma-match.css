@@ -2645,3 +2645,22 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     box-sizing: border-box !important;
   }
 }
+
+@media screen and (min-width: 990px) {
+  html body #header-component#header-component[data-menu-style='drawer'] .header__row--top .header__columns,
+  html body #header-component#header-component[data-menu-style='drawer'][transparent] .header__row--top .header__columns {
+    display: grid !important;
+    grid-template-columns: 44px 44px 1fr 44px 44px !important;
+    grid-template-areas: "leftA leftB center rightA rightB" !important;
+    column-gap: 0 !important;
+    align-items: center !important;
+    height: 80px !important;
+    min-height: 80px !important;
+    padding-block: 0 !important;
+  }
+
+  html body #header-component#header-component[data-menu-style='drawer'] .header__column--center,
+  html body #header-component#header-component[data-menu-style='drawer'] .header-logo {
+    justify-self: center !important;
+  }
+}
