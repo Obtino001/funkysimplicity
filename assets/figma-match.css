@@ -2520,8 +2520,8 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 
 /* Header content on the same 1600px / 30px line as the page (bar background stays full width) */
 @media screen and (min-width: 990px) {
-  html body #header-component .header__row--top .header__columns,
-  html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header__row--top .header__columns {
+  html body #header-component#header-component .header__row--top .header__columns,
+  html body #header-component#header-component[transparent] .header__row--top .header__columns {
     width: min(1600px, calc(100% - 60px)) !important;
     max-width: min(1600px, calc(100% - 60px)) !important;
     margin-inline: auto !important;
