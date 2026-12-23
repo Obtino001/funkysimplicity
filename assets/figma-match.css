@@ -2817,3 +2817,10 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 @media screen and (max-width: 749px) {
   [id$="__section_ctkgYh"] .custom-section-content { padding-block: 28px 32px !important; }
 }
+/* heading -> cards: 20px desktop, 16px phone */
+.style-collection-row .scr-header { margin-bottom: 20px !important; }
+.style-collection-row .scr-heading { margin-bottom: 0 !important; }
+@media screen and (max-width: 749px) {
+  .style-collection-row .scr-header { margin-bottom: 16px !important; }
+  .tabbed-collection-carousel .tcc-header { margin-bottom: 16px !important; }
+}
