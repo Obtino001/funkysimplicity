@@ -2679,3 +2679,16 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     min-height: 480px !important;
   }
 }
+
+/* Drawer: items marked "show last" move to the end of their list */
+.menu-drawer ul:has(> li[data-fs-last]) {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+/* Phone hero: "Feel the difference" sits on the photo, so the copy below starts with the heading */
+@media screen and (max-width: 749px) {
+  .custom-banner--mobile-below .custom-banner__statement {
+    display: none !important;
+  }
+}

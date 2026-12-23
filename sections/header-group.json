@@ -87,7 +87,7 @@
             "drawer_accordion": false,
             "drawer_accordion_expand_first": false,
             "drawer_dividers": false,
-            "mm_hidden_items": "Pocketed",
+            "mm_hidden_items": "Women Shirts & Blouses",
             "mm_title_1": "Long",
             "mm_product_1": "men-training-yoga-pants-for-men-black",
             "mm_position_1": "top",
@@ -95,7 +95,8 @@
             "mm_position_2": "center",
             "mm_title_3": "Men Collection",
             "mm_product_3": "men-cargo-training-black-2",
-            "mm_position_3": "top"
+            "mm_position_3": "top",
+            "mm_last_items": "Men Collection"
           },
           "blocks": {}
         }

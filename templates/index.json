@@ -35,7 +35,7 @@
         "mobile_heading_size": 28,
         "mobile_image_offset": 64,
         "mobile_image_offset_color": "#0c91dc",
-        "mobile_image_text": "Wear\nHuman\nHappiness.",
+        "mobile_image_text": "Feel\nthe\ndifference.",
         "mobile_image_text_x": 60,
         "mobile_image_text_y": 20,
         "mobile_image_text_size": 26,
@@ -2106,7 +2106,7 @@
       "settings": {
         "image": "shopify://shop_images/9c1878b625f414decf9e9f5e18c2390e3b8af640.webp",
         "overlay_color": "#000000",
-        "overlay_opacity": 40,
+        "overlay_opacity": 20,
         "heading": "The Perfect Leggings\nFrom Our Bali Family",
         "heading_size": 56,
         "heading_max_width": 560,
