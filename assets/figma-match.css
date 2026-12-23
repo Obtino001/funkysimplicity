@@ -2577,7 +2577,7 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   }
 
   div[id*="section_ctkgYh"] .section-content-wrapper {
-    padding-inline: 10px !important;
+    padding-inline: 0 !important;
   }
 
   div[id*="section_ctkgYh"] .image-block__image {
