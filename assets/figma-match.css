@@ -2626,3 +2626,10 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     left: clamp(24px, 4vw, 64px) !important;
   }
 }
+
+/* Laptops 990–1439: slightly smaller logo so all 7 nav items fit on the narrower content line */
+@media screen and (min-width: 990px) and (max-width: 1439px) {
+  html body #header-component .header__columns .header-logo .header-logo__image-container .header-logo__image {
+    width: clamp(190px, 15.5vw, 240px) !important;
+  }
+}
