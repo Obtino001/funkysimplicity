@@ -2741,3 +2741,7 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   .google-reviews-section { padding-bottom: 16px !important; }
   .featured-collection-split.section { padding-bottom: var(--fs-cta-after) !important; }
 }
+@media screen and (min-width: 750px) {
+  .tabbed-collection-carousel .tcc-footer { margin-top: calc(var(--fs-cta-gap) - 12px) !important; }
+  [id$="__section_ctkgYh"] .custom-section-content { padding-bottom: 32px !important; margin-bottom: 16px !important; }
+}
