@@ -2659,3 +2659,16 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     justify-self: center !important;
   }
 }
+
+/* Full-width hero sized to the photo: keep the text clear of the 80px header on shorter banners */
+@media screen and (min-width: 750px) {
+  [id*="custom_banner"] .custom-banner--desktop-fit .custom-banner__content {
+    top: calc(50% + 40px) !important;
+  }
+}
+
+@media screen and (min-width: 750px) and (max-width: 1199px) {
+  [id*="custom_banner"] .custom-banner--desktop-fit .custom-banner__eyebrow {
+    display: none !important;
+  }
+}
