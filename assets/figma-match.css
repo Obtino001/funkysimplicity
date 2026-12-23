@@ -2616,14 +2616,9 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     --page-margin: var(--fs-edge);
   }
 
-  /* Hero: a framed banner on the content line instead of edge to edge */
-  [id*="custom_banner"] .custom-banner {
-    width: min(1600px, calc(100% - 2 * var(--fs-edge)));
-    margin-inline: auto;
-  }
-
+  /* Hero stays full width (client video 7); its text starts on the content line like the logo */
   [id*="custom_banner"] .custom-banner--desktop-left .custom-banner__content {
-    left: clamp(24px, 4vw, 64px) !important;
+    left: max(var(--fs-edge), calc((100% - 1600px) / 2)) !important;
   }
 }
 
