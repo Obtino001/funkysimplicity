@@ -55,6 +55,9 @@
   "
 >
   <div class="fcs-container">
+    {%- if section.settings.section_heading != blank -%}
+      <h2 class="h2 fcs-section-heading">{{ section.settings.section_heading | escape }}</h2>
+    {%- endif -%}
     <div class="fcs-layout fcs-layout--banner-{{ banner_position }}">
       {%- comment -%} 2x2 PRODUCT GRID RENDERING _product-card BLOCK {%- endcomment -%}
       <div class="fcs-products-grid">
@@ -375,6 +378,22 @@
       min-height: 320px;
     }
   }
+
+  .fcs-section-heading {
+    margin: 0 0 24px;
+    font-family: var(--font-heading--family);
+    font-size: 36px;
+    font-weight: 400;
+    line-height: 1.1;
+    text-align: left;
+  }
+
+  @media screen and (max-width: 749px) {
+    .fcs-section-heading {
+      font-size: 28px;
+      margin-bottom: 16px;
+    }
+  }
 </style>
 
 {% schema %}
@@ -393,6 +412,11 @@
     {
       "type": "header",
       "content": "Collection & Layout"
+    },
+    {
+      "type": "text",
+      "id": "section_heading",
+      "label": "Section heading (above the products)"
     },
     {
       "type": "collection",
