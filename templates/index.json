@@ -35,14 +35,15 @@
         "mobile_heading_size": 28,
         "mobile_image_offset": 64,
         "mobile_image_offset_color": "#0c91dc",
-        "mobile_image_text": "Feel\nthe\ndifference.",
-        "mobile_image_text_x": 60,
-        "mobile_image_text_y": 20,
+        "mobile_image_text": "FEEL\nthe difference",
+        "mobile_image_text_x": 58,
+        "mobile_image_text_y": 16,
         "mobile_image_text_size": 26,
         "mobile_image_text_color": "#ffffff",
         "desktop_fit_image": true,
         "statement": "FEEL the difference",
-        "description": "Soft, breathable 4-way stretch cotton."
+        "description": "Soft, breathable 4-way stretch cotton.",
+        "mobile_image_subtext": "Cotton Activewear\nYou'll Want\nto Live In"
       }
     },
     "hero_jVaWmY": {

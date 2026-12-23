@@ -6,7 +6,7 @@
 
 <section
   id="CustomBanner-{{ section.id }}"
-  class="custom-banner custom-banner--desktop-{{ section.settings.desktop_layout | default: 'center' }}{% if section.settings.mobile_text_bottom %} custom-banner--mobile-bottom{% endif %}{% if section.settings.mobile_content_below %} custom-banner--mobile-below{% endif %}{% if section.settings.desktop_fit_image %} custom-banner--desktop-fit{% endif %}{% if section.settings.mobile_hide_eyebrow %} custom-banner--mobile-no-eyebrow{% endif %}"
+  class="custom-banner custom-banner--desktop-{{ section.settings.desktop_layout | default: 'center' }}{% if section.settings.mobile_text_bottom %} custom-banner--mobile-bottom{% endif %}{% if section.settings.mobile_content_below %} custom-banner--mobile-below{% endif %}{% if section.settings.desktop_fit_image %} custom-banner--desktop-fit{% endif %}{% if section.settings.mobile_image_subtext != blank %} custom-banner--mobile-copy-on-image{% endif %}{% if section.settings.mobile_hide_eyebrow %} custom-banner--mobile-no-eyebrow{% endif %}"
   style="
     --banner-height: {{ section.settings.desktop_height }}px;
     --banner-desktop-ratio: {{ desktop_image.aspect_ratio | default: 2.6 }};
@@ -56,8 +56,15 @@
       {{ 'hero-apparel-1' | placeholder_svg_tag: 'custom-banner__image custom-banner__placeholder' }}
     {%- endif -%}
     <span class="custom-banner__overlay" aria-hidden="true"></span>
-    {%- if section.settings.mobile_image_text != blank -%}
-      <p class="custom-banner__image-text">{{ section.settings.mobile_image_text | escape | newline_to_br }}</p>
+    {%- if section.settings.mobile_image_text != blank or section.settings.mobile_image_subtext != blank -%}
+      <div class="custom-banner__image-text">
+        {%- if section.settings.mobile_image_text != blank -%}
+          <p class="custom-banner__image-title">{{ section.settings.mobile_image_text | escape | newline_to_br }}</p>
+        {%- endif -%}
+        {%- if section.settings.mobile_image_subtext != blank -%}
+          <p class="custom-banner__image-sub">{{ section.settings.mobile_image_subtext | escape | newline_to_br }}</p>
+        {%- endif -%}
+      </div>
     {%- endif -%}
   </div>
 
@@ -488,6 +495,43 @@
       font-size: 15px;
     }
   }
+
+  .custom-banner__image-title,
+  .custom-banner__image-sub {
+    margin: 0;
+  }
+
+  @media screen and (max-width: 749px) {
+    .custom-banner__image-title {
+      font-weight: 600;
+    }
+
+    .custom-banner__image-sub {
+      margin-top: 10px;
+      font-size: min(17px, 4.4vw);
+      line-height: 1.2;
+      font-weight: 400;
+      white-space: nowrap;
+    }
+
+    /* Copy lives on the photo: below the photo only the buttons remain, so they show on first load */
+    .custom-banner--mobile-copy-on-image .custom-banner__statement,
+    .custom-banner--mobile-copy-on-image .custom-banner__heading,
+    .custom-banner--mobile-copy-on-image .custom-banner__eyebrow {
+      display: none !important;
+    }
+
+    .custom-banner--mobile-copy-on-image .custom-banner__content {
+      padding-top: 14px !important;
+      padding-bottom: 18px !important;
+      gap: 10px !important;
+    }
+
+    .custom-banner--mobile-copy-on-image .custom-banner__description {
+      order: 2;
+      font-size: 14px;
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -555,6 +599,12 @@
       "id": "mobile_image_text",
       "label": "Mobile: text on the image",
       "info": "Optional. One word per line works best."
+    },
+    {
+      "type": "textarea",
+      "id": "mobile_image_subtext",
+      "label": "Mobile: smaller text on the image (under the main text)",
+      "info": "When filled, the heading is shown on the photo and only the buttons stay below it."
     },
     {
       "type": "range",
