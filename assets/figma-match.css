@@ -2553,3 +2553,34 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     justify-content: center !important;
   }
 }
+
+/* Mobile: every section on the same 10px content line */
+@media screen and (max-width: 749px) {
+  .custom-banner--mobile-below .custom-banner__content,
+  .custom-banner--mobile-below.custom-banner--mobile-bottom .custom-banner__content {
+    padding-inline: 10px !important;
+    align-items: flex-start !important;
+    text-align: left !important;
+  }
+
+  .custom-banner--mobile-below .custom-banner__actions {
+    width: 100%;
+  }
+
+  [id*="google_reviews_grid"] .gr-header {
+    padding-inline: 10px !important;
+  }
+
+  div[id*="section_ctkgYh"] .custom-section-content {
+    background: transparent !important;
+    padding: 0 !important;
+  }
+
+  div[id*="section_ctkgYh"] .section-content-wrapper {
+    padding-inline: 10px !important;
+  }
+
+  div[id*="section_ctkgYh"] .image-block__image {
+    border-radius: 10px;
+  }
+}
