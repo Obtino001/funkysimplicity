@@ -2440,3 +2440,53 @@ div[id*="section_ctkgYh"] .custom-section-content {
     border-radius: 10px;
   }
 }
+
+/* -------------------------------------------------------------------------- */
+/* Header: full-width square black bar when scrolled / on solid pages.        */
+/* Same height, padding and logo as the transparent landing state, so nothing */
+/* moves or resizes; only the background fades in.                            */
+/* -------------------------------------------------------------------------- */
+html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) {
+  padding: 0 !important;
+  width: 100% !important;
+  background: var(--header-pill-bg, #000000) !important;
+  transition: background-color 0.25s ease !important;
+}
+
+html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header__row--top {
+  max-width: 100% !important;
+  margin-inline: 0 !important;
+}
+
+html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header__row--top .header__columns {
+  width: 100% !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  background-color: var(--header-pill-bg, #000000) !important;
+  transition: background-color 0.25s ease !important;
+}
+
+#header-component .header__row--top .header__columns {
+  transition: background-color 0.25s ease !important;
+}
+
+@media screen and (min-width: 990px) {
+  html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header__row--top .header__columns {
+    height: 80px !important;
+    min-height: 80px !important;
+    padding: 0 30px !important;
+  }
+}
+
+@media screen and (max-width: 989px) {
+  html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header__row--top .header__columns {
+    height: 65px !important;
+    min-height: 65px !important;
+    padding: 10px 16px !important;
+  }
+
+  html body header-component#header-component:not([transparent="always"]):not([transparent="not-sticky"]:not([data-sticky-state="active"])):not([data-transparent="true"]) .header-logo__image {
+    max-height: none !important;
+    max-width: none !important;
+  }
+}
