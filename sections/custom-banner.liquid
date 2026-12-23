@@ -1,7 +1,7 @@
 {%- liquid
   assign desktop_image = section.settings.image
   assign mobile_image = section.settings.mobile_image | default: desktop_image
-  assign image_alt = desktop_image.alt | default: section.settings.heading
+  assign image_alt = desktop_image.alt | default: section.settings.heading | replace: ' / ', ' '
 -%}
 
 <section
@@ -95,9 +95,9 @@
 
     {%- if section.settings.heading != blank -%}
       {%- if section.index == 1 or request.page_type == 'index' -%}
-        <h1 class="custom-banner__heading">{{ section.settings.heading | escape }}</h1>
+        <h1 class="custom-banner__heading">{{ section.settings.heading | escape | replace: ' / ', '<br>' }}</h1>
       {%- else -%}
-        <h2 class="custom-banner__heading">{{ section.settings.heading | escape }}</h2>
+        <h2 class="custom-banner__heading">{{ section.settings.heading | escape | replace: ' / ', '<br>' }}</h2>
       {%- endif -%}
     {%- endif -%}
 
@@ -773,6 +773,7 @@
     {
       "type": "text",
       "id": "heading",
+      "info": "Use \" / \" to start a new line.",
       "label": "Heading",
       "default": "Timeless Cotton Active Wear Made With Soul"
     },
