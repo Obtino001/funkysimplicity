@@ -197,7 +197,17 @@
                             endfor
                           -%}
                           {%- if fs_skip -%}{%- continue -%}{%- endif -%}
-                          <li
+{%- liquid
+  assign fs_last = false
+  assign fs_last_list = block.settings.mm_last_items | downcase | split: ','
+  for fs_l in fs_last_list
+    assign fs_ls = fs_l | strip
+    if fs_ls != blank and fs_ls == fs_ct
+      assign fs_last = true
+    endif
+  endfor
+-%}
+                          <li {% if fs_last %}data-fs-last style="order: 99;"{% endif %}
                             class="menu-drawer__list-item"
                             style="--menu-drawer-animation-index: {{ forloop.index }};"
                           >
@@ -270,7 +280,17 @@
                         endfor
                       -%}
                       {%- if fs_skip -%}{%- continue -%}{%- endif -%}
-                      <li
+{%- liquid
+  assign fs_last = false
+  assign fs_last_list = block.settings.mm_last_items | downcase | split: ','
+  for fs_l in fs_last_list
+    assign fs_ls = fs_l | strip
+    if fs_ls != blank and fs_ls == fs_ct
+      assign fs_last = true
+    endif
+  endfor
+-%}
+                      <li {% if fs_last %}data-fs-last style="order: 99;"{% endif %}
                         class="menu-drawer__list-item"
                         style="--menu-drawer-animation-index: {{ animation_index }};"
                       >
@@ -406,7 +426,17 @@
                               endfor
                             -%}
                             {%- if fs_skip -%}{%- continue -%}{%- endif -%}
-                            <li
+{%- liquid
+  assign fs_last = false
+  assign fs_last_list = block.settings.mm_last_items | downcase | split: ','
+  for fs_l in fs_last_list
+    assign fs_ls = fs_l | strip
+    if fs_ls != blank and fs_ls == fs_ct
+      assign fs_last = true
+    endif
+  endfor
+-%}
+                            <li {% if fs_last %}data-fs-last style="order: 99;"{% endif %}
                               class="
                                 menu-drawer__list-item
                                 {% if childlink.links != blank -%}

@@ -99,6 +99,16 @@
       endif
     -%}
     {%- if fs_is_hidden -%}{%- continue -%}{%- endif -%}
+    {%- liquid
+      assign fs_is_last = false
+      assign fs_last_titles = menu_settings.mm_last_items | downcase | split: ','
+      for fs_l in fs_last_titles
+        assign fs_ls = fs_l | strip
+        if fs_ls != blank and fs_ls == fs_link_title
+          assign fs_is_last = true
+        endif
+      endfor
+    -%}
     {% liquid
       # Decide whether to open a column span, and how many columns of the grid to span
       if forloop.first or open_column_span == false
@@ -121,7 +131,11 @@
           # For all other modes, column span is determined by the number of links in the parent link
           assign span_class = 'mega-menu__column--span-' | append: column_span
         endif
-        echo '<li class="mega-menu__column ' | append: span_class | append: '">'
+        if fs_is_last
+          echo '<li class="mega-menu__column ' | append: span_class | append: '" style="order: 99;">'
+        else
+          echo '<li class="mega-menu__column ' | append: span_class | append: '">'
+        endif
       endif
     %}
     <div>
