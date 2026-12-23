@@ -2824,3 +2824,6 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   .style-collection-row .scr-header { margin-bottom: 16px !important; }
   .tabbed-collection-carousel .tcc-header { margin-bottom: 16px !important; }
 }
+@media screen and (max-width: 749px) {
+  [id$="__section_ctkgYh"] { padding-top: 30px !important; }
+}
