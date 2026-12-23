@@ -1,0 +1,141 @@
+{%- comment -%}
+  Five selling points under the hero (restored from the original site, client video 9).
+  Full content-line width, five equal columns on desktop, swipeable on mobile.
+{%- endcomment -%}
+<div class="fs-points" style="--fs-points-accent: {{ section.settings.accent_color }}; --fs-points-bg: {{ section.settings.background_color }};">
+  <div class="fs-points__inner">
+    {%- for block in section.blocks -%}
+      <div class="fs-points__item" {{ block.shopify_attributes }}>
+        {%- if block.settings.icon != blank -%}
+          <div class="fs-points__icon" aria-hidden="true">{{ block.settings.icon }}</div>
+        {%- endif -%}
+        {%- if block.settings.title != blank -%}
+          <h3 class="fs-points__title">{{ block.settings.title | escape }}</h3>
+        {%- endif -%}
+        {%- if block.settings.text != blank -%}
+          <div class="fs-points__text">{{ block.settings.text }}</div>
+        {%- endif -%}
+      </div>
+    {%- endfor -%}
+  </div>
+</div>
+
+{% stylesheet %}
+  .fs-points {
+    background: var(--fs-points-bg, #ffffff);
+    padding-block: 44px;
+  }
+
+  .fs-points__inner {
+    width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px)));
+    margin-inline: auto;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px;
+  }
+
+  .fs-points__item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .fs-points__icon svg {
+    width: 52px;
+    height: 52px;
+    display: block;
+    transition: transform 0.25s ease;
+  }
+
+  .fs-points__item:hover .fs-points__icon svg {
+    transform: translateY(-3px);
+  }
+
+  .fs-points__title {
+    margin: 6px 0 0;
+    font-family: var(--font-heading--family);
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 1.2;
+    color: #111111;
+    transition: color 0.25s ease;
+  }
+
+  .fs-points__item:hover .fs-points__title {
+    color: var(--fs-points-accent, #cba069);
+  }
+
+  .fs-points__text,
+  .fs-points__text p {
+    margin: 0;
+    font-size: 14px;
+    line-height: 1.45;
+    color: #444444;
+  }
+
+  @media screen and (max-width: 989px) {
+    .fs-points {
+      padding-block: 28px;
+    }
+
+    .fs-points__inner {
+      width: 100%;
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-inline: 10px;
+      box-sizing: border-box;
+      scrollbar-width: none;
+    }
+
+    .fs-points__inner::-webkit-scrollbar {
+      display: none;
+    }
+
+    .fs-points__item {
+      flex: 0 0 62%;
+      scroll-snap-align: start;
+    }
+
+    .fs-points__icon svg {
+      width: 44px;
+      height: 44px;
+    }
+
+    .fs-points__title {
+      font-size: 18px;
+    }
+  }
+
+  @media screen and (min-width: 600px) and (max-width: 989px) {
+    .fs-points__item {
+      flex-basis: 30%;
+    }
+  }
+{% endstylesheet %}
+
+{% schema %}
+{
+  "name": "Selling points",
+  "settings": [
+    { "type": "color", "id": "background_color", "label": "Background", "default": "#ffffff" },
+    { "type": "color", "id": "accent_color", "label": "Title hover colour", "default": "#cba069" }
+  ],
+  "blocks": [
+    {
+      "type": "point",
+      "name": "Selling point",
+      "settings": [
+        { "type": "html", "id": "icon", "label": "Icon (SVG code)" },
+        { "type": "text", "id": "title", "label": "Heading" },
+        { "type": "richtext", "id": "text", "label": "Text" }
+      ]
+    }
+  ],
+  "max_blocks": 6,
+  "presets": [{ "name": "Selling points" }]
+}
+{% endschema %}

@@ -66,12 +66,20 @@
       <p class="custom-banner__eyebrow">{{ section.settings.eyebrow | escape }}</p>
     {%- endif -%}
 
+    {%- if section.settings.statement != blank -%}
+      <p class="custom-banner__statement">{{ section.settings.statement | escape }}</p>
+    {%- endif -%}
+
     {%- if section.settings.heading != blank -%}
       {%- if section.index == 1 or request.page_type == 'index' -%}
         <h1 class="custom-banner__heading">{{ section.settings.heading | escape }}</h1>
       {%- else -%}
         <h2 class="custom-banner__heading">{{ section.settings.heading | escape }}</h2>
       {%- endif -%}
+    {%- endif -%}
+
+    {%- if section.settings.description != blank -%}
+      <p class="custom-banner__description">{{ section.settings.description | escape }}</p>
     {%- endif -%}
 
     {%- if section.settings.primary_label != blank or section.settings.secondary_label != blank -%}
@@ -454,6 +462,32 @@
       max-height: 92vh;
     }
   }
+
+  .custom-banner__statement {
+    margin: 0;
+    font-family: var(--font-heading--family, serif);
+    font-size: clamp(22px, 2.1vw, 34px);
+    font-weight: 600;
+    line-height: 1.1;
+    letter-spacing: 0.01em;
+  }
+
+  .custom-banner__description {
+    margin: 0;
+    font-size: clamp(15px, 1.15vw, 18px);
+    line-height: 1.45;
+    opacity: 0.95;
+  }
+
+  @media screen and (max-width: 749px) {
+    .custom-banner__statement {
+      font-size: 22px;
+    }
+
+    .custom-banner__description {
+      font-size: 15px;
+    }
+  }
 {% endstylesheet %}
 
 {% schema %}
@@ -648,6 +682,16 @@
       "id": "eyebrow",
       "label": "Eyebrow",
       "default": "HANDMADE IN BALI SINCE 1994"
+    },
+    {
+      "type": "text",
+      "id": "statement",
+      "label": "Statement (large line above the heading)"
+    },
+    {
+      "type": "text",
+      "id": "description",
+      "label": "Description (below the heading)"
     },
     {
       "type": "text",
