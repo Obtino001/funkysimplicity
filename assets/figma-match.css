@@ -2730,3 +2730,7 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     padding-bottom: var(--fs-cta-after) !important;
   }
 }
+.tabbed-collection-carousel .tcc-footer { margin-top: calc(var(--fs-cta-gap) - 4px) !important; }
+@media screen and (max-width: 749px) {
+  .google-reviews-section { padding-bottom: 4px !important; }
+}
