@@ -2672,3 +2672,10 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     display: none !important;
   }
 }
+
+/* Tablet/small laptop: the hero copy (statement + heading + description + buttons) needs a little more height */
+@media screen and (min-width: 750px) and (max-width: 1199px) {
+  [id*="custom_banner"] .custom-banner--desktop-fit {
+    min-height: 480px !important;
+  }
+}
