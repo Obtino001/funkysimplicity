@@ -2126,7 +2126,7 @@
         "image_4AwDLy": {
           "type": "image",
           "settings": {
-            "image": "shopify://shop_images/fs-bali-maker-sewing.jpg",
+            "image": "",
             "link": "",
             "image_ratio": "adapt",
             "width": "custom",
@@ -2142,7 +2142,10 @@
             "padding-block-start": 0,
             "padding-block-end": 0,
             "padding-inline-start": 0,
-            "padding-inline-end": 0
+            "padding-inline-end": 0,
+            "fs_asset_image": "fs-bali-maker-sewing.jpg",
+            "fs_asset_alt": "One of our makers sewing Funky Simplicity leggings in the atelier in Bali",
+            "fs_asset_ratio": "0.75"
           },
           "blocks": {}
         },

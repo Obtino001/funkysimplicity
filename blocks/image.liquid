@@ -11,6 +11,9 @@
       assign ratio = '4 / 5'
     when 'adapt'
       assign ratio = block_settings.image.aspect_ratio
+      if block_settings.image == blank and block_settings.fs_asset_image != blank and block_settings.fs_asset_ratio != blank
+        assign ratio = block_settings.fs_asset_ratio
+      endif
   endcase
 
   if ratio == 0 or ratio == null
@@ -53,6 +56,15 @@
         style: image_border_style,
         sizes: sizes
     }}
+  {%- elsif block_settings.fs_asset_image != blank -%}
+    {%- comment -%} Photo stored as a theme file (used until it is added under Content > Files) {%- endcomment -%}
+    <img
+      src="{{ block_settings.fs_asset_image | asset_url }}"
+      alt="{{ block_settings.fs_asset_alt | escape }}"
+      class="image-block__image border-style"
+      style="{{ image_border_style }}"
+      loading="lazy"
+    >
   {%- else -%}
     <div class="placeholder-image border-style size-style" style="{{ image_border_style }}">
       {{ 'detailed-apparel-1' | placeholder_svg_tag: 'image-block__placeholder' }}
@@ -117,6 +129,9 @@
   "name": "t:names.image",
   "tag": null,
   "settings": [
+    { "type": "text", "id": "fs_asset_image", "label": "Theme file image (fallback)", "info": "Only used when no image is picked above." },
+    { "type": "text", "id": "fs_asset_alt", "label": "Theme file image alt text" },
+    { "type": "text", "id": "fs_asset_ratio", "label": "Theme file image ratio (width / height)" },
     {
       "type": "image_picker",
       "id": "image",
