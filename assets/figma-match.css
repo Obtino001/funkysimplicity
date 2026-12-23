@@ -2793,3 +2793,27 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 @media screen and (min-width: 750px) and (max-width: 989px) {
   [id*="custom_banner"] .custom-banner--desktop-fit { min-height: 560px !important; }
 }
+
+/* ===== Video 12: tighter upper homepage, warm band behind Wear Human Happiness ===== */
+:root { --fs-cta-after: 48px; }
+@media screen and (max-width: 749px) { :root { --fs-cta-after: 32px; } }
+/* selling points -> Shop by Style */
+[id$="__fs_selling_points"] .fs-points { padding-block: 32px 40px !important; }
+@media screen and (max-width: 749px) {
+  [id$="__fs_selling_points"] .fs-points { padding-block: 20px 28px !important; }
+}
+/* the shopping rows start right at their heading; the gap above comes from the section before */
+[id$="__style_collection_row_shop"] .style-collection-row,
+[id$="__print_collection_row_shop"] .style-collection-row { padding-block-start: 0 !important; }
+.tabbed-collection-carousel.section { padding-top: 0 !important; }
+/* Wear Human Happiness: full-width natural cotton band, photo and story centred inside */
+[id$="__section_ctkgYh"] { background: #F7F4EE !important; }
+[id$="__section_ctkgYh"] .custom-section-content {
+  background: transparent !important;
+  margin: 0 !important;
+  padding-block: 48px !important;
+}
+[id$="__section_ctkgYh"] .section-background { background: transparent !important; }
+@media screen and (max-width: 749px) {
+  [id$="__section_ctkgYh"] .custom-section-content { padding-block: 28px 32px !important; }
+}
