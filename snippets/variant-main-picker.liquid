@@ -23,6 +23,12 @@
   endif
   assign fieldset_index = 0
   assign size_chart_page = block_settings.size_chart_page
+  capture fs_is_men
+    render 'fs-is-men-product'
+  endcapture
+  if fs_is_men == 'true'
+    assign size_chart_page = blank
+  endif
   assign has_size_option = false
 
   if size_chart_page != blank

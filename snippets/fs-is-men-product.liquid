@@ -1,0 +1,16 @@
+{%- comment -%} Outputs "true" for men's products (handle men-… or in the men-collection). Women's sizing must not show there. {%- endcomment -%}
+{%- liquid
+  assign fs_men = false
+  if product
+    assign fs_h = product.handle | slice: 0, 4
+    if fs_h == 'men-'
+      assign fs_men = true
+    else
+      assign fs_ch = product.collections | map: 'handle'
+      if fs_ch contains 'men-collection'
+        assign fs_men = true
+      endif
+    endif
+  endif
+  echo fs_men
+-%}

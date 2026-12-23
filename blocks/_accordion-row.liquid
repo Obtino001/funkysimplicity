@@ -1,5 +1,18 @@
 
 {% assign block_settings = block.settings %}
+{%- liquid
+  assign fs_skip_row = false
+  assign fs_row_heading = block_settings.heading | strip | downcase
+  if fs_row_heading == 'sizing'
+    capture fs_is_men
+      render 'fs-is-men-product'
+    endcapture
+    if fs_is_men == 'true'
+      assign fs_skip_row = true
+    endif
+  endif
+-%}
+{%- unless fs_skip_row -%}
 
 {% capture accordion_row_children %}
   <details
@@ -36,6 +49,8 @@
   open_by_default_on_desktop: block_settings.open_by_default,
   open_by_default_on_mobile: block_settings.open_by_default
 %}
+
+{%- endunless -%}
 
 {% schema %}
 {
