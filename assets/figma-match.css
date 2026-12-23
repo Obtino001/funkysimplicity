@@ -2498,14 +2498,14 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 @media screen and (min-width: 750px) {
   .style-collection-row > .scr-container,
   .tabbed-collection-carousel:not(.section--full-width) > .tcc-container {
-    width: min(1600px, calc(100% - 60px)) !important;
-    max-width: min(1600px, calc(100% - 60px)) !important;
+    width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
+    max-width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
     margin-inline: auto !important;
   }
 
   [id*="google_reviews_grid"] .gr-header {
-    width: min(1600px, calc(100% - 60px)) !important;
-    max-width: min(1600px, calc(100% - 60px)) !important;
+    width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
+    max-width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
     margin-inline: auto !important;
     padding-inline: 0 !important;
     align-self: center !important;
@@ -2513,8 +2513,8 @@ html body header-component#header-component:not([transparent="always"]):not([tra
   }
 
   [id*="google_reviews_grid"] .gr-tracks-wrapper:not(.gr-tracks-wrapper--grid) {
-    width: min(1600px, calc(100% - 60px)) !important;
-    max-width: min(1600px, calc(100% - 60px)) !important;
+    width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
+    max-width: min(1600px, calc(100% - 2 * var(--fs-edge, 30px))) !important;
   }
 }
 
@@ -2592,5 +2592,37 @@ html body header-component#header-component:not([transparent="always"]):not([tra
     width: 44px !important;
     justify-content: center !important;
     align-items: center !important;
+  }
+}
+
+
+/* -------------------------------------------------------------------------- */
+/* Site content line (client video 6): 7.5% side margins on desktop, max      */
+/* 1600px. Every section, the header content and the hero banner share it.    */
+/* -------------------------------------------------------------------------- */
+:root {
+  --fs-edge: 30px;
+}
+
+@media screen and (min-width: 990px) {
+  :root {
+    --fs-edge: max(30px, 7.5vw);
+  }
+
+  .page-width-wide,
+  .page-width-normal,
+  .page-width-narrow,
+  .page-width-content {
+    --page-margin: var(--fs-edge);
+  }
+
+  /* Hero: a framed banner on the content line instead of edge to edge */
+  [id*="custom_banner"] .custom-banner {
+    width: min(1600px, calc(100% - 2 * var(--fs-edge)));
+    margin-inline: auto;
+  }
+
+  [id*="custom_banner"] .custom-banner--desktop-left .custom-banner__content {
+    left: clamp(24px, 4vw, 64px) !important;
   }
 }
