@@ -179,11 +179,11 @@
         {% if fs_prompt or current_variant.available == false %}disabled{% endif %}
       >
         {%- if fs_prompt -%}
-          SELECT SIZE
+          {{ 'products.product.fs_select_size' | t | upcase }}
         {%- elsif current_variant.available -%}
-          ADD TO CART
+          {{ 'products.product.fs_add_to_cart' | t | upcase }}
         {%- else -%}
-          SOLD OUT
+          {{ 'products.product.sold_out' | t | upcase }}
         {%- endif -%}
       </button>
     </div>
@@ -200,7 +200,7 @@
         <span class="tcc-price--sale">{{ current_variant.price | money }}</span>
         <span class="tcc-price--compare">{{ current_variant.compare_at_price | money }}</span>
         {%- assign diff_amount = current_variant.compare_at_price | minus: current_variant.price -%}
-        <span class="tcc-save-badge">Save {{ diff_amount | money }}</span>
+        <span class="tcc-save-badge">{{ 'products.product.fs_save' | t }} {{ diff_amount | money }}</span>
       {%- else -%}
         <span class="tcc-price--regular">{{ current_variant.price | money }}</span>
       {%- endif -%}

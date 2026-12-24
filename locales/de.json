@@ -1,3 +1,12 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin language editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
 {
   "blocks": {
     "load_video": "Video laden: {{ description }}",
@@ -318,7 +327,14 @@
       "quantity_maximum": "Maximal {{ maximum }}",
       "in_cart": "im Warenkorb",
       "default_title": "Standardtitel",
-      "sticky_add_to_cart": "Leiste „Schnell in den Warenkorb“"
+      "sticky_add_to_cart": "Leiste „Schnell in den Warenkorb“",
+      "fs_find_fit": "Finde deine perfekte Passform",
+      "fs_select_size": "Größe wählen",
+      "fs_select_a_size": "Wähle eine Größe",
+      "fs_add_to_cart": "In den Warenkorb",
+      "fs_added": "Hinzugefügt ✓",
+      "fs_error": "Fehler",
+      "fs_save": "Spare"
     }
   },
   "fields": {
