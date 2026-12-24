@@ -237,6 +237,18 @@
         }
       })();
     </script>
+    <script>
+      window.FS_T = {
+        addToCart: {{ 'products.product.fs_add_to_cart' | t | upcase | json }},
+        soldOut: {{ 'products.product.sold_out' | t | upcase | json }},
+        unavailable: {{ 'products.product.unavailable' | t | upcase | json }},
+        selectSize: {{ 'products.product.fs_select_size' | t | upcase | json }},
+        selectASize: {{ 'products.product.fs_select_a_size' | t | json }},
+        added: {{ 'products.product.fs_added' | t | upcase | json }},
+        error: {{ 'products.product.fs_error' | t | upcase | json }},
+        save: {{ 'products.product.fs_save' | t | json }}
+      };
+    </script>
     <script src="{{ 'fs-size-default.js' | asset_url }}" defer></script>
     <style>
       [transparent="not-sticky"]:not([data-sticky-state="active"]) .header__row--top :is(.menu-list__link, .header-menu summary, .dropdown-localization__button, .currency-code) {

@@ -776,7 +776,7 @@
         if (variant === 'select-size') {
           if (addBtn) {
             addBtn.disabled = true;
-            addBtn.textContent = 'SELECT SIZE';
+            addBtn.textContent = ((window.FS_T && window.FS_T.selectSize) || 'SELECT SIZE');
           }
           return;
         }
@@ -798,7 +798,7 @@
               const formattedSavings = variant.savings_formatted
                 ? decodeHtml(variant.savings_formatted)
                 : formatMoney(diff, productData);
-              saveBadge.textContent = 'Save ' + formattedSavings;
+              saveBadge.textContent = ((window.FS_T && window.FS_T.save) || 'Save') + ' ' + formattedSavings;
               saveBadge.style.display = 'inline-block';
             }
             if (priceRegular) priceRegular.style.display = 'none';
@@ -819,16 +819,16 @@
             addBtn.dataset.variantId = variant.id;
             if (variant.available) {
               addBtn.disabled = false;
-              addBtn.textContent = 'ADD TO CART';
+              addBtn.textContent = ((window.FS_T && window.FS_T.addToCart) || 'ADD TO CART');
             } else {
               addBtn.disabled = true;
-              addBtn.textContent = 'SOLD OUT';
+              addBtn.textContent = ((window.FS_T && window.FS_T.soldOut) || 'SOLD OUT');
             }
           }
         } else {
           if (addBtn) {
             addBtn.disabled = true;
-            addBtn.textContent = 'UNAVAILABLE';
+            addBtn.textContent = ((window.FS_T && window.FS_T.unavailable) || 'UNAVAILABLE');
           }
         }
       }
@@ -983,28 +983,28 @@
                 if (cartTrigger) cartTrigger.click();
               }
 
-              addBtn.textContent = 'ADDED ✓';
+              addBtn.textContent = ((window.FS_T && window.FS_T.added) || 'ADDED ✓');
               window.tccQuickShopSheet.close();
               setTimeout(() => {
                 addBtn.classList.remove('is-loading');
                 addBtn.disabled = false;
-                addBtn.textContent = 'ADD TO CART';
+                addBtn.textContent = ((window.FS_T && window.FS_T.addToCart) || 'ADD TO CART');
               }, 1500);
             } else {
               const err = await response.json();
-              addBtn.textContent = err.description || 'ERROR';
+              addBtn.textContent = err.description || ((window.FS_T && window.FS_T.error) || 'ERROR');
               setTimeout(() => {
                 addBtn.classList.remove('is-loading');
                 addBtn.disabled = false;
-                addBtn.textContent = 'ADD TO CART';
+                addBtn.textContent = ((window.FS_T && window.FS_T.addToCart) || 'ADD TO CART');
               }, 2000);
             }
           } catch(err) {
-            addBtn.textContent = 'ERROR';
+            addBtn.textContent = ((window.FS_T && window.FS_T.error) || 'ERROR');
             setTimeout(() => {
               addBtn.classList.remove('is-loading');
               addBtn.disabled = false;
-              addBtn.textContent = 'ADD TO CART';
+              addBtn.textContent = ((window.FS_T && window.FS_T.addToCart) || 'ADD TO CART');
             }, 2000);
           }
         });

@@ -25,7 +25,7 @@
     });
     const fieldset = inputs[0].closest('fieldset');
     const legendValue = fieldset && fieldset.querySelector('[data-selected-value]');
-    if (legendValue) legendValue.textContent = 'Select a size';
+    if (legendValue) legendValue.textContent = ((window.FS_T && window.FS_T.selectASize) || 'Select a size');
 
     const scope = scopeOf(picker);
     scope.classList.add('fs-size-required');
@@ -35,7 +35,7 @@
       const label = Array.from(button.childNodes).find(
         (node) => node.nodeType === Node.TEXT_NODE && node.textContent.trim()
       );
-      if (label) label.textContent = 'Select a size';
+      if (label) label.textContent = ((window.FS_T && window.FS_T.selectASize) || 'Select a size');
     });
 
     picker.addEventListener(
