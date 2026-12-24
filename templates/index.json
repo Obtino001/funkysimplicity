@@ -983,6 +983,7 @@
           "type": "style",
           "settings": {
             "collection": "jeans-jeggings",
+            "image": "shopify://shop_images/LYCRA_JEANS_BACK_web_copy.jpg",
             "title": "Jeans-style Leggings"
           }
         }
