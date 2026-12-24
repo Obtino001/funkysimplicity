@@ -3,7 +3,8 @@
 {%- liquid
   assign fs_skip_row = false
   assign fs_row_heading = block_settings.heading | strip | downcase
-  if fs_row_heading == 'sizing'
+  assign fs_size_headings = 'sizing,size guide,maatvoering,maten,maattabel,größen,größentabelle,größe,størrelser,størrelsesguide' | split: ','
+  if fs_size_headings contains fs_row_heading
     capture fs_is_men
       render 'fs-is-men-product'
     endcapture

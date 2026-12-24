@@ -5,7 +5,7 @@
   {% if recommendations.performed? and recommendations.products_count > 0 %}
 
     <h2 class="mo-compare-recommendations__title">
-      Compare Your Style
+      {{ 'products.product.fs_compare_style' | t }}
     </h2>
 
     <div class="mo-compare-recommendations__products">
@@ -24,8 +24,8 @@
 
     {% if recommendations.products_count > 3 %}
       <button type="button" class="mo-compare-recommendations__more" data-mo-compare-more aria-expanded="false">
-        <span data-label-more>Show more</span>
-        <span data-label-less hidden>Show less</span>
+        <span data-label-more>{{ 'actions.show_more' | t }}</span>
+        <span data-label-less hidden>{{ 'actions.show_less' | t }}</span>
       </button>
     {% endif %}
 
