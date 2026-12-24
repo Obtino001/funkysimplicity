@@ -920,7 +920,7 @@
           "type": "style",
           "settings": {
             "collection": "leggings",
-            "image": "shopify://shop_images/Tribal_grey_black_grey_Leggings_front_atmosphere_web.jpg",
+            "image": "shopify://shop_images/Cream_Black_Giraffe_leggings_front_yoga_tights_508c686d-7f08-48d4-9891-e6ce25a5a78d.jpg",
             "title": "Leggings"
           }
         },
@@ -1161,6 +1161,7 @@
           "type": "style",
           "settings": {
             "collection": "leopard-print",
+            "image": "shopify://shop_images/Super_High_Waist_Cream_Leopard_Front_Close_up_copy.jpg",
             "title": "Leopard"
           }
         },
