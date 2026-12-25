@@ -15,7 +15,7 @@
       "settings": {
         "image": "shopify://shop_images/Tribal_Flares_Cream_Brown_Funky_Simplicity.jpg",
         "mobile_image": "shopify://shop_images/Zebra_Flares_Flared_leggings_Funky_Simplicity.jpg",
-        "fs_asset_desktop": "fs-hero-zebra-desktop.jpg",
+        "fs_asset_desktop": "",
         "fs_asset_mobile": "fs-hero-zebra-mobile.jpg",
         "desktop_height": 760,
         "mobile_height": 735,
