@@ -1167,6 +1167,14 @@
             "title": "Leopard"
           }
         },
+        "style_5": {
+          "type": "style",
+          "settings": {
+            "collection": "pufferfish",
+            "image": "shopify://shop_images/greyblackpufferfishatmosphereweb.png",
+            "title": "Pufferfish"
+          }
+        },
         "print_cow": {
           "type": "style",
           "settings": {
@@ -1179,14 +1187,6 @@
           "settings": {
             "collection": "smokey-prints",
             "title": "Smokey"
-          }
-        },
-        "style_5": {
-          "type": "style",
-          "settings": {
-            "collection": "pufferfish",
-            "image": "shopify://shop_images/LEGGINGS_GREY_PUFFERFISH_f597102a-60d3-4a6f-9dc4-206b6a0be987.jpg",
-            "title": "Pufferfish"
           }
         },
         "print_crocodile_print": {
@@ -1231,9 +1231,9 @@
         "print_wild",
         "style_3",
         "print_leopard_print",
+        "style_5",
         "print_cow",
         "print_smokey_prints",
-        "style_5",
         "print_crocodile_print",
         "print_dragon_print",
         "print_coral",
