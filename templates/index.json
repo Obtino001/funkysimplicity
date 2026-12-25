@@ -13,7 +13,7 @@
       "type": "custom-banner",
       "name": "Image Custom Banner",
       "settings": {
-        "image": "shopify://shop_images/Funkyweb5_997bca77-dda2-43f5-bb7a-cea477c59943.jpg",
+        "image": "shopify://shop_images/Tribal_Flares_Cream_Brown_Funky_Simplicity.jpg",
         "mobile_image": "shopify://shop_images/Zebra_Flares_Flared_leggings_Funky_Simplicity.jpg",
         "fs_asset_desktop": "fs-hero-zebra-desktop.jpg",
         "fs_asset_mobile": "fs-hero-zebra-mobile.jpg",
@@ -928,7 +928,7 @@
           "type": "style",
           "settings": {
             "collection": "flare-pants",
-            "image": "shopify://shop_images/Snake_Flares_Flared_leggings_Olive_Black.jpg",
+            "image": "shopify://shop_images/Black_Flares_Mid_Waist_back_2025.jpg",
             "title": "Flare Leggings"
           }
         },
