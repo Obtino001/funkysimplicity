@@ -2815,8 +2815,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_2_11.png",
             "title": "Sea Shepherd",
-            "text": "You might know them from the Netflix documentary Seaspiracy. Sea Shepherd are the ocean's fearless defenders: they patrol the seas, stop illegal fishing and protect whales, sharks, turtles and all the creatures that call the ocean home. Every month we support their work, so each pair of leggings you buy, helps keep our oceans alive 🐡",
-            "link_label": "I'm Interested",
+            "text": "You might know them from the Netflix documentary Seaspiracy. Sea Shepherd are the ocean's fearless defenders: they patrol the seas, stop illegal fishing and protect whales, sharks, turtles and all the creatures that call the ocean home. Every month we support their work, so each pair of leggings you buy, helps keep our oceans alive",
+            "link_label": "Learn more",
             "link_url": "https://seashepherd.org/"
           }
         },
@@ -2825,8 +2825,8 @@
           "settings": {
             "image": "shopify://shop_images/Rectangle_2_5.webp",
             "title": "Bear Sanctuary Vietnam",
-            "text": "While we're all about making great leggings, we also like to give back to our planet and the beautiful creatures that inhabit it. We're gladly supporting the Bear Sanctuary in Vietnam via monthly donations. The Bear Sanctuary Vietnam, is a non-profit project dedicated to the rescue, rehabilitation, and conservation of Vietnam's endangered Bears.",
-            "link_label": "I'm Interested",
+            "text": "While we love creating our comfy activewear,  we also want to give back to the planet and the animals we share it with. That's why we donate every month to the Bear Sanctuary in Vietnam, a non-profit that rescues bears from cruelty, cares for them for the rest of their lives and protects Vietnam's endangered bears.",
+            "link_label": "Learn more",
             "link_url": "https://www.animalsasia.org/"
           }
         }
