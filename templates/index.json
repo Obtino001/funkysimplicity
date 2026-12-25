@@ -920,7 +920,7 @@
           "type": "style",
           "settings": {
             "collection": "leggings",
-            "image": "shopify://shop_images/Cream_Black_Giraffe_leggings_front_yoga_tights_508c686d-7f08-48d4-9891-e6ce25a5a78d.jpg",
+            "image": "shopify://shop_images/Giraffe_Leggings_Olive_Black_Front_web.jpg",
             "title": "Leggings"
           }
         },
@@ -952,7 +952,7 @@
           "type": "style",
           "settings": {
             "collection": "sport-bras",
-            "image": "shopify://shop_images/CROSS_BACK_BRA_NAGOMI_CREAM_BLACK_FRONT_CLOSE_UP_web.jpg",
+            "image": "shopify://shop_images/TribalCreamBrownCrossbackbraback2025.jpg",
             "title": "Sport Bras"
           }
         },
@@ -960,23 +960,24 @@
           "type": "style",
           "settings": {
             "collection": "sporty-tops",
-            "image": "shopify://shop_images/BloomCrossBackTopBluefront.jpg",
+            "image": "shopify://shop_images/CrossbacktopNagomicreamblackfrontatmosphereGoaweb.jpg",
             "title": "Sporty Tops"
-          }
-        },
-        "style_4": {
-          "type": "style",
-          "settings": {
-            "collection": "capri-leggings",
-            "image": "shopify://shop_images/Capri_green_bloom_front_web.jpg",
-            "title": "Capri"
           }
         },
         "style_5": {
           "type": "style",
           "settings": {
             "collection": "leggings-with-pockets",
+            "image": "shopify://shop_images/Pocket_Leggings_Nagomi_Grey_Black_atmosphere_back_web.jpg",
             "title": "Pocketed"
+          }
+        },
+        "style_4": {
+          "type": "style",
+          "settings": {
+            "collection": "capri-leggings",
+            "image": "shopify://shop_images/OLIVE_ZEBRA_CAPRI_4d220448-f193-49d3-8749-5796aa5b0aa3.jpg",
+            "title": "Capri"
           }
         },
         "style_9": {
@@ -995,8 +996,8 @@
         "style_8",
         "style_6",
         "style_7",
-        "style_4",
         "style_5",
+        "style_4",
         "style_9"
       ],
       "name": "Shop by Style Row",
