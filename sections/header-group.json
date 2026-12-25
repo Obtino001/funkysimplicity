@@ -13,7 +13,6 @@
   "sections": {
     "announcement_bar_RV73L9": {
       "type": "announcement-bar",
-      "disabled": true,
       "name": "Announcement Bar",
       "settings": {
         "text": "Free shipping for orders over €150",
