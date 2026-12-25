@@ -11,9 +11,7 @@
   "sections": {
     "custom_banner_M7gQKd": {
       "type": "custom-banner",
-      "custom_css": [
-        "@media screen and (min-width: 990px) {.custom-banner {width: calc(100% - 200px); margin-inline: auto; }}"
-      ],
+      "custom_css": [],
       "name": "Image Custom Banner",
       "settings": {
         "image": "shopify://shop_images/Tribal_Flares_Cream_Brown_Funky_Simplicity.jpg",
