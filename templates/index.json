@@ -14,7 +14,7 @@
       "custom_css": [],
       "name": "Image Custom Banner",
       "settings": {
-        "image": "shopify://shop_images/Funky_Simplicity_Tribal_Flares_Homepage_Optimized.webp",
+        "image": "shopify://shop_images/Tribal_flares_against_a_vivid_blue_sky.png",
         "mobile_image": "shopify://shop_images/Zebra_Flares_Flared_leggings_Funky_Simplicity.jpg",
         "fs_asset_desktop": "",
         "fs_asset_mobile": "fs-hero-zebra-mobile.jpg",
@@ -1586,7 +1586,7 @@
               "type": "text",
               "name": "t:names.heading",
               "settings": {
-                "text": "<p>Meet Our Funky<br/>Simplicity Team<br/></p>",
+                "text": "<p>Stitched with soul in Bali.&nbsp;<br/></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1611,7 +1611,7 @@
             "text_r9r7Bj": {
               "type": "text",
               "settings": {
-                "text": "<p>Stitched with soul in Bali. Shipped from the Netherlands</p>",
+                "text": "<p>Shipped from the Netherlands</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1638,7 +1638,7 @@
               "settings": {
                 "text": "<p>Each Funky Simplicity piece is sewn by one beautiful family in Bali, inside a peaceful atelier attached to their home which we built in 2020, with support from our amazing customers —a place of joy, dignity, and creativity.</p><p>Orders are shipped daily, with love from our Dutch fulfillment center, straight to your door.<br/></p>",
                 "width": "fit-content",
-                "max_width": "normal",
+                "max_width": "none",
                 "alignment": "left",
                 "type_preset": "rte",
                 "font": "var(--font-body--family)",

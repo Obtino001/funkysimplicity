@@ -46,8 +46,8 @@
             "thumbnail_width": 44,
             "thumbnail_radius": 0,
             "aspect_ratio": "adapt",
-            "constrain_to_viewport": true,
-            "media_fit": "cover",
+            "constrain_to_viewport": false,
+            "media_fit": "contain",
             "media_radius": 0,
             "extend_media": false,
             "zoom": true,
@@ -333,12 +333,6 @@
               },
               "blocks": {}
             },
-            "mo_compare_product_GnPXyi": {
-              "type": "mo-compare-product",
-              "name": "Mo Compare Product",
-              "settings": {},
-              "blocks": {}
-            },
             "accordion_n9WR6N": {
               "type": "accordion",
               "name": "t:names.accordion",
@@ -604,6 +598,12 @@
                 "accordion_row_CjNyLY"
               ]
             },
+            "mo_compare_product_GnPXyi": {
+              "type": "mo-compare-product",
+              "name": "Mo Compare Product",
+              "settings": {},
+              "blocks": {}
+            },
             "text_aEtTtq": {
               "type": "text",
               "name": "t:names.product_description",
@@ -776,6 +776,8 @@
         "heading": "<p>Cotton-Rich Fabric</p>",
         "heading_size": "small",
         "description": "<p>Our leggings are made from a 90% cotton, 10% elastane blend: the softness and breathability of cotton with just enough stretch to move with you. Soft on the skin and comfortable all day, from the yoga mat to everyday life.</p>",
+        "description_men": "<p>Our men's training and yoga pants are made from 100% cotton: soft, breathable and comfortable all day, from the yoga mat to everyday life.</p>",
+        "men_collection_handle": "men-collection",
         "content_max_width": 720,
         "subtext": "Made with 90% cotton for a soft, breathable feel.",
         "button_label": "SHOP NOW",
@@ -785,8 +787,7 @@
         "columns_desktop": 3,
         "section_min_height": "auto",
         "padding_top": 80,
-        "padding_bottom": 80,
-        "description_men": "<p>Our men's training and yoga pants are made from 100% cotton: soft, breathable and comfortable all day, from the yoga mat to everyday life.</p>"
+        "padding_bottom": 80
       }
     },
     "google_reviews_grid_LHeq7C": {
