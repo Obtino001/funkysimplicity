@@ -2840,16 +2840,3 @@ body:has(#header-component[transparent]) .content-for-layout > .shopify-section:
   }
 }
 
-/* Hero framed at page width on desktop, so it scales with zoom like the rest (client, 27 Dec).
-   The frame reaches 48px past the content line, so the logo, menu and hero text stay on the line and sit inside the photo. */
-@media screen and (min-width: 990px) {
-  [id*="custom_banner"] .custom-banner {
-    width: min(1696px, calc(100% - 2 * (var(--fs-edge, max(30px, 7.5vw)) - 48px))) !important;
-    margin-inline: auto !important;
-    border-radius: 12px;
-    overflow: hidden;
-  }
-  [id*="custom_banner"] .custom-banner--desktop-left .custom-banner__content {
-    left: 48px !important;
-  }
-}
