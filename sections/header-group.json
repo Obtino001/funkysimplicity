@@ -44,7 +44,7 @@
         "hide_on_mobile": false,
         "hide_on_desktop": false,
         "show_on_home_only": false,
-        "show_on_product_only": true,
+        "show_on_product_only": false,
         "show_on_collection_only": false,
         "show_on_pages": "",
         "schedule_enabled": false,
