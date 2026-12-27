@@ -1536,7 +1536,7 @@
             "whh_title": {
               "type": "text",
               "settings": {
-                "text": "<p>Wear Human Happiness</p>",
+                "text": "<p><strong>Wear Human Happiness</strong></p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
@@ -1561,7 +1561,7 @@
             "whh_intro": {
               "type": "text",
               "settings": {
-                "text": "<p>For the people who make our clothes and those who wear them.</p>",
+                "text": "<p>Both for the people who make your clothes and those who wear them.</p>",
                 "width": "fit-content",
                 "max_width": "normal",
                 "alignment": "left",
