@@ -1989,14 +1989,15 @@
         "products": [
           "men-training-yoga-pants-for-men-black",
           "men-3-4-pants-yoga-men-capris-navy",
-          "men-3-4-pants-yoga-men-shorts",
-          "men-underwear-boxer-briefs"
+          "men-underwear-boxer-briefs",
+          "men-training-yoga-pants-for-men-olive-green"
         ],
         "products_to_show": 4,
         "banner_position": "right",
         "section_width": "page-width",
         "gap": 16,
         "banner_image": "shopify://shop_images/22a3180f992737d14ae04e435e89b3c03242fca0.webp",
+        "banner_image_mobile": "shopify://shop_images/men_training_black_atmosphere_anton.jpg",
         "banner_heading": "",
         "banner_heading_size": "h1",
         "banner_subheading": "",
