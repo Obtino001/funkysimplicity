@@ -302,7 +302,7 @@ img.icon-block__media {
 }
 
 .tcc-card__media-wrapper--portrait {
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 2 / 3;
 }
 
 .tcc-card__img {
@@ -2826,4 +2826,16 @@ html body header-component#header-component:not([transparent="always"]):not([tra
 }
 @media screen and (max-width: 749px) {
   [id$="__section_ctkgYh"] { padding-top: 30px !important; }
+}
+
+/* Transparent home header: start the first section directly below the announcement bar
+   (never behind it). Desktop header floats with zero height, so no pull-up; below 990px
+   the header takes its own height in flow, so pull up by exactly that height. */
+body:has(#header-component[transparent]) .content-for-layout > .shopify-section:first-child {
+  margin-top: 0 !important;
+}
+@media (max-width: 989px) {
+  body:has(#header-component[transparent]) .content-for-layout > .shopify-section:first-child {
+    margin-top: calc(var(--header-height) * -1) !important;
+  }
 }

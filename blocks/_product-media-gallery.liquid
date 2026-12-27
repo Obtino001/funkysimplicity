@@ -1,4 +1,14 @@
 {% assign mo_gallery_id = 'mo-gallery-' | append: section.id %}
+{%- liquid
+  comment
+    Honour the block's Aspect ratio setting. "Auto" (adapt) uses the shape of the product's first photo, so nothing is cropped.
+  endcomment
+  assign mo_ratio = block.settings.aspect_ratio
+  if mo_ratio == blank or mo_ratio == 'adapt'
+    assign mo_first_media = product.selected_or_first_available_variant.featured_media | default: product.featured_media
+    assign mo_ratio = mo_first_media.preview_image.aspect_ratio | default: 0.6667
+  endif
+-%}
 <style>
     #{{ mo_gallery_id }} {
       display: block;
@@ -19,7 +29,7 @@
 
     /* Reserve the final media area before JavaScript runs. */
     #{{ mo_gallery_id }} .mo-product-main-slider {
-      aspect-ratio: 4 / 5;
+      aspect-ratio: {{ mo_ratio }};
     }
 
     #{{ mo_gallery_id }} .mo-main-slide {
@@ -265,7 +275,7 @@
       }
 
       #{{ mo_gallery_id }} .mo-main-slide-inner {
-        aspect-ratio: 4 / 5;
+        aspect-ratio: {{ mo_ratio }};
       }
 
       #{{ mo_gallery_id }} .mo-thumbnail-wrapper {
