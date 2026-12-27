@@ -2839,3 +2839,20 @@ body:has(#header-component[transparent]) .content-for-layout > .shopify-section:
     margin-top: calc(var(--header-height) * -1) !important;
   }
 }
+
+/* Hero same width as the page content on desktop, so it scales with zoom like the rest (client, 27 Dec) */
+@media screen and (min-width: 990px) {
+  [id*="custom_banner"] .custom-banner {
+    width: min(1600px, calc(100% - 2 * var(--fs-edge, max(30px, 7.5vw)))) !important;
+    margin-inline: auto !important;
+    border-radius: 12px;
+    overflow: hidden;
+  }
+  [id*="custom_banner"] .custom-banner--desktop-left .custom-banner__content {
+    left: 48px !important;
+  }
+  html body:has([id*="custom_banner"]) #header-component#header-component[transparent]:not([data-sticky-state="active"]) .header__row--top .header__columns {
+    padding-inline: 48px !important;
+    box-sizing: border-box !important;
+  }
+}
