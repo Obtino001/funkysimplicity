@@ -360,5 +360,12 @@
       "success_moderated": "Kommentar gepostet, Moderation ausstehend",
       "success": "Kommentar gepostet"
     }
+  },
+  "shopify": {
+    "checkout": {
+      "order_summary": {
+        "final_sale": "Endverkauf"
+      }
+    }
   }
 }
