@@ -15,7 +15,7 @@
       "type": "announcement-bar",
       "name": "Announcement Bar",
       "settings": {
-        "text": "END OF YEAR SALE: 30% OFF LEGGINGS & FLARES · 40% OFF CATSUITS, CAPRIS & UNDERWEAR · 20% OFF TOPS, SHORTS & MENSWEAR · No code needed · Ends 1 Jan, 23:59 CET · Free shipping on orders over €150",
+        "text": "Free shipping on orders over €150",
         "link": "",
         "show_icon": true,
         "icon_style": "custom",
